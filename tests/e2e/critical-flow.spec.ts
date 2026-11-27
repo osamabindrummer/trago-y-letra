@@ -32,10 +32,52 @@ test('el acceso rápido Poe abre la ficha correcta', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Charles Bukowski' })).toHaveCount(0)
 })
 
-test('hallazgos y fuentes no aparecen en la navegación pública', async ({ page }) => {
+test('la navegación pública permite consultar los créditos y las fuentes', async ({ page }) => {
   await page.goto('/')
   await expect(page.getByRole('button', { name: 'Hallazgos' })).toHaveCount(0)
-  await expect(page.getByRole('button', { name: 'Fuentes' })).toHaveCount(0)
+  await page.getByRole('button', { name: 'Fuentes y créditos' }).click()
+  await expect(page.getByRole('heading', { name: 'Fuentes y créditos' })).toBeVisible()
+  const sources = page.getByRole('list', { name: 'Fuentes del catálogo' })
+  await expect(sources.getByRole('listitem')).toHaveCount(content.sources.length)
+  await expect(sources.getByRole('link', { name: 'Big Blonde' })).toBeVisible()
+})
+
+test('la búsqueda por obra abre el ponche de Dostoievski y muestra su preparación', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('textbox', { name: '¿A quién lees?' }).fill('El doble')
+  await page.getByRole('option', { name: /Dostoyevsky/i }).click()
+  await expect(page.getByRole('heading', { name: 'Ponche caliente de ron' })).toBeVisible()
+  await expect(page.getByText('Rusia / Imperio ruso')).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Receta adaptada' })).toBeVisible()
+  await expect(page.getByRole('list', { name: 'Ingredientes' }).getByText('ron añejo de Jamaica')).toBeVisible()
+
+  await page.getByRole('button', { name: 'Fuentes y créditos' }).click()
+  await expect(page.getByRole('link', { name: 'Двойник (El doble)' }))
+    .toHaveAttribute('href', 'https://rvb.ru/dostoevski/01text/vol1/02-07.htm')
+})
+
+test('una ficha nueva enlaza país, obras y distintas preparaciones', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('textbox', { name: '¿A quién lees?' }).fill('pushkin')
+  await page.getByRole('option', { name: /Aleksandr Pushkin/i }).click()
+  await expect(page.getByText('Rusia / Imperio ruso')).toBeVisible()
+  await expect(page.getByText('Eugenio Oneguin', { exact: true })).toBeVisible()
+  await expect(page.getByText('El disparo', { exact: true })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Champaña' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Servicio directo' })).toBeVisible()
+  await page.getByRole('button', { name: 'Otra opción' }).click()
+  await expect(page.getByRole('heading', { name: 'Bordeaux' })).toBeVisible()
+  await page.getByRole('button', { name: 'Otra opción' }).click()
+  await expect(page.getByRole('heading', { name: 'Ponche clásico' })).toBeVisible()
+})
+
+test('la búsqueda por el nombre español del destilado abre el servicio de Svevo', async ({ page }) => {
+  await page.goto('/')
+  await page.getByRole('textbox', { name: '¿A quién lees?' }).fill('Coñac')
+  await page.getByRole('option', { name: /Italo Svevo/i }).click()
+  await expect(page.getByRole('heading', { name: 'Cognac' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Servicio directo' })).toBeVisible()
+  await expect(page.getByText('Sirve 45 ml a temperatura ambiente o apenas refrescado.')).toBeVisible()
 })
 
 test('una ficha mínima promovida participa en la búsqueda principal', async ({ page }) => {

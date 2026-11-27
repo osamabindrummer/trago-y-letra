@@ -1,10 +1,10 @@
 import { useId, useState, type ChangeEvent, type FormEvent } from 'react'
 import type { SearchTarget } from '../lib/public-search'
-import { searchTargets, targetName } from '../lib/public-search'
+import { initialRecommendationIndex, searchTargets, targetName } from '../lib/public-search'
 
 interface Props {
   targets: SearchTarget[]
-  onSelect: (target: SearchTarget) => void
+  onSelect: (target: SearchTarget, recommendationIndex?: number) => void
   onRandom: () => void
 }
 
@@ -22,16 +22,16 @@ export function SearchBox({ targets, onSelect, onRandom }: Props) {
   const [showResults, setShowResults] = useState(false)
   const matches = searchTargets(targets, query).slice(0, 6)
 
-  const choose = (target: SearchTarget) => {
+  const choose = (target: SearchTarget, recommendationIndex = initialRecommendationIndex(target, query)) => {
     setQuery(targetName(target))
     setActiveIndex(-1)
     setShowResults(false)
-    onSelect(target)
+    onSelect(target, recommendationIndex)
   }
 
   const chooseExample = (authorId: string) => {
     const target = targets.find((candidate) => candidate.kind === 'author' && candidate.author.id === authorId)
-    if (target) choose(target)
+    if (target) choose(target, 0)
   }
 
   const onChange = (event: ChangeEvent<HTMLInputElement>) => {
@@ -93,7 +93,7 @@ export function SearchBox({ targets, onSelect, onRandom }: Props) {
         {query && showResults && (
           <ul id="author-results" className="search-results" role="listbox">
             {matches.length ? matches.map((author, index) => (
-              <li key={author.id}>
+              <li key={author.author.id}>
                 <button
                   type="button"
                   role="option"

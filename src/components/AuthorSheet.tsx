@@ -9,9 +9,16 @@ const labels: Record<RelationshipType, string> = {
   abstinence_or_recovery: 'Abstinencia o recuperación',
 }
 
+const preparationLabels = {
+  house: 'Receta de la casa',
+  source_adapted: 'Receta adaptada',
+  serving_only: 'Servicio directo',
+}
+
 interface Props {
   author: PublicAuthor
   onClose: () => void
+  initialChoice?: number
 }
 
 function recommendationCopy(text: string): string {
@@ -20,8 +27,8 @@ function recommendationCopy(text: string): string {
     .replace(/\*([^*]+)\*/g, '“$1”')
 }
 
-export function AuthorSheet({ author, onClose }: Props) {
-  const [choice, setChoice] = useState(0)
+export function AuthorSheet({ author, onClose, initialChoice = 0 }: Props) {
+  const [choice, setChoice] = useState(initialChoice)
 
   const recommendation = author.recommendations[choice]
   const { drink } = recommendation
@@ -69,15 +76,17 @@ export function AuthorSheet({ author, onClose }: Props) {
           <span className="card-number">03</span>
           <div className="card-icon" aria-hidden="true">⌄</div>
           <p className="card-label">La preparación</p>
-          <h2>Simple.<br />Lenta. Fría.</h2>
-          <ul className="ingredients">
-            {drink.ingredients.map((ingredient) => (
-              <li key={ingredient.name}>
-                <span>{ingredient.name}</span>
-                <b>{ingredient.amount} {ingredient.unit}</b>
-              </li>
-            ))}
-          </ul>
+          <h2>{drink.recipe_status ? preparationLabels[drink.recipe_status] : 'Cómo prepararlo'}</h2>
+          {drink.ingredients.length > 0 && (
+            <ul className="ingredients" aria-label="Ingredientes">
+              {drink.ingredients.map((ingredient) => (
+                <li key={ingredient.name}>
+                  <span>{ingredient.name}</span>
+                  <b>{ingredient.amount} {ingredient.unit}</b>
+                </li>
+              ))}
+            </ul>
+          )}
           <ol className="steps">
             {drink.steps.map((step) => <li key={step}>{step}</li>)}
           </ol>

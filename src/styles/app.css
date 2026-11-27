@@ -343,6 +343,7 @@ main { min-height: 100svh; overflow: hidden; background: #151713; }
 .text-page dd { margin: 7px 0; line-height: 1.6; }
 .source-list { padding: 0; list-style: none; }
 .source-list li { padding: 18px 0; display: grid; gap: 6px; border-top: 1px solid #aaa08e; }
+.source-list a { color: inherit; text-underline-offset: 3px; }
 .source-list span { color: #536b67; font-size: 14px; }
 .index-page > * { max-width: 1180px; }
 .author-index-list {

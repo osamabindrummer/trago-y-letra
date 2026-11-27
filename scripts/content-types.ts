@@ -13,6 +13,6 @@ export interface DiscoverySourceRef { source_id: string; locator: string; suppor
 export interface Discovery { id: string; author_name: string; author_id?: string; work_title?: string; work_id?: string; drink_name: string; drink_id?: string; relationship_type: RelationshipType; relationship_basis: string; explanation_es: string; confidence: 'high' | 'medium' | 'low'; flags: DiscoveryFlag[]; source_refs: DiscoverySourceRef[]; editorial_status: 'published_provisional'; reviewed_at: string }
 export interface Catalog { authors: Author[]; works: Work[]; drinks: Drink[]; recommendations: Recommendation[]; evidence: Evidence[]; sources: Source[]; discoveries: Discovery[] }
 
-export interface PublicAuthor extends Author { works: Work[]; recommendations: Array<Recommendation & { drink: Drink; evidence: Array<Evidence & { source: Source }> }> }
+export interface PublicAuthor extends Author { works: Work[]; recommendations: Array<Recommendation & { work?: Pick<Work, 'original_title' | 'display_title_es'>; drink: Drink; evidence: Array<Evidence & { source: Source }> }> }
 export interface PublicDiscovery extends Omit<Discovery, 'source_refs'> { source_refs: Array<Omit<DiscoverySourceRef, 'support_excerpt'> & { source: Source }> }
 export interface PublicCatalog { generated_at: string; authors: PublicAuthor[]; drinks: Drink[]; sources: Source[]; discoveries: PublicDiscovery[] }

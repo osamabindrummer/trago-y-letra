@@ -4,7 +4,7 @@ Webapp estática en español para encontrar bebidas vinculadas con autores y obr
 
 ## Inicio rápido
 
-Requiere Node.js y npm. En macOS, abre `abrir.command` con doble clic; prepara dependencias, genera el contenido y abre el sitio local.
+Requiere Node.js y npm. En macOS, abre `trago-y-letra.command` con doble clic para preparar las dependencias, generar el contenido y abrir el sitio local.
 
 También puede iniciarse desde Terminal:
 
@@ -20,6 +20,7 @@ Vite mostrará la URL local, normalmente `http://localhost:5173`.
 - `data/source/catalog.json` es la fuente canónica de autores, obras, bebidas, recomendaciones, evidencias y fuentes.
 - Edita el catálogo para añadir o corregir contenido; no edites `src/content/generated.ts`.
 - `npm run build:content` crea el contenido público generado a partir del catálogo.
+- El buscador indexa autores, alias, obras y bebidas de las recomendaciones publicadas. **Fuentes y créditos** reúne sus referencias y enlaza las ediciones disponibles en línea.
 - Los libros privados pueden mantenerse en `library/inbox/` o `library/processed/`, fuera de Git. Su inventario opcional vive en `data/research/library-sources.json`.
 
 La decisión sobre qué fuentes incorporar pertenece a la persona propietaria del proyecto. Cada afirmación debe conservar una procedencia suficiente y una redacción que no exceda lo que esa fuente permite.

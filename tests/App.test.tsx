@@ -51,13 +51,18 @@ describe('flujo principal', () => {
     expect(app.queryByRole('button', { name: 'Rayuela' })).not.toBeInTheDocument()
   })
 
-  it('oculta los accesos a hallazgos y fuentes sin retirar las otras páginas', () => {
+  it('abre los créditos y enlaza las fuentes digitales del catálogo', () => {
     const { container } = render(<App />)
     const app = within(container)
     expect(app.queryByRole('button', { name: 'Hallazgos' })).not.toBeInTheDocument()
-    expect(app.queryByRole('button', { name: 'Fuentes' })).not.toBeInTheDocument()
     expect(app.getByRole('button', { name: 'Cómo funciona' })).toBeInTheDocument()
     expect(app.getByRole('button', { name: 'Índice' })).toBeInTheDocument()
+    fireEvent.click(app.getByRole('button', { name: 'Fuentes y créditos' }))
+    expect(app.getByRole('heading', { name: 'Fuentes y créditos' })).toBeInTheDocument()
+    const sources = within(app.getByRole('list', { name: 'Fuentes del catálogo' }))
+    expect(sources.getAllByRole('listitem')).toHaveLength(content.sources.length)
+    expect(sources.getByRole('link', { name: 'Big Blonde' }))
+      .toHaveAttribute('href', 'https://gutenberg.ca/ebooks/parkerd-bigblonde/parkerd-bigblonde-00-h.html')
   })
 
   it('abre una ficha mínima promovida desde los libros', () => {

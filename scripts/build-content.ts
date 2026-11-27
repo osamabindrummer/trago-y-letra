@@ -19,11 +19,15 @@ const publicCatalog: PublicCatalog = {
   authors: catalog.authors.filter((author) => author.status === 'published').map((author) => ({
     ...author,
     works: author.featured_works.map((id) => works.get(id)).filter((item): item is NonNullable<typeof item> => Boolean(item)),
-    recommendations: catalog.recommendations.filter((item) => item.author_id === author.id && item.editorial_status === 'published').map((recommendation) => ({
-      ...recommendation,
-      drink: drinks.get(recommendation.drink_id)!,
-      evidence: recommendation.evidence_ids.map((id) => evidence.get(id)!).map((item) => ({ ...item, source: sources.get(item.source_id)! }))
-    }))
+    recommendations: catalog.recommendations.filter((item) => item.author_id === author.id && item.editorial_status === 'published').map((recommendation) => {
+      const work = recommendation.work_id ? works.get(recommendation.work_id) : undefined
+      return {
+        ...recommendation,
+        work: work && { original_title: work.original_title, display_title_es: work.display_title_es },
+        drink: drinks.get(recommendation.drink_id)!,
+        evidence: recommendation.evidence_ids.map((id) => evidence.get(id)!).map((item) => ({ ...item, source: sources.get(item.source_id)! }))
+      }
+    })
   })).filter((author) => author.recommendations.length > 0),
   drinks: catalog.drinks,
   sources: catalog.sources.filter((source) => (

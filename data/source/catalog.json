@@ -1465,11 +1465,12 @@
       "aliases": [],
       "featured_works": [
         "the-count-of-monte-cristo",
-        "alexandre-dumas-the-three-musketeers"
+        "alexandre-dumas-the-three-musketeers",
+        "grand-dictionnaire-de-cuisine"
       ],
       "profile_status": "minimal",
       "status": "published",
-      "reviewed_at": "2026-07-28",
+      "reviewed_at": "2026-11-27",
       "country": "Francia",
       "birth_year": 1802,
       "death_year": 1870
@@ -1542,14 +1543,20 @@
       "id": "fyodor-dostoyevsky",
       "slug": "fyodor-dostoyevsky",
       "canonical_name": "Fyodor Dostoyevsky",
-      "aliases": [],
+      "aliases": [
+        "Fiódor Dostoievski",
+        "Fedor Dostoievski",
+        "Fiódor Mijáilovich Dostoievski",
+        "Dostoievski",
+        "Фёдор Достоевский"
+      ],
       "featured_works": [
         "fyodor-dostoyevsky-notes-from-underground",
         "crime-and-punishment"
       ],
       "profile_status": "minimal",
       "status": "published",
-      "reviewed_at": "2026-07-28",
+      "reviewed_at": "2026-11-27",
       "country": "Rusia / Imperio ruso",
       "birth_year": 1821,
       "death_year": 1881
@@ -1954,11 +1961,12 @@
       "aliases": [],
       "featured_works": [
         "robert-louis-stevenson-treasure-island",
-        "robert-louis-stevenson-kidnapped"
+        "robert-louis-stevenson-kidnapped",
+        "robert-louis-stevenson-the-ebb-tide"
       ],
       "profile_status": "minimal",
       "status": "published",
-      "reviewed_at": "2026-07-28",
+      "reviewed_at": "2026-11-27",
       "country": "Reino Unido",
       "birth_year": 1850,
       "death_year": 1894
@@ -4171,6 +4179,589 @@
       ],
       "status": "published",
       "reviewed_at": "2026-10-01"
+    },
+    {
+      "id": "john-dos-passos",
+      "slug": "john-dos-passos",
+      "canonical_name": "John Dos Passos",
+      "aliases": [
+        "Dos Passos",
+        "John Roderigo Dos Passos"
+      ],
+      "country": "Estados Unidos",
+      "birth_year": 1896,
+      "death_year": 1970,
+      "bio_es": "Novelista estadounidense que entreteje voces, titulares y vidas paralelas para narrar la experiencia de la ciudad y la historia de su país.",
+      "featured_works": [
+        "john-dos-passos-manhattan-transfer",
+        "john-dos-passos-1919"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "lord-byron",
+      "slug": "lord-byron",
+      "canonical_name": "Lord Byron",
+      "aliases": [
+        "George Gordon Byron",
+        "George Gordon, lord Byron",
+        "Byron"
+      ],
+      "country": "Reino Unido",
+      "birth_year": 1788,
+      "death_year": 1824,
+      "bio_es": "Poeta británico del Romanticismo. Su verso narrativo alterna aventura, sátira y apartes en los que el narrador conversa con quien lo lee.",
+      "featured_works": [
+        "lord-byron-don-juan",
+        "lord-byron-childe-harold"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "nathaniel-hawthorne",
+      "slug": "nathaniel-hawthorne",
+      "canonical_name": "Nathaniel Hawthorne",
+      "aliases": [
+        "Hawthorne",
+        "Nathaniel Hathorne"
+      ],
+      "country": "Estados Unidos",
+      "birth_year": 1804,
+      "death_year": 1864,
+      "bio_es": "Narrador estadounidense que explora el peso de los secretos, la culpa y la vida comunitaria en novelas, cuentos y crónicas.",
+      "featured_works": [
+        "nathaniel-hawthorne-the-scarlet-letter",
+        "nathaniel-hawthorne-chiefly-about-war-matters"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "t-s-eliot",
+      "slug": "t-s-eliot",
+      "canonical_name": "T. S. Eliot",
+      "aliases": [
+        "TS Eliot",
+        "Thomas Stearns Eliot"
+      ],
+      "country": "Estados Unidos / Reino Unido",
+      "birth_year": 1888,
+      "death_year": 1965,
+      "bio_es": "Poeta, ensayista y dramaturgo nacido en Estados Unidos y nacionalizado británico. Su obra reúne voces, alusiones y escenas de conversación.",
+      "featured_works": [
+        "t-s-eliot-the-waste-land",
+        "t-s-eliot-the-cocktail-party"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "sinclair-lewis",
+      "slug": "sinclair-lewis",
+      "canonical_name": "Sinclair Lewis",
+      "aliases": [
+        "Harry Sinclair Lewis"
+      ],
+      "country": "Estados Unidos",
+      "birth_year": 1885,
+      "death_year": 1951,
+      "bio_es": "Novelista estadounidense que retrató con humor satírico la vida de provincia, la cultura empresarial y las aspiraciones de la clase media.",
+      "featured_works": [
+        "sinclair-lewis-babbitt",
+        "sinclair-lewis-main-street"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "john-keats",
+      "slug": "john-keats",
+      "canonical_name": "John Keats",
+      "aliases": [
+        "Keats"
+      ],
+      "country": "Reino Unido",
+      "birth_year": 1795,
+      "death_year": 1821,
+      "bio_es": "Poeta británico del Romanticismo. En sus odas y poemas narrativos, la música del verso acompaña imágenes de la naturaleza, el cuerpo y el paso del tiempo.",
+      "featured_works": [
+        "john-keats-endymion",
+        "john-keats-lamia-isabella"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "samuel-johnson",
+      "slug": "samuel-johnson",
+      "canonical_name": "Samuel Johnson",
+      "aliases": [
+        "Dr. Johnson",
+        "Doctor Johnson"
+      ],
+      "country": "Reino Unido",
+      "birth_year": 1709,
+      "death_year": 1784,
+      "bio_es": "Ensayista, crítico y lexicógrafo inglés. Su diccionario y su prosa moral ocupan un lugar central en la literatura británica del siglo XVIII.",
+      "featured_works": [
+        "samuel-johnson-dictionary",
+        "samuel-johnson-rasselas"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "katherine-mansfield",
+      "slug": "katherine-mansfield",
+      "canonical_name": "Katherine Mansfield",
+      "aliases": [
+        "Kathleen Mansfield Beauchamp",
+        "Katherine Mansfield Murry"
+      ],
+      "country": "Nueva Zelanda",
+      "birth_year": 1888,
+      "death_year": 1923,
+      "bio_es": "Cuentista neozelandesa del modernismo. En sus relatos, los cambios de ánimo y las tensiones sociales se revelan en conversaciones y gestos cotidianos.",
+      "featured_works": [
+        "katherine-mansfield-a-cup-of-tea",
+        "katherine-mansfield-the-fly"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "daniel-defoe",
+      "slug": "daniel-defoe",
+      "canonical_name": "Daniel Defoe",
+      "aliases": [
+        "Daniel Foe",
+        "Defoe"
+      ],
+      "country": "Reino Unido",
+      "birth_year": 1660,
+      "death_year": 1731,
+      "bio_es": "Escritor inglés nacido hacia 1660. Su narrativa combina aventura, inventarios minuciosos y voces que cuentan sus propias estrategias de supervivencia.",
+      "featured_works": [
+        "daniel-defoe-robinson-crusoe",
+        "daniel-defoe-moll-flanders"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "thomas-hardy",
+      "slug": "thomas-hardy",
+      "canonical_name": "Thomas Hardy",
+      "aliases": [
+        "Hardy"
+      ],
+      "country": "Reino Unido",
+      "birth_year": 1840,
+      "death_year": 1928,
+      "bio_es": "Novelista y poeta inglés que situó buena parte de su ficción en Wessex, una geografía literaria de pueblos, caminos, campos y antiguas costumbres.",
+      "featured_works": [
+        "thomas-hardy-tess",
+        "thomas-hardy-the-three-strangers"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "emily-dickinson",
+      "slug": "emily-dickinson",
+      "canonical_name": "Emily Dickinson",
+      "aliases": [
+        "Emily Elizabeth Dickinson",
+        "Dickinson"
+      ],
+      "country": "Estados Unidos",
+      "birth_year": 1830,
+      "death_year": 1886,
+      "bio_es": "Poeta estadounidense que trabajó con versos concentrados, pausas y cambios de escala para explorar la naturaleza, la conciencia y la pérdida.",
+      "featured_works": [
+        "emily-dickinson-i-taste-a-liquor-never-brewed",
+        "emily-dickinson-success-is-counted-sweetest"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "eta-hoffmann",
+      "slug": "eta-hoffmann",
+      "canonical_name": "E. T. A. Hoffmann",
+      "aliases": [
+        "E. T. A. Hoffman",
+        "ETA Hoffmann",
+        "Ernst Theodor Amadeus Hoffmann",
+        "Ernst Theodor Wilhelm Hoffmann"
+      ],
+      "country": "Alemania",
+      "birth_year": 1776,
+      "death_year": 1822,
+      "bio_es": "Escritor, compositor y jurista del Romanticismo alemán. En sus relatos, la música y lo fantástico alteran la vida cotidiana de estudiantes, artistas y funcionarios.",
+      "featured_works": [
+        "hoffmann-der-goldne-topf",
+        "hoffmann-nachtstucke"
+      ],
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "friedrich-schiller",
+      "slug": "friedrich-schiller",
+      "canonical_name": "Friedrich Schiller",
+      "aliases": [
+        "Friedrich von Schiller",
+        "Johann Christoph Friedrich von Schiller"
+      ],
+      "country": "Alemania",
+      "birth_year": 1759,
+      "death_year": 1805,
+      "bio_es": "Poeta, dramaturgo e historiador alemán. Sus tragedias exploran el poder y la libertad, desde la rebeldía de Los bandidos hasta los conflictos de su teatro de madurez.",
+      "featured_works": [
+        "schiller-die-rauber",
+        "schiller-punschlied"
+      ],
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "joseph-roth",
+      "slug": "joseph-roth",
+      "canonical_name": "Joseph Roth",
+      "aliases": [
+        "Moses Joseph Roth",
+        "José Roth"
+      ],
+      "country": "Austria / Imperio austrohúngaro",
+      "birth_year": 1894,
+      "death_year": 1939,
+      "bio_es": "Novelista y periodista austríaco nacido en Brody, en la Galicia del Imperio austrohúngaro. Escribió sobre la desaparición del mundo de los Habsburgo y las vidas desplazadas por sus fronteras.",
+      "featured_works": [
+        "roth-die-legende-vom-heiligen-trinker",
+        "roth-radetzkymarsch"
+      ],
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "johann-wolfgang-von-goethe",
+      "slug": "johann-wolfgang-von-goethe",
+      "canonical_name": "Johann Wolfgang von Goethe",
+      "aliases": [
+        "Goethe",
+        "Johann Wolfgang Goethe"
+      ],
+      "country": "Alemania",
+      "birth_year": 1749,
+      "death_year": 1832,
+      "bio_es": "Poeta, narrador y dramaturgo alemán. Su obra recorre el teatro, la poesía y la novela de formación, desde los caminos de Wilhelm Meister hasta los pactos de Fausto.",
+      "featured_works": [
+        "goethe-faust-i",
+        "goethe-wilhelm-meisters-lehrjahre"
+      ],
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "heinrich-heine",
+      "slug": "heinrich-heine",
+      "canonical_name": "Heinrich Heine",
+      "aliases": [
+        "Christian Johann Heinrich Heine",
+        "Harry Heine",
+        "Enrique Heine"
+      ],
+      "country": "Alemania",
+      "birth_year": 1797,
+      "death_year": 1856,
+      "bio_es": "Poeta, ensayista y periodista alemán. Sus versos enlazan la tradición de la canción con una ironía que también acompaña sus observaciones políticas y sus viajes.",
+      "featured_works": [
+        "heine-buch-der-lieder",
+        "heine-deutschland-ein-wintermarchen"
+      ],
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "hans-christian-andersen",
+      "slug": "hans-christian-andersen",
+      "canonical_name": "Hans Christian Andersen",
+      "aliases": [
+        "H. C. Andersen",
+        "Hans C. Andersen",
+        "Hans Cristian Andersen"
+      ],
+      "country": "Dinamarca",
+      "birth_year": 1805,
+      "death_year": 1875,
+      "bio_es": "Escritor danés de cuentos, novelas y relatos de viaje. Sus ficciones alternan la imaginación de los cuentos populares con ambientes urbanos y personajes de su tiempo.",
+      "featured_works": [
+        "andersen-eventyr-fortalte-for-born",
+        "andersen-de-to-baronesser"
+      ],
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "fernando-pessoa",
+      "slug": "fernando-pessoa",
+      "canonical_name": "Fernando Pessoa",
+      "aliases": [
+        "Fernando António Nogueira Pessoa",
+        "Ricardo Reis",
+        "Álvaro de Campos",
+        "Alberto Caeiro"
+      ],
+      "country": "Portugal",
+      "birth_year": 1888,
+      "death_year": 1935,
+      "bio_es": "Poeta portugués que escribió con voces tan distintas que les dio nombre, biografía y poética propias. Ricardo Reis es uno de esos heterónimos.",
+      "featured_works": [
+        "pessoa-mensagem",
+        "pessoa-nao-so-vinho"
+      ],
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "italo-svevo",
+      "slug": "italo-svevo",
+      "canonical_name": "Italo Svevo",
+      "aliases": [
+        "Ettore Schmitz",
+        "Aron Hector Schmitz",
+        "Ettore Samigli"
+      ],
+      "country": "Italia / Imperio austrohúngaro",
+      "birth_year": 1861,
+      "death_year": 1928,
+      "bio_es": "Novelista italiano nacido en la Trieste de los Habsburgo. Sus narradores cuentan con humor y lucidez lo que entienden de sí mismos y lo que se les escapa.",
+      "featured_works": [
+        "svevo-la-coscienza-di-zeno",
+        "svevo-vino-generoso"
+      ],
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "stefan-zweig",
+      "slug": "stefan-zweig",
+      "canonical_name": "Stefan Zweig",
+      "aliases": [
+        "Esteban Zweig",
+        "Stephan Zweig"
+      ],
+      "country": "Austria / Imperio austrohúngaro",
+      "birth_year": 1881,
+      "death_year": 1942,
+      "bio_es": "Escritor austríaco de novelas cortas, biografías y memorias. En El mundo de ayer reconstruye la vida intelectual de Viena y la Europa que conoció antes del exilio.",
+      "featured_works": [
+        "zweig-die-welt-von-gestern",
+        "zweig-schachnovelle"
+      ],
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "gerard-de-nerval",
+      "slug": "gerard-de-nerval",
+      "canonical_name": "Gérard de Nerval",
+      "aliases": [
+        "Gerard de Nerval",
+        "Gérard Labrunie"
+      ],
+      "country": "Francia",
+      "birth_year": 1808,
+      "death_year": 1855,
+      "bio_es": "Poeta, narrador y traductor francés. Sus paseos, relatos y poemas entrelazan el París cotidiano, la memoria y los sueños.",
+      "featured_works": [
+        "les-nuits-doctobre",
+        "sylvie-nerval"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "guy-de-maupassant",
+      "slug": "guy-de-maupassant",
+      "canonical_name": "Guy de Maupassant",
+      "aliases": [
+        "Maupassant",
+        "Henri René Albert Guy de Maupassant"
+      ],
+      "country": "Francia",
+      "birth_year": 1850,
+      "death_year": 1893,
+      "bio_es": "Narrador francés que dio forma al cuento moderno con escenas de provincia, retratos del París de la prensa y episodios fantásticos.",
+      "featured_works": [
+        "bel-ami-maupassant",
+        "boule-de-suif-maupassant"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "joris-karl-huysmans",
+      "slug": "joris-karl-huysmans",
+      "canonical_name": "Joris-Karl Huysmans",
+      "aliases": [
+        "J.-K. Huysmans",
+        "Charles-Marie-Georges Huysmans"
+      ],
+      "country": "Francia",
+      "birth_year": 1848,
+      "death_year": 1907,
+      "bio_es": "Novelista y crítico de arte francés. Pasó del naturalismo a la exploración de los artificios del gusto y la vida espiritual.",
+      "featured_works": [
+        "a-rebours-huysmans",
+        "la-bas-huysmans"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "charles-baudelaire",
+      "slug": "charles-baudelaire",
+      "canonical_name": "Charles Baudelaire",
+      "aliases": [
+        "Baudelaire",
+        "Charles Pierre Baudelaire"
+      ],
+      "country": "Francia",
+      "birth_year": 1821,
+      "death_year": 1867,
+      "bio_es": "Poeta, crítico y traductor francés. En su poesía, el espectáculo de la ciudad comparte espacio con el deseo y el hastío.",
+      "featured_works": [
+        "les-fleurs-du-mal-baudelaire",
+        "le-spleen-de-paris-baudelaire"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "stendhal",
+      "slug": "stendhal",
+      "canonical_name": "Stendhal",
+      "aliases": [
+        "Henri Beyle",
+        "Marie-Henri Beyle"
+      ],
+      "country": "Francia",
+      "birth_year": 1783,
+      "death_year": 1842,
+      "bio_es": "Novelista francés fascinado por Italia. Sus personajes ensayan la ambición y el amor bajo la mirada de salones, cuarteles y cortes.",
+      "featured_works": [
+        "le-rouge-et-le-noir-stendhal",
+        "la-chartreuse-de-parme-stendhal"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "arthur-rimbaud",
+      "slug": "arthur-rimbaud",
+      "canonical_name": "Arthur Rimbaud",
+      "aliases": [
+        "Rimbaud",
+        "Jean Nicolas Arthur Rimbaud"
+      ],
+      "country": "Francia",
+      "birth_year": 1854,
+      "death_year": 1891,
+      "bio_es": "Poeta francés que renovó el verso y el poema en prosa. Sus imágenes reúnen voces, paisajes y sensaciones en cambios vertiginosos.",
+      "featured_works": [
+        "comedie-de-la-soif-rimbaud",
+        "une-saison-en-enfer-rimbaud"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "montesquieu",
+      "slug": "montesquieu",
+      "canonical_name": "Montesquieu",
+      "aliases": [
+        "Charles-Louis de Secondat",
+        "Charles de Montesquieu",
+        "Barón de Montesquieu"
+      ],
+      "country": "Francia",
+      "birth_year": 1689,
+      "death_year": 1755,
+      "bio_es": "Escritor y pensador francés de la Ilustración. Su sátira epistolar observa las costumbres europeas y sus ensayos examinan leyes y formas de gobierno.",
+      "featured_works": [
+        "lettres-persanes-montesquieu",
+        "de-lesprit-des-lois-montesquieu"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "aleksandr-pushkin",
+      "slug": "aleksandr-pushkin",
+      "canonical_name": "Aleksandr Pushkin",
+      "aliases": [
+        "Alexander Pushkin",
+        "Aleksandr Serguéievich Pushkin",
+        "Aleksandr Púshkin",
+        "Alejandro Pushkin",
+        "Alexandre Pouchkine",
+        "Александр Пушкин"
+      ],
+      "country": "Rusia / Imperio ruso",
+      "birth_year": 1799,
+      "death_year": 1837,
+      "bio_es": "Poeta, narrador y dramaturgo ruso del Romanticismo. En su obra conviven la novela en verso, el cuento y el drama histórico.",
+      "featured_works": [
+        "pushkin-eugenio-oneguin",
+        "pushkin-el-disparo"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "ivan-goncharov",
+      "slug": "ivan-goncharov",
+      "canonical_name": "Iván Goncharov",
+      "aliases": [
+        "Ivan Goncharov",
+        "Iván Aleksándrovich Goncharov",
+        "Ivan Gontcharov",
+        "Иван Гончаров"
+      ],
+      "country": "Rusia / Imperio ruso",
+      "birth_year": 1812,
+      "death_year": 1891,
+      "bio_es": "Novelista ruso del siglo XIX. En Oblómov, la vida doméstica y la resistencia de su protagonista a actuar dan forma a una sátira social.",
+      "featured_works": [
+        "goncharov-oblomov",
+        "goncharov-una-historia-corriente"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-11-27"
     }
   ],
   "works": [
@@ -5255,7 +5846,7 @@
       "id": "the-brothers-karamazov",
       "author_id": "fyodor-dostoyevsky",
       "original_title": "The Brothers Karamazov",
-      "display_title_es": "The Brothers Karamazov",
+      "display_title_es": "Los hermanos Karamázov",
       "identifiers": {},
       "notes": "Obra mínima identificada por Literary Libations.",
       "metadata_status": "minimal"
@@ -9547,6 +10138,681 @@
       "language": "ru",
       "identifiers": {},
       "notes": "Obra y fecha cotejadas en la bibliografía de la introducción de John Cournos a Dead Souls, Project Gutenberg 1081."
+    },
+    {
+      "id": "john-dos-passos-manhattan-transfer",
+      "author_id": "john-dos-passos",
+      "original_title": "Manhattan Transfer",
+      "display_title_es": "Manhattan Transfer",
+      "publication_year": 1925,
+      "language": "en",
+      "identifiers": {
+        "gutenberg": "71853"
+      },
+      "notes": "Novela; edición de Project Gutenberg cotejada.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "john-dos-passos-1919",
+      "author_id": "john-dos-passos",
+      "original_title": "1919",
+      "display_title_es": "1919",
+      "publication_year": 1932,
+      "language": "en",
+      "identifiers": {},
+      "notes": "Segunda novela de la trilogía U.S.A.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "lord-byron-don-juan",
+      "author_id": "lord-byron",
+      "original_title": "Don Juan",
+      "display_title_es": "Don Juan",
+      "publication_year": 1819,
+      "language": "en",
+      "identifiers": {},
+      "notes": "Los cantos I y II aparecieron en 1819.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "lord-byron-childe-harold",
+      "author_id": "lord-byron",
+      "original_title": "Childe Harold’s Pilgrimage",
+      "display_title_es": "La peregrinación de Childe Harold",
+      "publication_year": 1812,
+      "language": "en",
+      "identifiers": {},
+      "notes": "Año de publicación de los primeros dos cantos; el poema se publicó por entregas.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "nathaniel-hawthorne-the-scarlet-letter",
+      "author_id": "nathaniel-hawthorne",
+      "original_title": "The Scarlet Letter",
+      "display_title_es": "La letra escarlata",
+      "publication_year": 1850,
+      "language": "en",
+      "identifiers": {},
+      "notes": "",
+      "metadata_status": "full"
+    },
+    {
+      "id": "nathaniel-hawthorne-chiefly-about-war-matters",
+      "author_id": "nathaniel-hawthorne",
+      "original_title": "Chiefly About War-Matters",
+      "display_title_es": "Principalmente, asuntos de guerra",
+      "publication_year": 1862,
+      "language": "en",
+      "identifiers": {},
+      "notes": "Crónica publicada en el número de julio de The Atlantic Monthly. Título en español traducido para el catálogo.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "t-s-eliot-the-waste-land",
+      "author_id": "t-s-eliot",
+      "original_title": "The Waste Land",
+      "display_title_es": "La tierra baldía",
+      "publication_year": 1922,
+      "language": "en",
+      "identifiers": {},
+      "notes": "",
+      "metadata_status": "full"
+    },
+    {
+      "id": "t-s-eliot-the-cocktail-party",
+      "author_id": "t-s-eliot",
+      "original_title": "The Cocktail Party",
+      "display_title_es": "El cóctel",
+      "publication_year": 1950,
+      "language": "en",
+      "identifiers": {},
+      "notes": "Estrenada en 1949 en Edimburgo; publicada por Faber and Faber en 1950.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "sinclair-lewis-babbitt",
+      "author_id": "sinclair-lewis",
+      "original_title": "Babbitt",
+      "display_title_es": "Babbitt",
+      "publication_year": 1922,
+      "language": "en",
+      "identifiers": {},
+      "notes": "",
+      "metadata_status": "full"
+    },
+    {
+      "id": "sinclair-lewis-main-street",
+      "author_id": "sinclair-lewis",
+      "original_title": "Main Street",
+      "display_title_es": "Calle Mayor",
+      "publication_year": 1920,
+      "language": "en",
+      "identifiers": {},
+      "notes": "",
+      "metadata_status": "full"
+    },
+    {
+      "id": "john-keats-endymion",
+      "author_id": "john-keats",
+      "original_title": "Endymion",
+      "display_title_es": "Endimión",
+      "publication_year": 1818,
+      "language": "en",
+      "identifiers": {},
+      "notes": "",
+      "metadata_status": "full"
+    },
+    {
+      "id": "john-keats-lamia-isabella",
+      "author_id": "john-keats",
+      "original_title": "Lamia, Isabella, The Eve of St. Agnes, and Other Poems",
+      "display_title_es": "Lamia, Isabella, La víspera de santa Inés y otros poemas",
+      "publication_year": 1820,
+      "language": "en",
+      "identifiers": {
+        "gutenberg": "23684"
+      },
+      "notes": "Volumen que incluye «Oda a un ruiseñor» y «Al otoño».",
+      "metadata_status": "full"
+    },
+    {
+      "id": "samuel-johnson-dictionary",
+      "author_id": "samuel-johnson",
+      "original_title": "A Dictionary of the English Language",
+      "display_title_es": "Diccionario de la lengua inglesa",
+      "publication_year": 1755,
+      "language": "en",
+      "identifiers": {},
+      "notes": "",
+      "metadata_status": "full"
+    },
+    {
+      "id": "samuel-johnson-rasselas",
+      "author_id": "samuel-johnson",
+      "original_title": "The Prince of Abissinia: A Tale",
+      "display_title_es": "Rasselas, príncipe de Abisinia",
+      "publication_year": 1759,
+      "language": "en",
+      "identifiers": {},
+      "notes": "Título de la primera edición. La obra circula como The History of Rasselas, Prince of Abissinia.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "katherine-mansfield-a-cup-of-tea",
+      "author_id": "katherine-mansfield",
+      "original_title": "A Cup of Tea",
+      "display_title_es": "Una taza de té",
+      "publication_year": 1922,
+      "language": "en",
+      "identifiers": {},
+      "notes": "",
+      "metadata_status": "full"
+    },
+    {
+      "id": "katherine-mansfield-the-fly",
+      "author_id": "katherine-mansfield",
+      "original_title": "The Fly",
+      "display_title_es": "La mosca",
+      "publication_year": 1922,
+      "language": "en",
+      "identifiers": {},
+      "notes": "",
+      "metadata_status": "full"
+    },
+    {
+      "id": "daniel-defoe-robinson-crusoe",
+      "author_id": "daniel-defoe",
+      "original_title": "Robinson Crusoe",
+      "display_title_es": "Robinson Crusoé",
+      "publication_year": 1719,
+      "language": "en",
+      "identifiers": {
+        "gutenberg": "521"
+      },
+      "notes": "",
+      "metadata_status": "full"
+    },
+    {
+      "id": "daniel-defoe-moll-flanders",
+      "author_id": "daniel-defoe",
+      "original_title": "Moll Flanders",
+      "display_title_es": "Moll Flanders",
+      "publication_year": 1722,
+      "language": "en",
+      "identifiers": {
+        "gutenberg": "370"
+      },
+      "notes": "",
+      "metadata_status": "full"
+    },
+    {
+      "id": "thomas-hardy-tess",
+      "author_id": "thomas-hardy",
+      "original_title": "Tess of the d’Urbervilles",
+      "display_title_es": "Tess, la de los d’Urberville",
+      "publication_year": 1891,
+      "language": "en",
+      "identifiers": {},
+      "notes": "",
+      "metadata_status": "full"
+    },
+    {
+      "id": "thomas-hardy-the-three-strangers",
+      "author_id": "thomas-hardy",
+      "original_title": "The Three Strangers",
+      "display_title_es": "Los tres desconocidos",
+      "publication_year": 1883,
+      "language": "en",
+      "identifiers": {
+        "gutenberg": "3056"
+      },
+      "notes": "Publicado en prensa en 1883 y recogido en Wessex Tales en 1888.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "emily-dickinson-i-taste-a-liquor-never-brewed",
+      "author_id": "emily-dickinson",
+      "original_title": "I taste a liquor never brewed",
+      "display_title_es": "Pruebo un licor jamás destilado",
+      "publication_year": 1861,
+      "language": "en",
+      "identifiers": {
+        "franklin": "207",
+        "johnson": "214"
+      },
+      "notes": "Publicado en prensa en 1861 con el título editorial The May-Wine. El título español es traducción para el catálogo.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "emily-dickinson-success-is-counted-sweetest",
+      "author_id": "emily-dickinson",
+      "original_title": "Success is counted sweetest",
+      "display_title_es": "El éxito es más dulce",
+      "publication_year": 1864,
+      "language": "en",
+      "identifiers": {
+        "franklin": "112"
+      },
+      "notes": "Publicado anónimamente en el Brooklyn Daily Union en 1864; reapareció en A Masque of Poets en 1878. Título español traducido para el catálogo.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "robert-louis-stevenson-the-ebb-tide",
+      "author_id": "robert-louis-stevenson",
+      "original_title": "The Ebb-Tide: A Trio and Quartette",
+      "display_title_es": "Bajamar",
+      "publication_year": 1894,
+      "language": "en",
+      "identifiers": {
+        "gutenberg": "1604"
+      },
+      "notes": "Escrita en colaboración con Lloyd Osbourne. Publicación en volumen de 1894.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "hoffmann-der-goldne-topf",
+      "author_id": "eta-hoffmann",
+      "original_title": "Der goldne Topf",
+      "display_title_es": "El caldero de oro",
+      "publication_year": 1814,
+      "language": "de",
+      "identifiers": {},
+      "notes": "La primera edición lleva el título Der goldene Topf. La segunda, Der goldne Topf, es de 1819."
+    },
+    {
+      "id": "hoffmann-nachtstucke",
+      "author_id": "eta-hoffmann",
+      "original_title": "Nachtstücke",
+      "display_title_es": "Nocturnos",
+      "publication_year": 1816,
+      "language": "de",
+      "identifiers": {},
+      "notes": "Colección publicada en dos tomos entre 1816 y 1817. Incluye El hombre de arena."
+    },
+    {
+      "id": "schiller-die-rauber",
+      "author_id": "friedrich-schiller",
+      "original_title": "Die Räuber",
+      "display_title_es": "Los bandidos",
+      "publication_year": 1781,
+      "language": "de",
+      "identifiers": {},
+      "notes": "El estreno teatral se realizó en 1782."
+    },
+    {
+      "id": "schiller-punschlied",
+      "author_id": "friedrich-schiller",
+      "original_title": "Punschlied",
+      "display_title_es": "Canción del ponche",
+      "publication_year": 1804,
+      "language": "de",
+      "identifiers": {},
+      "notes": "Enviado a Wilhelm Gottlieb Becker el 2 de mayo de 1803. Distinto del poema subtitulado Im Norden zu singen."
+    },
+    {
+      "id": "roth-die-legende-vom-heiligen-trinker",
+      "author_id": "joseph-roth",
+      "original_title": "Die Legende vom heiligen Trinker",
+      "display_title_es": "La leyenda del santo bebedor",
+      "publication_year": 1939,
+      "language": "de",
+      "identifiers": {},
+      "notes": "Publicación póstuma."
+    },
+    {
+      "id": "roth-radetzkymarsch",
+      "author_id": "joseph-roth",
+      "original_title": "Radetzkymarsch",
+      "display_title_es": "La marcha Radetzky",
+      "publication_year": 1932,
+      "language": "de",
+      "identifiers": {},
+      "notes": ""
+    },
+    {
+      "id": "goethe-faust-i",
+      "author_id": "johann-wolfgang-von-goethe",
+      "original_title": "Faust. Der Tragödie erster Teil",
+      "display_title_es": "Fausto. Primera parte",
+      "publication_year": 1808,
+      "language": "de",
+      "identifiers": {},
+      "notes": ""
+    },
+    {
+      "id": "goethe-wilhelm-meisters-lehrjahre",
+      "author_id": "johann-wolfgang-von-goethe",
+      "original_title": "Wilhelm Meisters Lehrjahre",
+      "display_title_es": "Los años de aprendizaje de Wilhelm Meister",
+      "publication_year": 1795,
+      "language": "de",
+      "identifiers": {},
+      "notes": "Publicado entre 1795 y 1796."
+    },
+    {
+      "id": "heine-buch-der-lieder",
+      "author_id": "heinrich-heine",
+      "original_title": "Buch der Lieder",
+      "display_title_es": "Libro de los cantares",
+      "publication_year": 1827,
+      "language": "de",
+      "identifiers": {},
+      "notes": ""
+    },
+    {
+      "id": "heine-deutschland-ein-wintermarchen",
+      "author_id": "heinrich-heine",
+      "original_title": "Deutschland. Ein Wintermärchen",
+      "display_title_es": "Alemania. Un cuento de invierno",
+      "publication_year": 1844,
+      "language": "de",
+      "identifiers": {},
+      "notes": ""
+    },
+    {
+      "id": "andersen-eventyr-fortalte-for-born",
+      "author_id": "hans-christian-andersen",
+      "original_title": "Eventyr, fortalte for Børn",
+      "display_title_es": "Cuentos contados para niños",
+      "publication_year": 1835,
+      "language": "da",
+      "identifiers": {},
+      "notes": "Año del primer cuadernillo de la serie."
+    },
+    {
+      "id": "andersen-de-to-baronesser",
+      "author_id": "hans-christian-andersen",
+      "original_title": "De to Baronesser",
+      "display_title_es": "Las dos baronesas",
+      "publication_year": 1848,
+      "language": "da",
+      "identifiers": {},
+      "notes": "Publicado en danés el 25 de noviembre de 1848. En la portada figura 1849."
+    },
+    {
+      "id": "pessoa-mensagem",
+      "author_id": "fernando-pessoa",
+      "original_title": "Mensagem",
+      "display_title_es": "Mensaje",
+      "publication_year": 1934,
+      "language": "pt",
+      "identifiers": {},
+      "notes": ""
+    },
+    {
+      "id": "pessoa-nao-so-vinho",
+      "author_id": "fernando-pessoa",
+      "original_title": "Não só vinho, mas nele o olvido, deito",
+      "display_title_es": "No sólo vino, sino en él el olvido",
+      "publication_year": 1927,
+      "language": "pt",
+      "identifiers": {},
+      "notes": "Oda firmada por el heterónimo Ricardo Reis, fechada el 13 de junio de 1926 y publicada en la revista presença, n.º 6, el 18 de julio de 1927."
+    },
+    {
+      "id": "svevo-la-coscienza-di-zeno",
+      "author_id": "italo-svevo",
+      "original_title": "La coscienza di Zeno",
+      "display_title_es": "La conciencia de Zeno",
+      "publication_year": 1923,
+      "language": "it",
+      "identifiers": {},
+      "notes": ""
+    },
+    {
+      "id": "svevo-vino-generoso",
+      "author_id": "italo-svevo",
+      "original_title": "Vino generoso",
+      "display_title_es": "El vino generoso",
+      "publication_year": 1927,
+      "language": "it",
+      "identifiers": {},
+      "notes": "Primera publicación en La Fiera Letteraria."
+    },
+    {
+      "id": "zweig-die-welt-von-gestern",
+      "author_id": "stefan-zweig",
+      "original_title": "Die Welt von Gestern",
+      "display_title_es": "El mundo de ayer",
+      "publication_year": 1942,
+      "language": "de",
+      "identifiers": {},
+      "notes": "Publicado póstumamente."
+    },
+    {
+      "id": "zweig-schachnovelle",
+      "author_id": "stefan-zweig",
+      "original_title": "Schachnovelle",
+      "display_title_es": "Novela de ajedrez",
+      "publication_year": 1942,
+      "language": "de",
+      "identifiers": {},
+      "notes": "Primera edición publicada en Buenos Aires."
+    },
+    {
+      "id": "grand-dictionnaire-de-cuisine",
+      "author_id": "alexandre-dumas",
+      "original_title": "Grand dictionnaire de cuisine",
+      "display_title_es": "Gran diccionario de cocina",
+      "publication_year": 1873,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "Publicación póstuma. La ficha bibliográfica de la BnF acredita a Alexandre Dumas y a Denis-Joseph Vuillemot como colaborador.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "les-nuits-doctobre",
+      "author_id": "gerard-de-nerval",
+      "original_title": "Les Nuits d’octobre",
+      "display_title_es": "Las noches de octubre",
+      "publication_year": 1852,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "Crónica publicada por entregas en L’Illustration en 1852.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "sylvie-nerval",
+      "author_id": "gerard-de-nerval",
+      "original_title": "Sylvie",
+      "display_title_es": "Sylvie",
+      "publication_year": 1853,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "Publicada en 1853 y recogida después en Les Filles du feu.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "bel-ami-maupassant",
+      "author_id": "guy-de-maupassant",
+      "original_title": "Bel-Ami",
+      "display_title_es": "Bel-Ami",
+      "publication_year": 1885,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "Novela publicada por Victor Havard en París.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "boule-de-suif-maupassant",
+      "author_id": "guy-de-maupassant",
+      "original_title": "Boule de Suif",
+      "display_title_es": "Bola de sebo",
+      "publication_year": 1880,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "Relato publicado en el volumen colectivo Les Soirées de Médan.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "a-rebours-huysmans",
+      "author_id": "joris-karl-huysmans",
+      "original_title": "À rebours",
+      "display_title_es": "A contrapelo",
+      "publication_year": 1884,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "También traducida como Al revés y Contra natura.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "la-bas-huysmans",
+      "author_id": "joris-karl-huysmans",
+      "original_title": "Là-bas",
+      "display_title_es": "Allá lejos",
+      "publication_year": 1891,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "Novela también traducida como Allá abajo.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "les-fleurs-du-mal-baudelaire",
+      "author_id": "charles-baudelaire",
+      "original_title": "Les Fleurs du mal",
+      "display_title_es": "Las flores del mal",
+      "publication_year": 1857,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "La sección «Le Vin» incluye «Le Vin des chiffonniers».",
+      "metadata_status": "full"
+    },
+    {
+      "id": "le-spleen-de-paris-baudelaire",
+      "author_id": "charles-baudelaire",
+      "original_title": "Le Spleen de Paris",
+      "display_title_es": "El esplín de París",
+      "publication_year": 1869,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "Colección póstuma de poemas en prosa, también publicada como Pequeños poemas en prosa.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "le-rouge-et-le-noir-stendhal",
+      "author_id": "stendhal",
+      "original_title": "Le Rouge et le Noir",
+      "display_title_es": "Rojo y negro",
+      "publication_year": 1830,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "Novela publicada a fines de 1830 con fecha editorial de 1831 en la portada de su primera edición.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "la-chartreuse-de-parme-stendhal",
+      "author_id": "stendhal",
+      "original_title": "La Chartreuse de Parme",
+      "display_title_es": "La cartuja de Parma",
+      "publication_year": 1839,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "Novela publicada en dos volúmenes.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "comedie-de-la-soif-rimbaud",
+      "author_id": "arthur-rimbaud",
+      "original_title": "Comédie de la soif",
+      "display_title_es": "Comedia de la sed",
+      "publication_year": 1886,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "Compuesta en mayo de 1872. La primera publicación de una versión se remonta a La Vogue, n.º 7, en 1886. El pasaje se cotejó en la variante del manuscrito autógrafo que conserva la BnF.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "une-saison-en-enfer-rimbaud",
+      "author_id": "arthur-rimbaud",
+      "original_title": "Une saison en enfer",
+      "display_title_es": "Una temporada en el infierno",
+      "publication_year": 1873,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "Libro publicado en Bruselas en 1873.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "lettres-persanes-montesquieu",
+      "author_id": "montesquieu",
+      "original_title": "Lettres persanes",
+      "display_title_es": "Cartas persas",
+      "publication_year": 1721,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "Novela epistolar publicada de forma anónima en 1721.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "de-lesprit-des-lois-montesquieu",
+      "author_id": "montesquieu",
+      "original_title": "De l’esprit des lois",
+      "display_title_es": "Del espíritu de las leyes",
+      "publication_year": 1748,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "Tratado sobre las leyes y sus relaciones con las formas de organización política y social.",
+      "metadata_status": "full"
+    },
+    {
+      "id": "pushkin-eugenio-oneguin",
+      "author_id": "aleksandr-pushkin",
+      "original_title": "Евгений Онегин",
+      "display_title_es": "Eugenio Oneguin",
+      "publication_year": 1833,
+      "language": "ru",
+      "identifiers": {},
+      "notes": "Año de la primera edición completa."
+    },
+    {
+      "id": "pushkin-el-disparo",
+      "author_id": "aleksandr-pushkin",
+      "original_title": "Выстрел",
+      "display_title_es": "El disparo",
+      "publication_year": 1831,
+      "language": "ru",
+      "identifiers": {},
+      "notes": "Publicado en Los relatos de Belkin."
+    },
+    {
+      "id": "goncharov-oblomov",
+      "author_id": "ivan-goncharov",
+      "original_title": "Обломов",
+      "display_title_es": "Oblómov",
+      "publication_year": 1859,
+      "language": "ru",
+      "identifiers": {},
+      "notes": "Novela publicada en 1859."
+    },
+    {
+      "id": "goncharov-una-historia-corriente",
+      "author_id": "ivan-goncharov",
+      "original_title": "Обыкновенная история",
+      "display_title_es": "Una historia corriente",
+      "publication_year": 1847,
+      "language": "ru",
+      "identifiers": {},
+      "notes": "Primera novela de Goncharov."
+    },
+    {
+      "id": "dostoyevsky-el-doble",
+      "author_id": "fyodor-dostoyevsky",
+      "original_title": "Двойник",
+      "display_title_es": "El doble",
+      "publication_year": 1846,
+      "language": "ru",
+      "identifiers": {},
+      "notes": "Primera publicación en 1846. El pasaje también figura en la edición revisada de 1866."
+    },
+    {
+      "id": "baudelaire-del-vino-y-del-hachis",
+      "author_id": "charles-baudelaire",
+      "original_title": "Du vin et du haschisch",
+      "display_title_es": "Del vino y del hachís",
+      "publication_year": 1851,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "Ensayo publicado en Le Messager de l’Assemblée en 1851."
     }
   ],
   "drinks": [
@@ -10477,21 +11743,18 @@
     {
       "id": "cognac",
       "name_es": "Cognac",
-      "aliases": [],
-      "category": "Cóctel",
-      "alcoholic": true,
-      "ingredients": [
-        {
-          "name": "cognac",
-          "amount": 45,
-          "unit": "ml"
-        }
+      "aliases": [
+        "Coñac"
       ],
+      "category": "Destilado o aperitivo",
+      "alcoholic": true,
+      "ingredients": [],
       "steps": [
-        "Sirve a temperatura ambiente o apenas refrescado."
+        "Sirve 45 ml a temperatura ambiente o apenas refrescado."
       ],
       "glassware": "Copa de degustación",
-      "recipe_note": "Receta contemporánea normalizada y redactada para Trago y Letra."
+      "recipe_note": "Servicio directo de coñac con medida contemporánea.",
+      "recipe_status": "serving_only"
     },
     {
       "id": "mint-julep",
@@ -12713,7 +13976,10 @@
       "id": "hock-and-seltzer",
       "name_es": "Hock and Seltzer",
       "aliases": [
-        "Hock & Seltzer"
+        "Hock & Seltzer",
+        "Hock and soda water",
+        "Hock and soda-water",
+        "Vino del Rin con soda"
       ],
       "category": "Bebida literaria",
       "alcoholic": true,
@@ -18097,6 +19363,597 @@
       ],
       "glassware": "Taza resistente al calor",
       "recipe_note": "Adaptación editorial para una taza del preparado de leche de cabra cocida con ron descrito por Iván Zolotariov, recogido por Vikenti Veresáiev en Gógol en la vida, tomo 1, sección 25. Las cantidades de 200 ml y 30 ml son una proporción de la casa; el testimonio no da medidas ni detalla el método especial de cocción. Esta versión reproduce esos dos ingredientes y se distingue de las preparaciones con huevo y azúcar llamadas también gogol-mógol.",
+      "recipe_status": "source_adapted"
+    },
+    {
+      "id": "absinthe-cocktail",
+      "name_es": "Cóctel de absenta",
+      "aliases": [
+        "Absinthe Cocktail"
+      ],
+      "category": "Cóctel",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "absenta",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "agua fría",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "jarabe de goma",
+          "amount": 1,
+          "unit": "dash"
+        },
+        {
+          "name": "amargo Peychaud o Angostura",
+          "amount": 1,
+          "unit": "dash"
+        }
+      ],
+      "steps": [
+        "Añade todos los ingredientes a un vaso mezclador con hielo.",
+        "Remueve hasta enfriar y cuela en una copa fría.",
+        "Exprime la piel de limón sobre la copa y agrégala."
+      ],
+      "glassware": "Copa de cóctel",
+      "recipe_note": "Adaptación en medidas actuales de la receta de Kappeler, Modern American Drinks (1895), p. 28. La fórmula de Congo queda abierta en Manhattan Transfer.",
+      "recipe_status": "source_adapted",
+      "garnish": "Piel de limón"
+    },
+    {
+      "id": "gin-cocktail",
+      "name_es": "Gin Cocktail",
+      "aliases": [
+        "Cóctel de ginebra",
+        "Holland Gin Cocktail",
+        "Gin-Cocktail"
+      ],
+      "category": "Cóctel",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "ginebra de estilo holandés (genever)",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "name": "amargo Angostura o Peychaud",
+          "amount": 2,
+          "unit": "dash"
+        },
+        {
+          "name": "jarabe de goma",
+          "amount": 2,
+          "unit": "dash"
+        }
+      ],
+      "steps": [
+        "Vierte los ingredientes en un vaso mezclador con hielo.",
+        "Remueve hasta enfriar y cuela en una copa de cóctel.",
+        "Exprime un trozo de piel de limón sobre la copa o añade una cereza al marrasquino."
+      ],
+      "glassware": "Copa de cóctel",
+      "recipe_note": "Adaptación en medidas actuales del Holland Gin Cocktail de Kappeler (1895). Hawthorne menciona la familia de cócteles sin especificar la variante.",
+      "recipe_status": "source_adapted",
+      "garnish": "Piel de limón o cereza al marrasquino"
+    },
+    {
+      "id": "gin-and-water",
+      "name_es": "Ginebra con agua",
+      "aliases": [
+        "Gin and Water",
+        "Gin con agua"
+      ],
+      "category": "Bebida literaria",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "ginebra",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "name": "agua fría",
+          "amount": 5,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Sirve la ginebra fría en un vaso corto.",
+        "Añade el agua fría sin gas y remueve con suavidad."
+      ],
+      "glassware": "Vaso corto",
+      "recipe_note": "Adaptación de servicio. El acto I de The Cocktail Party menciona una gota de agua; la medida es contemporánea.",
+      "recipe_status": "source_adapted"
+    },
+    {
+      "id": "babbitt-cocktail",
+      "name_es": "Cóctel de Babbitt",
+      "aliases": [
+        "Babbitt Cocktail"
+      ],
+      "category": "Cóctel",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "ginebra",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "bourbon",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "vermut rojo",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "name": "jugo de naranja",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "amargo de naranja",
+          "amount": 2,
+          "unit": "dash"
+        }
+      ],
+      "steps": [
+        "Enfría el vaso mezclador con hielo y añade los ingredientes.",
+        "Remueve hasta integrar y cuela en una copa fría.",
+        "Perfuma con piel de naranja."
+      ],
+      "glassware": "Copa de cóctel",
+      "recipe_note": "Interpretación de la casa inspirada en el inventario, las naranjas y la comparación con Bronx y Manhattan de Babbitt, capítulo VIII. Las medidas y el servicio son contemporáneos.",
+      "recipe_status": "house",
+      "garnish": "Piel de naranja"
+    },
+    {
+      "id": "metheglin",
+      "name_es": "Hidromiel especiada",
+      "aliases": [
+        "Metheglin",
+        "Hidromiel con especias"
+      ],
+      "category": "Vino o sidra",
+      "alcoholic": true,
+      "ingredients": [],
+      "steps": [
+        "Vierte una porción de hidromiel especiada en una copa limpia.",
+        "Sírvela a la temperatura que indica la botella."
+      ],
+      "glassware": "Copa pequeña",
+      "recipe_note": "Servicio directo de un producto elaborado. Hardy menciona el metheglin casero, sin especificar condimentos.",
+      "recipe_status": "serving_only"
+    },
+    {
+      "id": "rocio-de-mayo",
+      "name_es": "Rocío de mayo",
+      "aliases": [
+        "Rocío de mayo sin alcohol"
+      ],
+      "category": "Cóctel sin alcohol",
+      "alcoholic": false,
+      "ingredients": [
+        {
+          "name": "agua con gas fría",
+          "amount": 90,
+          "unit": "ml"
+        },
+        {
+          "name": "infusión de manzanilla fría",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "name": "jugo de limón",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "miel",
+          "amount": 5,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Disuelve la miel en un poco de infusión tibia y deja enfriar.",
+        "Vierte la infusión, la miel disuelta y el limón sobre hielo.",
+        "Completa con el agua con gas y remueve suavemente."
+      ],
+      "glassware": "Vaso alto",
+      "recipe_note": "Receta sin alcohol de la casa, inspirada en el aire, el rocío y los insectos del poema de Dickinson.",
+      "recipe_status": "house"
+    },
+    {
+      "id": "ponche-de-arrak",
+      "name_es": "Ponche de arrak",
+      "aliases": [
+        "Arrack Punch",
+        "Arrakpunsch",
+        "Ponche caliente de arrak"
+      ],
+      "category": "Cóctel",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "arrak de Batavia",
+          "amount": 40,
+          "unit": "ml"
+        },
+        {
+          "name": "jugo de limón",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "name": "azúcar",
+          "amount": 12,
+          "unit": "g"
+        },
+        {
+          "name": "agua caliente",
+          "amount": 90,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Calienta la taza con un poco de agua y vacíala.",
+        "Disuelve el azúcar en el agua caliente y agrega el jugo de limón.",
+        "Añade el arrak, mezcla y sirve caliente."
+      ],
+      "glassware": "Taza resistente al calor",
+      "recipe_note": "Versión de la casa para el ponche humeante de Hoffmann. El arrak de Batavia y la dilución son elecciones de preparación. Jerry Thomas documenta esos ingredientes en un servicio frío.",
+      "recipe_status": "house"
+    },
+    {
+      "id": "ponche-clasico",
+      "name_es": "Ponche clásico",
+      "aliases": [
+        "Punsch",
+        "Punch",
+        "Ponche caliente",
+        "Ponche de cuatro elementos"
+      ],
+      "category": "Cóctel",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "ron añejo",
+          "amount": 40,
+          "unit": "ml"
+        },
+        {
+          "name": "jugo de limón",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "name": "azúcar",
+          "amount": 12,
+          "unit": "g"
+        },
+        {
+          "name": "agua caliente",
+          "amount": 90,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Disuelve el azúcar en el agua caliente.",
+        "Agrega el jugo de limón y el ron.",
+        "Mezcla y sirve en una taza precalentada."
+      ],
+      "glassware": "Taza resistente al calor",
+      "recipe_note": "Adaptación contemporánea de cuatro ingredientes. Toma como referencia el Hot Jamaica Rum Punch de Kappeler y conserva el destilado, el limón, el azúcar y el agua.",
+      "recipe_status": "source_adapted"
+    },
+    {
+      "id": "cafe-con-ron",
+      "name_es": "Café con ron",
+      "aliases": [
+        "Café arrosé au rhum",
+        "Coffee with rum"
+      ],
+      "category": "Cóctel",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "café negro",
+          "amount": 120,
+          "unit": "ml"
+        },
+        {
+          "name": "ron añejo",
+          "amount": 20,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Vierte el café caliente en una taza precalentada.",
+        "Añade el ron y mezcla suavemente."
+      ],
+      "glassware": "Taza de café",
+      "recipe_note": "Preparación de la casa a partir del pedido de Andreas. La obra identifica el café con ron y la receta fija las medidas.",
+      "recipe_status": "house"
+    },
+    {
+      "id": "aperitivo-anisado-pernod",
+      "name_es": "Pernod",
+      "aliases": [
+        "Anís Pernod",
+        "Pernod anisé",
+        "Aperitivo anisado Pernod"
+      ],
+      "category": "Destilado o aperitivo",
+      "alcoholic": true,
+      "ingredients": [],
+      "steps": [
+        "Sirve el aperitivo anisado Pernod en un vaso.",
+        "Ofrece una jarra de agua fría para que cada persona ajuste la dilución."
+      ],
+      "glassware": "Vaso de aperitivo",
+      "recipe_note": "Servicio contemporáneo con el aperitivo anisado. En la novela se pide por marca y la variante queda abierta.",
+      "recipe_status": "serving_only"
+    },
+    {
+      "id": "ponche-a-la-francesa",
+      "name_es": "Ponche a la francesa",
+      "aliases": [
+        "Punch à la française"
+      ],
+      "category": "Ponche",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "té negro caliente",
+          "amount": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "ron añejo de Jamaica",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "arrak de Batavia",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "jugo de naranja",
+          "amount": 25,
+          "unit": "ml"
+        },
+        {
+          "name": "jugo de limón",
+          "amount": 8,
+          "unit": "ml"
+        },
+        {
+          "name": "azúcar",
+          "amount": 8,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Disuelve el azúcar en el té negro recién hecho.",
+        "Añade los jugos de naranja y limón y remueve.",
+        "Incorpora el ron y el arrak fuera del fuego. Sirve caliente."
+      ],
+      "glassware": "Taza resistente al calor",
+      "recipe_note": "Adaptación por taza de la entrada «Punch» del Gran diccionario de cocina. El té negro puede ser souchong. Se ajustan las proporciones y se omite el flameado de la fórmula impresa.",
+      "recipe_status": "source_adapted"
+    },
+    {
+      "id": "ponche-a-la-dupouy",
+      "name_es": "Ponche a la Dupouy",
+      "aliases": [
+        "Punch à la Dupouy"
+      ],
+      "category": "Ponche",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "vino blanco seco tranquilo",
+          "amount": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "kirsch",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "piña",
+          "amount": 30,
+          "unit": "g"
+        },
+        {
+          "name": "azúcar candi",
+          "amount": 5,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Corta la piña en láminas finas y ponla en una taza resistente al calor.",
+        "Calienta el vino suavemente con el azúcar hasta disolverla.",
+        "Vierte el vino sobre la piña, agrega el kirsch fuera del fuego y sirve tibio."
+      ],
+      "glassware": "Taza resistente al calor",
+      "recipe_note": "Adaptación por taza del Punch à la Dupouy. El texto usa Sillery blanco sin burbujas y ofrece kirsch, coñac o ron como alternativas. Esta versión elige kirsch, ajusta las proporciones y prescinde del flameado.",
+      "recipe_status": "source_adapted"
+    },
+    {
+      "id": "poire-de-domfront",
+      "name_es": "Poiré de Domfront",
+      "aliases": [
+        "Poiré",
+        "Poiré Domfront",
+        "Sidra de pera",
+        "Perry"
+      ],
+      "category": "Vino o sidra",
+      "alcoholic": true,
+      "ingredients": [],
+      "steps": [
+        "Enfría el poiré y sírvelo en copa para apreciar su espuma."
+      ],
+      "glassware": "Copa de vino blanco",
+      "recipe_note": "Servicio directo de la bebida fermentada de pera de Domfront.",
+      "recipe_status": "serving_only"
+    },
+    {
+      "id": "uvas-verdes-en-aguardiente",
+      "name_es": "Uvas verdes en aguardiente",
+      "aliases": [
+        "Verjus à l’eau-de-vie",
+        "Grains de verjus à l’eau-de-vie"
+      ],
+      "category": "Bebida literaria",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "uvas verdes sin madurar",
+          "amount": 30,
+          "unit": "g"
+        },
+        {
+          "name": "aguardiente de uva",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "name": "azúcar",
+          "amount": 8,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Lava y seca las uvas. Pincha cada grano con una brocheta limpia.",
+        "Pon las uvas y el azúcar en un frasco limpio, cúbrelas con el aguardiente y ciérralo.",
+        "Refrigera durante 24 horas y reparte el líquido y las uvas en dos copitas."
+      ],
+      "glassware": "Copita de licor",
+      "recipe_note": "Adaptación breve del servicio de Nerval, con la técnica de cubrir granos de uva con aguardiente y azúcar documentada en 1936. Se usan granos enteros de uva sin madurar. Las proporciones y el tiempo son contemporáneos.",
+      "recipe_status": "source_adapted"
+    },
+    {
+      "id": "duo-de-vespetro-y-ron",
+      "name_es": "Dúo de vespétro y ron",
+      "aliases": [
+        "Vespétro con ron",
+        "Vespetrò y ron"
+      ],
+      "category": "Cóctel",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "vespétro, licor de semillas y cítricos",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "name": "ron añejo",
+          "amount": 25,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Enfría una copa pequeña.",
+        "Remueve el vespétro y el ron con hielo en un vaso mezclador.",
+        "Cuela en la copa y sirve."
+      ],
+      "glassware": "Copa de licor",
+      "recipe_note": "Adaptación del dúo de A contrapelo. Se usa vespétro, un ratafía de semillas y cítricos, y se fija una proporción contemporánea.",
+      "recipe_status": "source_adapted"
+    },
+    {
+      "id": "benedictine",
+      "name_es": "Bénédictine",
+      "aliases": [
+        "Benedictine",
+        "Bénédictine D.O.M."
+      ],
+      "category": "Destilado o aperitivo",
+      "alcoholic": true,
+      "ingredients": [],
+      "steps": [
+        "Vierte 30 ml de Bénédictine en una copa de licor y sirve a temperatura ambiente."
+      ],
+      "glassware": "Copa de licor",
+      "recipe_note": "Servicio directo del licor Bénédictine D.O.M.",
+      "recipe_status": "serving_only"
+    },
+    {
+      "id": "kvas",
+      "name_es": "Kvas",
+      "aliases": [
+        "Kvass",
+        "Квас"
+      ],
+      "category": "Bebida fermentada",
+      "alcoholic": true,
+      "ingredients": [],
+      "steps": [
+        "Enfría la botella.",
+        "Sirve 150 ml despacio en un vaso para conservar la espuma."
+      ],
+      "glassware": "Vaso alto",
+      "recipe_note": "Servicio directo de kvas de pan. La graduación depende del producto.",
+      "recipe_status": "serving_only"
+    },
+    {
+      "id": "ponche-caliente-de-ron",
+      "name_es": "Ponche caliente de ron",
+      "aliases": [
+        "Hot Jamaica Rum Punch",
+        "Ponche jamaicano caliente"
+      ],
+      "category": "Ponche",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "ron añejo de Jamaica",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "name": "jugo de limón",
+          "amount": 10,
+          "unit": "ml"
+        },
+        {
+          "name": "azúcar",
+          "amount": 5,
+          "unit": "g"
+        },
+        {
+          "name": "agua caliente",
+          "amount": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "nuez moscada rallada",
+          "amount": 1,
+          "unit": "pizca"
+        }
+      ],
+      "steps": [
+        "Disuelve el azúcar con el jugo de limón y un poco del agua caliente en una taza resistente.",
+        "Añade el ron y el resto del agua. Remueve y termina con una rodaja de limón y la nuez moscada."
+      ],
+      "glassware": "Taza resistente al calor",
+      "garnish": "Rodaja de limón y nuez moscada",
+      "recipe_note": "Adaptación para una taza de Hot Jamaica Rum Punch, George J. Kappeler, Modern American Drinks, 1895, p. 71. En El doble se identifica el ron.",
       "recipe_status": "source_adapted"
     }
   ],
@@ -24026,6 +25883,830 @@
       "editorial_status": "published",
       "reviewed_by": "investigación editorial web a solicitud de la persona propietaria",
       "reviewed_at": "2026-10-01"
+    },
+    {
+      "id": "john-dos-passos-gin-fizz",
+      "author_id": "john-dos-passos",
+      "drink_id": "gin-fizz",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Un Gin Fizz para Jimmy Herf",
+      "explanation_es": "Ellen se queda con su té y Jimmy pide un Gin Fizz. Las burbujas hacen que Ellen imagine un barco que remonta un río tropical. Da un sorbo y deja Nueva York río abajo.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-john-dos-passos-gin-fizz"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-11-27",
+      "work_id": "john-dos-passos-manhattan-transfer"
+    },
+    {
+      "id": "john-dos-passos-absinthe-cocktail",
+      "author_id": "john-dos-passos",
+      "drink_id": "absinthe-cocktail",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Tres copas en la cocina de Congo",
+      "explanation_es": "Congo aparece con tres copas en una bandeja y brinda por el cóctel de absenta al estilo de Nueva Orleans. Acércate a la mesa de mármol y levanta la tuya.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-john-dos-passos-absinthe-cocktail",
+        "evidencia-john-dos-passos-absinthe-cocktail-2"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-11-27",
+      "work_id": "john-dos-passos-manhattan-transfer"
+    },
+    {
+      "id": "lord-byron-hock-and-seltzer",
+      "author_id": "lord-byron",
+      "drink_id": "hock-and-seltzer",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Vino del Rin con soda para la mañana siguiente",
+      "explanation_es": "En Don Juan, tras el champaña de la víspera, el narrador manda pedir vino blanco del Rin con soda. Llena tu vaso y déjale a Byron la última palabra de la sobremesa.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-lord-byron-hock-and-seltzer"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-11-27",
+      "work_id": "lord-byron-don-juan"
+    },
+    {
+      "id": "nathaniel-hawthorne-brandy-smash",
+      "author_id": "nathaniel-hawthorne",
+      "drink_id": "brandy-smash",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Un Brandy Smash en el Willard’s",
+      "explanation_es": "Entre militares, corresponsales y curiosos, el Willard’s despacha Brandy Smash mientras Washington conversa desde temprano. Acércate con tu vaso de menta y brandy.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-nathaniel-hawthorne-brandy-smash",
+        "evidencia-nathaniel-hawthorne-brandy-smash-2"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-11-27",
+      "work_id": "nathaniel-hawthorne-chiefly-about-war-matters"
+    },
+    {
+      "id": "nathaniel-hawthorne-gin-cocktail",
+      "author_id": "nathaniel-hawthorne",
+      "drink_id": "gin-cocktail",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Gin Cocktail en el salón del hotel",
+      "explanation_es": "En la crónica de Hawthorne se pide un Gin Cocktail entre el murmullo del Willard’s. Sirve esta copa de ginebra y amargo y toma asiento junto a los corresponsales.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-nathaniel-hawthorne-gin-cocktail",
+        "evidencia-nathaniel-hawthorne-gin-cocktail-2"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-11-27",
+      "work_id": "nathaniel-hawthorne-chiefly-about-war-matters"
+    },
+    {
+      "id": "nathaniel-hawthorne-mint-julep",
+      "author_id": "nathaniel-hawthorne",
+      "drink_id": "mint-julep",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Un Mint Julep en Washington",
+      "explanation_es": "La ronda del Willard’s empieza con un Mint Julep en la enumeración de Hawthorne. Arrima el vaso helado y deja que la menta perfume el salón.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-nathaniel-hawthorne-mint-julep"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-11-27",
+      "work_id": "nathaniel-hawthorne-chiefly-about-war-matters"
+    },
+    {
+      "id": "t-s-eliot-gin-and-water",
+      "author_id": "t-s-eliot",
+      "drink_id": "gin-and-water",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Ginebra para el invitado sin nombre",
+      "explanation_es": "En El cóctel, el invitado sin nombre pide ginebra con una gota de agua. Sirve la tuya en un vaso corto y deja que la conversación marque el compás.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-t-s-eliot-gin-and-water"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-11-27",
+      "work_id": "t-s-eliot-the-cocktail-party"
+    },
+    {
+      "id": "sinclair-lewis-babbitt-cocktail",
+      "author_id": "sinclair-lewis",
+      "drink_id": "babbitt-cocktail",
+      "relationship_type": "editorial_pairing",
+      "headline_es": "La jarra de Babbitt",
+      "explanation_es": "George Babbitt exprime naranjas y hace desfilar sus botellas por la despensa. Sirve una copa con el aire de su jarra, a medio camino entre el Bronx y el Manhattan que imagina el anfitrión.",
+      "confidence": "medium",
+      "evidence_ids": [
+        "evidencia-sinclair-lewis-babbitt-cocktail"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-11-27",
+      "work_id": "sinclair-lewis-babbitt"
+    },
+    {
+      "id": "john-keats-claret",
+      "author_id": "john-keats",
+      "drink_id": "bordeaux",
+      "relationship_type": "author_documented",
+      "headline_es": "Un clarete con Keats",
+      "explanation_es": "Woodhouse pide una botella en su café y Keats se entusiasma con el clarete. Sirve un Burdeos tinto y abre una carta, una oda o la conversación que tienes pendiente.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-john-keats-claret"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "samuel-johnson-tea",
+      "author_id": "samuel-johnson",
+      "drink_id": "te",
+      "relationship_type": "author_documented",
+      "headline_es": "Té a la hora de Johnson",
+      "explanation_es": "Samuel Johnson empieza, acompaña y despide el día con té. Deja la tetera al alcance y abre su diccionario por cualquier página.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-samuel-johnson-tea"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "katherine-mansfield-tea",
+      "author_id": "katherine-mansfield",
+      "drink_id": "te",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Una taza en casa de Rosemary",
+      "explanation_es": "La joven que Rosemary invita a casa pide una taza de té y acaba junto al fuego. Prepara la tuya y presta atención a lo que se dice alrededor de la bandeja.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-katherine-mansfield-tea"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-11-27",
+      "work_id": "katherine-mansfield-a-cup-of-tea"
+    },
+    {
+      "id": "katherine-mansfield-whisky",
+      "author_id": "katherine-mansfield",
+      "drink_id": "whiskey",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Whisky solo para Woodifield",
+      "explanation_es": "En La mosca, el jefe saca la botella y sirve un dedo de whisky en cada vaso. Deja la jarra de agua aparte y escucha la historia que Woodifield venía a contar.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-katherine-mansfield-whisky"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-11-27",
+      "work_id": "katherine-mansfield-the-fly"
+    },
+    {
+      "id": "daniel-defoe-rum",
+      "author_id": "daniel-defoe",
+      "drink_id": "ron",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Ron entre las provisiones de Crusoe",
+      "explanation_es": "Crusoe hace inventario de lo que rescata del barco y encuentra ron entre las provisiones. Sirve un poco y juega a decidir qué subirías tú a la balsa.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-daniel-defoe-rum"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-11-27",
+      "work_id": "daniel-defoe-robinson-crusoe"
+    },
+    {
+      "id": "thomas-hardy-mead",
+      "author_id": "thomas-hardy",
+      "drink_id": "mead",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Hidromiel en casa de los Fennel",
+      "explanation_es": "La señora Fennel recibe a los invitados con hidromiel y conoce bien el trabajo que ha puesto en ella. Sirve una copa y arrima la silla antes de que llamen a la puerta.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-thomas-hardy-mead"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-11-27",
+      "work_id": "thomas-hardy-the-three-strangers"
+    },
+    {
+      "id": "thomas-hardy-metheglin",
+      "author_id": "thomas-hardy",
+      "drink_id": "metheglin",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Metheglin para un día cualquiera",
+      "explanation_es": "La señora Fennel reserva la conversación más práctica para el final. Con el lavado de los panales, dice, en casa se las arreglan con hidromiel ligera y metheglin. Sirve una copa especiada al estilo de aquella despensa.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-thomas-hardy-metheglin",
+        "evidencia-thomas-hardy-metheglin-2"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-11-27",
+      "work_id": "thomas-hardy-the-three-strangers"
+    },
+    {
+      "id": "emily-dickinson-rocio-de-mayo",
+      "author_id": "emily-dickinson",
+      "drink_id": "rocio-de-mayo",
+      "relationship_type": "editorial_pairing",
+      "headline_es": "Un vaso de rocío con Dickinson",
+      "explanation_es": "En el poema de Dickinson, el aire marea y el rocío se bebe. Sirve manzanilla, miel y burbujas junto a una ventana abierta, que el verano haga el resto.",
+      "confidence": "medium",
+      "evidence_ids": [
+        "evidencia-emily-dickinson-rocio-de-mayo"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-11-27",
+      "work_id": "emily-dickinson-i-taste-a-liquor-never-brewed"
+    },
+    {
+      "id": "robert-louis-stevenson-ebb-tide-champagne",
+      "author_id": "robert-louis-stevenson",
+      "drink_id": "champagne",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Champaña a bordo de la Farallone",
+      "explanation_es": "En *Bajamar*, de Stevenson y Lloyd Osbourne, la tripulación de la Farallone abre parte del cargamento de champaña. Sirve tu copa antes de que Huish destape la siguiente botella.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-robert-louis-stevenson-ebb-tide-champagne"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-11-27",
+      "work_id": "robert-louis-stevenson-the-ebb-tide"
+    },
+    {
+      "id": "hoffmann-ponche-arrak",
+      "author_id": "eta-hoffmann",
+      "work_id": "hoffmann-der-goldne-topf",
+      "drink_id": "ponche-de-arrak",
+      "relationship_type": "appears_in_work",
+      "headline_es": "El ponche humeante de Veronika",
+      "explanation_es": "Heerbrand saca una botella de arrak, limones y azúcar del bolsillo. Media hora después, Veronika sirve el ponche y el vapor le gana por poco a la conversación.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-hoffmann-ponche-arrak",
+        "evidencia-hoffmann-ponche-arrak-2"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "schiller-ponche-cuatro-elementos",
+      "author_id": "friedrich-schiller",
+      "work_id": "schiller-punschlied",
+      "drink_id": "ponche-clasico",
+      "relationship_type": "appears_in_work",
+      "headline_es": "El ponche de los cuatro elementos",
+      "explanation_es": "Schiller invita a exprimir la estrella del limón y endulzar su acidez. En la taza se encuentran los cuatro elementos del poema, listos para brindar.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-schiller-ponche-cuatro-elementos",
+        "evidencia-schiller-ponche-cuatro-elementos-2"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "roth-cafe-con-ron",
+      "author_id": "joseph-roth",
+      "work_id": "roth-die-legende-vom-heiligen-trinker",
+      "drink_id": "cafe-con-ron",
+      "relationship_type": "appears_in_work",
+      "headline_es": "El café con ron de Andreas",
+      "explanation_es": "Andreas vuelve a la taberna, recupera su antigua voz de cliente y pide un café con ron. Tómalo despacio, como quien se concede el gusto de ser recibido.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-roth-cafe-con-ron"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "roth-pernod",
+      "author_id": "joseph-roth",
+      "work_id": "roth-die-legende-vom-heiligen-trinker",
+      "drink_id": "aperitivo-anisado-pernod",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Dos Pernod en la taberna",
+      "explanation_es": "Un desconocido pide dos Pernod y brinda con Andreas. En la segunda ronda, Andreas se adelanta a la cuenta con toda la solemnidad de un caballero.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-roth-pernod",
+        "evidencia-roth-pernod-2"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "goethe-champagne-auerbach",
+      "author_id": "johann-wolfgang-von-goethe",
+      "work_id": "goethe-faust-i",
+      "drink_id": "champagne",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Champaña en la bodega de Auerbach",
+      "explanation_es": "En la bodega de Auerbach, Brander pide champaña bien espumosa. Dale a las burbujas su entrada en escena antes de que Mefistófeles vuelva a tomar la palabra.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-goethe-champagne-auerbach"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "goethe-ponche-wilhelm-meister",
+      "author_id": "johann-wolfgang-von-goethe",
+      "work_id": "goethe-wilhelm-meisters-lehrjahre",
+      "drink_id": "ponche-clasico",
+      "relationship_type": "editorial_pairing",
+      "headline_es": "Un cuenco entre dos actos",
+      "explanation_es": "Entre el segundo y el tercer acto de la lectura de Wilhelm llega un gran cuenco de ponche. Sirve una taza y elige con qué personaje brindar.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-goethe-ponche-wilhelm-meister"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "heine-ponche-cuento-invierno",
+      "author_id": "heinrich-heine",
+      "work_id": "heine-deutschland-ein-wintermarchen",
+      "drink_id": "ponche-clasico",
+      "relationship_type": "editorial_pairing",
+      "headline_es": "Ponche para un cuento de invierno",
+      "explanation_es": "En la posada de Unna, el ponche humea y al viajero se le despiertan los recuerdos. Abre el poema por ese alto en el camino y sírvelo todavía caliente.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-heine-ponche-cuento-invierno"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "andersen-ponche-almanaque",
+      "author_id": "hans-christian-andersen",
+      "drink_id": "ponche-clasico",
+      "relationship_type": "author_documented",
+      "headline_es": "El ponche de un domingo de marzo",
+      "explanation_es": "Aquel domingo de marzo Andersen come en su cuarto y anota el ponche del día. Deja una taza caliente junto al almanaque y pasa la página.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-andersen-ponche-almanaque"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "andersen-champagne-almanaque",
+      "author_id": "hans-christian-andersen",
+      "drink_id": "champagne",
+      "relationship_type": "author_documented",
+      "headline_es": "Champaña en casa de Bournonville",
+      "explanation_es": "El martes Andersen lee para la princesa Juliane y termina la noche en casa de Bournonville. Sirve la champaña que compartieron y deja abierto el almanaque por marzo.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-andersen-champagne-almanaque"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "andersen-ponche-dos-baronesas",
+      "author_id": "hans-christian-andersen",
+      "work_id": "andersen-de-to-baronesser",
+      "drink_id": "ponche-clasico",
+      "relationship_type": "editorial_pairing",
+      "headline_es": "Un vaso con Madam Levsen",
+      "explanation_es": "En casa del comandante, el marinero que trajo a Elisabeth encuentra un vaso del delicioso ponche de Madam Levsen. Sirve el tuyo con la misma alegría de quien vuelve a puerto.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-andersen-ponche-dos-baronesas"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "pessoa-vino-ricardo-reis",
+      "author_id": "fernando-pessoa",
+      "work_id": "pessoa-nao-so-vinho",
+      "drink_id": "vino",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Vino en la copa de Ricardo Reis",
+      "explanation_es": "Ricardo Reis vierte vino y olvido en una misma copa. La luz de la tarde se apaga al fondo de la oda, un buen momento para leerla a sorbos.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-pessoa-vino-ricardo-reis"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "svevo-cognac-zeno",
+      "author_id": "italo-svevo",
+      "work_id": "svevo-la-coscienza-di-zeno",
+      "drink_id": "cognac",
+      "relationship_type": "appears_in_work",
+      "headline_es": "La botella de coñac de Giovanna",
+      "explanation_es": "Giovanna muestra que la botella sigue intacta. Zeno la descorcha y se sirve una copa de aquel líquido dorado, preludio de una conversación que pronto cambia de tono.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-svevo-cognac-zeno"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "svevo-vino-generoso",
+      "author_id": "italo-svevo",
+      "work_id": "svevo-vino-generoso",
+      "drink_id": "vino",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Una copa en el banquete de Svevo",
+      "explanation_es": "En el banquete de bodas de *El vino generoso*, el narrador vuelve a servirse. Llena tu copa y escucha cómo la sobremesa cambia de rumbo.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-svevo-vino-generoso",
+        "evidencia-svevo-vino-generoso-2"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "zweig-cafe-el-mundo-de-ayer",
+      "author_id": "stefan-zweig",
+      "work_id": "zweig-die-welt-von-gestern",
+      "drink_id": "cafe",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Una taza y los periódicos de Viena",
+      "explanation_es": "Para el joven Zweig, una taza daba entrada a un salón lleno de periódicos y conversaciones. Sirve el café, despliega la lectura y deja que la mesa se vuelva vienesa.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-zweig-cafe-el-mundo-de-ayer"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "dumas-ponche-a-la-francesa",
+      "author_id": "alexandre-dumas",
+      "work_id": "grand-dictionnaire-de-cuisine",
+      "drink_id": "ponche-a-la-francesa",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Ponche a la francesa, con obleas de almendra",
+      "explanation_es": "Sirve el té cítrico con ron y arrak bien caliente. En el *Gran diccionario de cocina*, una cesta de obleas de almendra acompaña a la ponchera.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-dumas-ponche-a-la-francesa-1",
+        "evidencia-dumas-ponche-a-la-francesa-2"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "dumas-ponche-a-la-dupouy",
+      "author_id": "alexandre-dumas",
+      "work_id": "grand-dictionnaire-de-cuisine",
+      "drink_id": "ponche-a-la-dupouy",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Piña y kirsch para el ponche a la Dupouy",
+      "explanation_es": "Las láminas de piña reciben vino blanco y un chorrito de kirsch. Prueba un sorbo y rescata al final la fruta perfumada.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-dumas-ponche-a-la-dupouy-1"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "nerval-poire",
+      "author_id": "gerard-de-nerval",
+      "work_id": "les-nuits-doctobre",
+      "drink_id": "poire-de-domfront",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Poiré espumoso en Les Halles",
+      "explanation_es": "Mientras despierta Les Halles, llega el poiré de Domfront. Sirve una copa fría y mira subir la espuma que al narrador le recuerda al champaña.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-nerval-poire-1"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "nerval-verjus-aguardiente",
+      "author_id": "gerard-de-nerval",
+      "work_id": "les-nuits-doctobre",
+      "drink_id": "uvas-verdes-en-aguardiente",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Un petit verjus chez Paul Niquet",
+      "explanation_es": "En el local de Paul Niquet, una copita rebota y rueda el aguardiente. Sirve la tuya con los granos de uva enteros y déjala bien puesta en la mesa.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-nerval-verjus-aguardiente-1",
+        "evidencia-nerval-verjus-aguardiente-2"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "maupassant-ron-bel-ami",
+      "author_id": "guy-de-maupassant",
+      "work_id": "bel-ami-maupassant",
+      "drink_id": "ron",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Un ron y el periódico de Duroy",
+      "explanation_es": "Georges Duroy se sienta entre los primeros clientes, pide un ron y llama al mozo para que le traiga La Vie Française. Abre el periódico con él.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-maupassant-ron-bel-ami-1"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "maupassant-cerveza-bel-ami",
+      "author_id": "guy-de-maupassant",
+      "work_id": "bel-ami-maupassant",
+      "drink_id": "cerveza",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Una cerveza en la redacción",
+      "explanation_es": "Entre partidas y pedidos de bocks, Duroy se toma una cerveza con sus nuevos colegas. Sírvela fría para el primer brindis en la redacción.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-maupassant-cerveza-bel-ami-1"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "huysmans-duo-vespetro-ron",
+      "author_id": "joris-karl-huysmans",
+      "work_id": "a-rebours-huysmans",
+      "drink_id": "duo-de-vespetro-y-ron",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Un dúo de vespétro y ron",
+      "explanation_es": "En el órgano de boca de Des Esseintes, el ron hace de viola y el vespétro de violonchelo. Prueba las dos notas juntas en una copa pequeña.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-huysmans-duo-vespetro-ron-1",
+        "evidencia-huysmans-duo-vespetro-ron-2"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "huysmans-benedictine",
+      "author_id": "joris-karl-huysmans",
+      "work_id": "a-rebours-huysmans",
+      "drink_id": "benedictine",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Bénédictine en la botella de los abades",
+      "explanation_es": "Des Esseintes toma del estante la botella verde de Bénédictine, con su sello rojo, y bebe un poco del licor azafranado. Sírvelo en una copa de licor y detente en el aroma.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-huysmans-benedictine-1"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "baudelaire-vino-chiffonniers",
+      "author_id": "charles-baudelaire",
+      "work_id": "les-fleurs-du-mal-baudelaire",
+      "drink_id": "vino",
+      "relationship_type": "appears_in_work",
+      "headline_es": "El vino de los traperos",
+      "explanation_es": "Bajo un farol de París, un trapero marcha como si desfilara al son de los tambores. Sirve una copa de vino y acompaña su paseo nocturno.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-baudelaire-vino-chiffonniers-1"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "stendhal-ponche-mathilde",
+      "author_id": "stendhal",
+      "work_id": "le-rouge-et-le-noir-stendhal",
+      "drink_id": "ponche-clasico",
+      "relationship_type": "editorial_pairing",
+      "headline_es": "El ponche que imagina Mathilde",
+      "explanation_es": "Mathilde se propone tomar ponche y bailar mucho. Sirve una taza de ponche antes de que cambie la música y empiece la próxima contradanza.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-stendhal-ponche-mathilde-1"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "rimbaud-absenta-comedie-soif",
+      "author_id": "arthur-rimbaud",
+      "work_id": "comedie-de-la-soif-rimbaud",
+      "drink_id": "absenta-con-agua",
+      "relationship_type": "editorial_pairing",
+      "headline_es": "La absenta de los pilares verdes",
+      "explanation_es": "Los amigos de *Comedia de la sed* invitan a buscar la absenta de los pilares verdes. Deja caer un hilo de agua fría en tu copa y mira cómo cambia el paisaje.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-rimbaud-absenta-comedie-soif-1"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "montesquieu-cafe-cartas-persas",
+      "author_id": "montesquieu",
+      "work_id": "lettres-persanes-montesquieu",
+      "drink_id": "cafe",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Café, noticias y ajedrez",
+      "explanation_es": "En las cafeterías que describe Usbek circulan noticias y se juegan partidas de ajedrez. Pide un café en la pausa entre dos jugadas.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-montesquieu-cafe-cartas-persas-1"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "montesquieu-vino-cartas-persas",
+      "author_id": "montesquieu",
+      "work_id": "lettres-persanes-montesquieu",
+      "drink_id": "vino",
+      "relationship_type": "appears_in_work",
+      "headline_es": "El vino y los impuestos de París",
+      "explanation_es": "Usbek le escribe a Rhédi sobre el precio del vino parisino y convierte la cuenta de la taberna en materia de sátira. Lee su carta con una copa a mano.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-montesquieu-vino-cartas-persas-1"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "pushkin-oneguin-champana",
+      "author_id": "aleksandr-pushkin",
+      "work_id": "pushkin-eugenio-oneguin",
+      "drink_id": "champagne",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Una copa para Oneguin y Lenski",
+      "explanation_es": "Lenski llega en trineo y a la mesa de *Eugenio Oneguin* traen una botella helada de la viuda Clicquot o de Moët. Sirve una copa para acompañar el brindis.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-pushkin-oneguin-champana-1"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "pushkin-oneguin-burdeos",
+      "author_id": "aleksandr-pushkin",
+      "work_id": "pushkin-eugenio-oneguin",
+      "drink_id": "bordeaux",
+      "relationship_type": "appears_in_work",
+      "headline_es": "El Burdeos del narrador",
+      "explanation_es": "Tras celebrar las burbujas en *Eugenio Oneguin*, el narrador vuelve a su Burdeos. Llena una copa mientras el poema cambia el bullicio del brindis por la compañía de un viejo amigo.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-pushkin-oneguin-burdeos-1"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "pushkin-disparo-ponche",
+      "author_id": "aleksandr-pushkin",
+      "work_id": "pushkin-el-disparo",
+      "drink_id": "ponche-clasico",
+      "relationship_type": "editorial_pairing",
+      "headline_es": "Ponche para una mano de naipes",
+      "explanation_es": "Lee *El disparo* con una taza de ponche. En las noches del regimiento se reparten los naipes, se llenan los vasos y siempre queda una historia para la siguiente mano.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-pushkin-disparo-ponche-1"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "goncharov-oblomov-kvas",
+      "author_id": "ivan-goncharov",
+      "work_id": "goncharov-oblomov",
+      "drink_id": "kvas",
+      "relationship_type": "appears_in_work",
+      "headline_es": "El vaso de kvas de Oblómov",
+      "explanation_es": "Zajar trae el kvas desde el aparador e Iliá Ilich le devuelve el vaso después de beber. Sirve el tuyo bien fresco y hazle sitio a una pausa al ritmo de *Oblómov*.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-goncharov-oblomov-kvas-1"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "dostoyevsky-doble-ponche-ron",
+      "author_id": "fyodor-dostoyevsky",
+      "work_id": "dostoyevsky-el-doble",
+      "drink_id": "ponche-caliente-de-ron",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Ponche para Goliadkin y su doble",
+      "explanation_es": "En *El doble*, Petrushka trae ron y Goliadkin comparte el ponche con un invitado que se le parece demasiado. Prepara una taza para el próximo capítulo.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-dostoyevsky-doble-ponche-ron-1",
+        "evidencia-dostoyevsky-doble-ponche-ron-2"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "dostoyevsky-karamazov-champana",
+      "author_id": "fyodor-dostoyevsky",
+      "work_id": "the-brothers-karamazov",
+      "drink_id": "champagne",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Champaña para el camino a Mókroie",
+      "explanation_es": "En *Los hermanos Karamázov*, Dmitri manda preparar tres docenas de botellas para su viaje a Mókroie. Abre una y sigue el apuro de ese encargo en la primera copa.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-dostoyevsky-karamazov-champana-1"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial manual",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "baudelaire-vino-ensayo",
+      "author_id": "charles-baudelaire",
+      "work_id": "baudelaire-del-vino-y-del-hachis",
+      "drink_id": "vino",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Cuando el vino toma la palabra",
+      "explanation_es": "En *Del vino y del hachís*, Baudelaire deja que el vino hable y cuente de dónde viene. Sirve una copa y dale un turno en la conversación.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-baudelaire-vino-ensayo"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-11-27"
     }
   ],
   "evidence": [
@@ -28866,6 +31547,652 @@
       "evidence_kind": "paraphrase",
       "supports_claim": true,
       "checked_at": "2026-10-01"
+    },
+    {
+      "id": "evidencia-john-dos-passos-gin-fizz",
+      "recommendation_id": "john-dos-passos-gin-fizz",
+      "source_id": "fuente-dos-passos-manhattan-transfer",
+      "claim": "Ellen sigue con su té, sugiere el Gin Fizz a Jimmy y él lo pide al camarero.",
+      "locator": "Segunda parte, III, «Nine Day’s Wonder», diálogo de Ellen y Jimmy al levantarse Oglethorpe.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-john-dos-passos-absinthe-cocktail",
+      "recommendation_id": "john-dos-passos-absinthe-cocktail",
+      "source_id": "fuente-dos-passos-manhattan-transfer",
+      "claim": "Se propone pedir un cóctel de absenta en Mouquin’s. En otro pasaje, Congo lleva tres copas y presenta el cóctel como se prepara en Nueva Orleans.",
+      "locator": "Secuencias identificables por Mouquin’s y por el brindis de Congo en la cocina con Jimmy y Ellen.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-john-dos-passos-absinthe-cocktail-2",
+      "recommendation_id": "john-dos-passos-absinthe-cocktail",
+      "source_id": "fuente-kappeler-modern-american-drinks",
+      "claim": "Kappeler documenta una receta independiente con absenta, agua, jarabe de goma y amargo, terminada con piel de limón.",
+      "locator": "p. 28, entrada «Absinthe Cocktail».",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-lord-byron-hock-and-seltzer",
+      "recommendation_id": "lord-byron-hock-and-seltzer",
+      "source_id": "fuente-byron-don-juan",
+      "claim": "El narrador propone pedir hock con agua de soda en un aparte sobre la mañana posterior a beber champaña.",
+      "locator": "Canto II, estrofas CLXXIX y CLXXX.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-nathaniel-hawthorne-brandy-smash",
+      "recommendation_id": "nathaniel-hawthorne-brandy-smash",
+      "source_id": "fuente-hawthorne-chiefly-about-war-matters",
+      "claim": "La crónica enumera el Brandy Smash entre las bebidas solicitadas en el Willard’s Hotel.",
+      "locator": "Pasaje sobre los salones del Willard’s Hotel, en Washington, y la lista de bebidas de la casa.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-nathaniel-hawthorne-brandy-smash-2",
+      "recommendation_id": "nathaniel-hawthorne-brandy-smash",
+      "source_id": "fuente-kappeler-modern-american-drinks",
+      "claim": "Kappeler registra una versión independiente del Brandy Smash elaborada con brandy, menta, azúcar, agua e hielo.",
+      "locator": "p. 102, entrada «Brandy Smash (No. 1)».",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-nathaniel-hawthorne-gin-cocktail",
+      "recommendation_id": "nathaniel-hawthorne-gin-cocktail",
+      "source_id": "fuente-hawthorne-chiefly-about-war-matters",
+      "claim": "La crónica enumera el Gin Cocktail entre las bebidas solicitadas en el Willard’s Hotel.",
+      "locator": "Pasaje sobre los salones del Willard’s Hotel, en Washington, y la lista de bebidas de la casa.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-nathaniel-hawthorne-gin-cocktail-2",
+      "recommendation_id": "nathaniel-hawthorne-gin-cocktail",
+      "source_id": "fuente-kappeler-modern-american-drinks",
+      "claim": "El Holland Gin Cocktail de Kappeler combina ginebra holandesa, amargo y jarabe de goma, con piel de limón o cereza.",
+      "locator": "Entrada «Holland Gin Cocktail», entre «Delmonico Cocktail» y «Old-Fashioned Holland Gin Cocktail».",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-nathaniel-hawthorne-mint-julep",
+      "recommendation_id": "nathaniel-hawthorne-mint-julep",
+      "source_id": "fuente-hawthorne-chiefly-about-war-matters",
+      "claim": "Hawthorne abre la enumeración de pedidos habituales del hotel con un Mint Julep.",
+      "locator": "Pasaje sobre los salones del Willard’s Hotel, en Washington, y la lista de bebidas de la casa.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-t-s-eliot-gin-and-water",
+      "recommendation_id": "t-s-eliot-gin-and-water",
+      "source_id": "fuente-eliot-the-cocktail-party",
+      "claim": "El invitado sin identificar elige ginebra y solicita una gota de agua en el acto I.",
+      "locator": "Acto I, escena I, primer diálogo entre Edward y el invitado sobre la bebida.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-sinclair-lewis-babbitt-cocktail",
+      "recommendation_id": "sinclair-lewis-babbitt-cocktail",
+      "source_id": "fuente-sinclair-lewis-babbitt",
+      "claim": "Babbitt pica hielo y exprime naranjas antes de preparar una jarra. Su inventario incluye ginebra, bourbon, vermut italiano y amargo de naranja. Su comparación con Bronx y Manhattan inspira una preparación de la casa.",
+      "locator": "Capítulo VIII, preparación de la jarra en la despensa antes de la cena.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-john-keats-claret",
+      "recommendation_id": "john-keats-claret",
+      "source_id": "fuente-john-keats-letter-claret",
+      "claim": "Keats cuenta que Richard Woodhouse pidió una botella de clarete y expresa directamente su gusto por ese vino.",
+      "locator": "Carta a George y Georgiana Keats iniciada el 14 de febrero de 1819, párrafo que empieza con la visita de Woodhouse a su café.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-samuel-johnson-tea",
+      "recommendation_id": "samuel-johnson-tea",
+      "source_id": "fuente-samuel-johnson-hanway-tea",
+      "claim": "Johnson se declara bebedor habitual de té y dice que lo toma por la mañana, durante la tarde y al final del día.",
+      "locator": "Párrafo [1], autorretrato del bebedor de té al comienzo de la reseña.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-katherine-mansfield-tea",
+      "recommendation_id": "katherine-mansfield-tea",
+      "source_id": "fuente-katherine-mansfield-short-stories",
+      "claim": "La joven pide té, declina el brandy y toma el té que le sirven en casa de Rosemary Fell.",
+      "locator": "«A Cup of Tea», escena junto a la chimenea y pasaje inmediatamente posterior al servicio.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-katherine-mansfield-whisky",
+      "recommendation_id": "katherine-mansfield-whisky",
+      "source_id": "fuente-katherine-mansfield-short-stories",
+      "claim": "El jefe sirve whisky a Woodifield y le dice que lo beba solo.",
+      "locator": "«The Fly», conversación de Woodifield con el jefe al comienzo del cuento.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-daniel-defoe-rum",
+      "recommendation_id": "daniel-defoe-rum",
+      "source_id": "fuente-daniel-defoe-robinson-crusoe",
+      "claim": "El ron aparece entre los suministros que Crusoe recupera del buque.",
+      "locator": "Capítulo IV, «First Weeks on the Island», inventario de víveres recuperados del barco.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-thomas-hardy-mead",
+      "recommendation_id": "thomas-hardy-mead",
+      "source_id": "fuente-thomas-hardy-three-strangers",
+      "claim": "La hidromiel que se ofrece en la reunión es elogiada y la señora Fennel explica el esfuerzo de elaborarla.",
+      "locator": "«The Three Strangers», intercambio en que la señora Fennel valora la hidromiel servida.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-thomas-hardy-metheglin",
+      "recommendation_id": "thomas-hardy-metheglin",
+      "source_id": "fuente-thomas-hardy-three-strangers",
+      "claim": "Fennel menciona el metheglin como bebida doméstica que se puede obtener con los lavados de los panales. La escena distingue esa mención de la hidromiel servida.",
+      "locator": "«The Three Strangers», diálogo sobre «small mead and metheglin for common use».",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-thomas-hardy-metheglin-2",
+      "recommendation_id": "thomas-hardy-metheglin",
+      "source_id": "fuente-kenelm-digby-closet-opened",
+      "claim": "El recetario de Digby documenta variantes de metheglin con especias o hierbas. La ficha propone servir un producto de ese tipo.",
+      "locator": "Entradas con título «To make Metheglin» y «To make good Metheglin».",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-emily-dickinson-rocio-de-mayo",
+      "recommendation_id": "emily-dickinson-rocio-de-mayo",
+      "source_id": "fuente-emily-dickinson-liquor-never-brewed",
+      "claim": "El poema presenta una bebida imaginaria y convierte el aire y el rocío en imágenes de embriaguez. Esas imágenes motivan un maridaje sin alcohol de la casa.",
+      "locator": "Manuscrito Houghton Library 72a, Fr207, primera y segunda estrofas.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-robert-louis-stevenson-ebb-tide-champagne",
+      "recommendation_id": "robert-louis-stevenson-ebb-tide-champagne",
+      "source_id": "fuente-stevenson-osbourne-the-ebb-tide",
+      "claim": "Davis y Huish consumen champaña del cargamento; al abrir más botellas, se descubre agua en lugar de vino.",
+      "locator": "Primera parte, capítulos V «The Cargo of Champagne» y VI «The Partners».",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-hoffmann-ponche-arrak",
+      "recommendation_id": "hoffmann-ponche-arrak",
+      "source_id": "fuente-hoffmann-goldne-topf",
+      "claim": "Heerbrand lleva arrak, limones y azúcar. Veronika sirve el ponche humeante. El texto no fija cantidades ni origen del destilado.",
+      "locator": "Novena vigilia, visita de Heerbrand a casa del conrector Paulmann.",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-11-27",
+      "support_excerpt": "eine Flasche Arrak, Zitronen und Zucker"
+    },
+    {
+      "id": "evidencia-hoffmann-ponche-arrak-2",
+      "recommendation_id": "hoffmann-ponche-arrak",
+      "source_id": "fuente-jerry-thomas-guide-1862",
+      "claim": "La receta histórica n.º 52 usa arrak de Batavia, limón, azúcar y agua. Sirve como referencia para la adaptación caliente de la casa.",
+      "locator": "Sección Cold Punch, n.º 52, Arrack Punch.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-schiller-ponche-cuatro-elementos",
+      "recommendation_id": "schiller-ponche-cuatro-elementos",
+      "source_id": "fuente-schiller-punschlied",
+      "claim": "El poema enumera limón, azúcar, agua y destilado (Geist). El tipo de destilado y la proporción quedan abiertos.",
+      "locator": "Estrofas segunda a quinta, del limón al Geist.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-schiller-ponche-cuatro-elementos-2",
+      "recommendation_id": "schiller-ponche-cuatro-elementos",
+      "source_id": "fuente-kappeler-modern-american-drinks",
+      "claim": "La preparación de Kappeler sirve como referencia independiente para el servicio caliente con ron. La adaptación de cuatro ingredientes omite la nuez moscada.",
+      "locator": "Sección Hot Drinks, Hot Jamaica Rum Punch.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-roth-cafe-con-ron",
+      "recommendation_id": "roth-cafe-con-ron",
+      "source_id": "fuente-roth-heiliger-trinker",
+      "claim": "Andreas vuelve a la taberna y pide café con ron, que efectivamente le sirven.",
+      "locator": "Regreso de Andreas a la taberna, después de que se prepara para celebrar su supuesto cumpleaños.",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-11-27",
+      "support_excerpt": "café, arroseé rhum"
+    },
+    {
+      "id": "evidencia-roth-pernod",
+      "recommendation_id": "roth-pernod",
+      "source_id": "fuente-roth-heiliger-trinker",
+      "claim": "Andreas y su interlocutor brindan con Pernod. Andreas paga la segunda ronda. El texto identifica la marca sin precisar variante ni dilución.",
+      "locator": "Conversación en la taberna con el hombre que contrata a Andreas para la mudanza.",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-11-27",
+      "support_excerpt": "Und er bestellte zwei Pernods"
+    },
+    {
+      "id": "evidencia-roth-pernod-2",
+      "recommendation_id": "roth-pernod",
+      "source_id": "fuente-pernod-aperitif-anise",
+      "claim": "El aperitivo anisado de Pernod sirve como referencia de servicio contemporáneo para la marca que nombra el relato.",
+      "locator": "Sección de presentación del aperitivo anisado Pernod.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-goethe-champagne-auerbach",
+      "recommendation_id": "goethe-champagne-auerbach",
+      "source_id": "fuente-goethe-faust-erster-teil",
+      "claim": "Brander pide champaña espumosa en la bodega de Auerbach.",
+      "locator": "Escena Auerbachs Keller in Leipzig, pedido de Brander.",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-11-27",
+      "support_excerpt": "Ich will Champagner Wein, / Und recht moussierend soll er seyn!"
+    },
+    {
+      "id": "evidencia-goethe-ponche-wilhelm-meister",
+      "recommendation_id": "goethe-ponche-wilhelm-meister",
+      "source_id": "fuente-goethe-wilhelm-meister-lehrjahre",
+      "claim": "La reunión recibe un cuenco de ponche entre actos. La obra no indica el destilado ni la receta y el servicio es un maridaje contemporáneo.",
+      "locator": "Pasaje de la lectura colectiva, al pasar del segundo al tercer acto.",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-11-27",
+      "support_excerpt": "Zwischen dem zweiten und dritten Akt kam der Punsch in einem großen Napfe"
+    },
+    {
+      "id": "evidencia-heine-ponche-cuento-invierno",
+      "recommendation_id": "heine-ponche-cuento-invierno",
+      "source_id": "fuente-heine-deutschland-wintermarchen",
+      "claim": "En el Caput X, el ponche servido en Unna evoca recuerdos. El poema no fija su composición y la preparación es un maridaje.",
+      "locator": "Caput X, escena de la posada y encuentro con la muchacha de voz westfaliana.",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-11-27",
+      "support_excerpt": "Viel süße Erinnerung dampfte der Punsch"
+    },
+    {
+      "id": "evidencia-andersen-ponche-almanaque",
+      "recommendation_id": "andersen-ponche-almanaque",
+      "source_id": "fuente-andersen-almanakker",
+      "claim": "Andersen anota que bebió ponche el domingo 10 de marzo de 1844. Es un registro personal de la bebida genérica, sin fórmula o destilado identificados.",
+      "locator": "Marzo de 1844, domingo 10.",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-11-27",
+      "support_excerpt": "Eensom, forladt, drukket Punsch!"
+    },
+    {
+      "id": "evidencia-andersen-champagne-almanaque",
+      "recommendation_id": "andersen-champagne-almanaque",
+      "source_id": "fuente-andersen-almanakker",
+      "claim": "Andersen escribe que él y otros invitados bebieron champaña en casa de Bournonville el martes 12 de marzo de 1844.",
+      "locator": "Marzo de 1844, martes 12.",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-11-27",
+      "support_excerpt": "hos Bournonville med Holst, Meyer &, hvor vi drak Champagne"
+    },
+    {
+      "id": "evidencia-andersen-ponche-dos-baronesas",
+      "recommendation_id": "andersen-ponche-dos-baronesas",
+      "source_id": "fuente-andersen-de-to-baronesser",
+      "claim": "El narrador atribuye a Madam Levsen el ponche ofrecido al marinero en casa del comandante. El texto no indica composición y la preparación es un maridaje.",
+      "locator": "Tercera parte de la edición digital, pasaje de Keike y el marinero que trae a Elisabeth desde Dagebüll.",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-11-27",
+      "support_excerpt": "saa deiligt, som Madam Levsen kunde lave det"
+    },
+    {
+      "id": "evidencia-pessoa-vino-ricardo-reis",
+      "recommendation_id": "pessoa-vino-ricardo-reis",
+      "source_id": "fuente-pessoa-poemas-ricardo-reis",
+      "claim": "La voz de Ricardo Reis vierte vino y olvido en la copa. La oda no determina variedad ni procedencia del vino.",
+      "locator": "Odas publicadas por Pessoa, poema 21, p. 27, primer verso.",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-11-27",
+      "support_excerpt": "Não só vinho, mas nele o olvido, deito"
+    },
+    {
+      "id": "evidencia-svevo-cognac-zeno",
+      "recommendation_id": "svevo-cognac-zeno",
+      "source_id": "fuente-svevo-la-coscienza-di-zeno",
+      "claim": "Giovanna trae coñac. Zeno abre la botella y se sirve una copa. Luego sirve a Giovanna, que vacía su copa.",
+      "locator": "Capítulo Il fumo, conversación con Giovanna en la clínica.",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-11-27",
+      "support_excerpt": "questa bottiglia di cognac"
+    },
+    {
+      "id": "evidencia-svevo-vino-generoso",
+      "recommendation_id": "svevo-vino-generoso",
+      "source_id": "fuente-svevo-vino-generoso",
+      "claim": "El narrador bebe y vuelve a servirse vino durante el banquete de bodas. La escena sostiene un vínculo con vino genérico.",
+      "locator": "Banquete de bodas, pasaje entre el altercado familiar y la intervención de Giovanni.",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-11-27",
+      "support_excerpt": "Prolungai l’atto versando nel bicchiere dell’altro vino"
+    },
+    {
+      "id": "evidencia-svevo-vino-generoso-2",
+      "recommendation_id": "svevo-vino-generoso",
+      "source_id": "fuente-ens-svevo-vino-generoso",
+      "claim": "El fragmento reproduce la escena del banquete y el movimiento del vino de la botella al vaso.",
+      "locator": "P. 8, fragmento de Vino generoso.",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-zweig-cafe-el-mundo-de-ayer",
+      "recommendation_id": "zweig-cafe-el-mundo-de-ayer",
+      "source_id": "fuente-zweig-die-welt-von-gestern",
+      "claim": "Zweig recuerda las horas que pasaba con otros jóvenes en el café vienés y describe una taza de café como el precio de entrada a periódicos y conversaciones.",
+      "locator": "Capítulo Die Schule im vorigen Jahrhundert, pasaje que comienza explicando qué distingue al café vienés.",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-11-27",
+      "support_excerpt": "für eine billige Schale Kaffee zugänglicher Klub"
+    },
+    {
+      "id": "evidencia-dumas-ponche-a-la-francesa-1",
+      "recommendation_id": "dumas-ponche-a-la-francesa",
+      "source_id": "fuente-dumas-diccionario-punch",
+      "claim": "La entrada da una fórmula a la francesa con azúcar, ron de Jamaica, té, dos cítricos y arrak de Batavia, y aconseja servirla caliente con obleas de almendra.",
+      "locator": "Entrada «Punch», párrafos «Voici la meilleure formule» y «Ajoutez-y finalement»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-dumas-ponche-a-la-francesa-2",
+      "recommendation_id": "dumas-ponche-a-la-francesa",
+      "source_id": "fuente-dumas-diccionario-bnf",
+      "claim": "La edición póstuma reúne la entrada «Punch» en el diccionario atribuido a Alexandre Dumas con la colaboración de Denis-Joseph Vuillemot.",
+      "locator": "Portada y entrada «Punch»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-dumas-ponche-a-la-dupouy-1",
+      "recommendation_id": "dumas-ponche-a-la-dupouy",
+      "source_id": "fuente-dumas-diccionario-punch",
+      "claim": "La variante a la Dupouy especifica piña en láminas, azúcar candi y Sillery blanco tranquilo. Ofrece kirsch, coñac o ron como alternativas.",
+      "locator": "Entrada «Punch», subtítulo «Punch à la Dupouy»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-nerval-poire-1",
+      "recommendation_id": "nerval-poire",
+      "source_id": "fuente-nerval-nuits-octobre",
+      "claim": "En el mercado se anuncia que acaba de llegar el poiré. El narrador atribuye la bebida a Domfront y compara su espuma con la del champaña.",
+      "locator": "Capítulo XI, «La Halle», diálogo con el vendedor de sidra",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-nerval-verjus-aguardiente-1",
+      "recommendation_id": "nerval-verjus-aguardiente",
+      "source_id": "fuente-nerval-nuits-octobre",
+      "claim": "El vaso pedido como un petit verjus contiene granos de uva agria en aguardiente. La escena describe el servicio y la caída del vaso.",
+      "locator": "Capítulo XV, «Paul Niquet», la clienta pide un petit verjus",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-nerval-verjus-aguardiente-2",
+      "recommendation_id": "nerval-verjus-aguardiente",
+      "source_id": "fuente-bois-vins-raisins-1936",
+      "claim": "Como preparación independiente, el artículo describe cubrir uvas enteras y azúcar con aguardiente o Fine Champagne.",
+      "locator": "P. 252, «Confiserie», Raisins à l’eau-de-vie",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-maupassant-ron-bel-ami-1",
+      "recommendation_id": "maupassant-ron-bel-ami",
+      "source_id": "fuente-maupassant-bel-ami",
+      "claim": "Duroy pide explícitamente ron y solicita La Vie Française. La mención paralela de absenta es una comparación.",
+      "locator": "Primera parte, capítulo IV, Duroy busca el periódico",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-maupassant-cerveza-bel-ami-1",
+      "recommendation_id": "maupassant-cerveza-bel-ami",
+      "source_id": "fuente-maupassant-bel-ami",
+      "claim": "Duroy bebe una cerveza con sus nuevos colegas y pregunta a su amigo dónde encuentra al director.",
+      "locator": "Primera parte, capítulo III, presentación en La Vie Française",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-huysmans-duo-vespetro-ron-1",
+      "recommendation_id": "huysmans-duo-vespetro-ron",
+      "source_id": "fuente-huysmans-a-rebours-iv",
+      "claim": "Des Esseintes combina sabores y describe dúos de vespétro y ron. Asocia el vespétro con el violonchelo y el ron con la viola.",
+      "locator": "Capítulo IV, descripción del órgano de boca",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-huysmans-duo-vespetro-ron-2",
+      "recommendation_id": "huysmans-duo-vespetro-ron",
+      "source_id": "fuente-dumas-diccionario-vespetro",
+      "claim": "El diccionario define el vespétro como un ratafía con angélica, alcaravea, cilantro, hinojo, cáscaras de cítricos, aguardiente y azúcar.",
+      "locator": "Entrada «Vespétro»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-huysmans-benedictine-1",
+      "recommendation_id": "huysmans-benedictine",
+      "source_id": "fuente-huysmans-a-rebours-xiii",
+      "claim": "Des Esseintes toma una botella oscura de Bénédictine con las iniciales D.O.M. y bebe una pequeña cantidad.",
+      "locator": "Capítulo XIII, botella verde de Bénédictine junto al órgano de boca",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-baudelaire-vino-chiffonniers-1",
+      "recommendation_id": "baudelaire-vino-chiffonniers",
+      "source_id": "fuente-baudelaire-vin-chiffonniers",
+      "claim": "El poema evoca a los traperos de noche y presenta el vino como fuente de consuelo e imaginación festiva.",
+      "locator": "Sección «Le Vin», poema «Le Vin des chiffonniers»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-stendhal-ponche-mathilde-1",
+      "recommendation_id": "stendhal-ponche-mathilde",
+      "source_id": "fuente-stendhal-rouge-noir-punch",
+      "claim": "Mathilde piensa en tomar ponche y bailar en el salón. El texto establece el deseo, pero no identifica la base ni confirma que lo beba en ese pasaje.",
+      "locator": "Tomo II, escena del baile con el conde de Fervaques",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-rimbaud-absenta-comedie-soif-1",
+      "recommendation_id": "rimbaud-absenta-comedie-soif",
+      "source_id": "fuente-rimbaud-comedie-soif",
+      "claim": "La tercera parte del poema introduce la absenta como imagen a la que invitan los amigos. No describe consumo ni preparación.",
+      "locator": "Tercera parte, «Les amis», versos que comienzan «Gagnons, pèlerins sages»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-montesquieu-cafe-cartas-persas-1",
+      "recommendation_id": "montesquieu-cafe-cartas-persas",
+      "source_id": "fuente-montesquieu-cartas-persas",
+      "claim": "Usbek comenta la popularidad del café en París y menciona locales donde se habla de noticias y otros donde se juega al ajedrez.",
+      "locator": "Carta XXXVI, Usbek a Rhédi, p. 30 del PDF",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-montesquieu-vino-cartas-persas-1",
+      "recommendation_id": "montesquieu-vino-cartas-persas",
+      "source_id": "fuente-montesquieu-cartas-persas",
+      "claim": "Usbek observa que los impuestos encarecen el vino en París y comenta las contradicciones que rodean su consumo.",
+      "locator": "Carta XXXIII, Usbek a Rhédi",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-pushkin-oneguin-champana-1",
+      "recommendation_id": "pushkin-oneguin-champana",
+      "source_id": "fuente-pushkin-oneguin-rvb",
+      "claim": "El vino de la viuda Clicquot o de Moët llega helado a la mesa para el poeta.",
+      "locator": "Capítulo IV, estrofa XLV",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-11-27",
+      "support_excerpt": "Вдовы Клико или Моэта"
+    },
+    {
+      "id": "evidencia-pushkin-oneguin-burdeos-1",
+      "recommendation_id": "pushkin-oneguin-burdeos",
+      "source_id": "fuente-pushkin-oneguin-rvb",
+      "claim": "El narrador contrasta el champaña con su inclinación por el Burdeos y lo describe como un amigo.",
+      "locator": "Capítulo IV, estrofa XLVI",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-pushkin-disparo-ponche-1",
+      "recommendation_id": "pushkin-disparo-ponche",
+      "source_id": "fuente-pushkin-disparo-rvb",
+      "claim": "El narrador menciona ponche y naipes por la noche, como parte de la rutina del regimiento.",
+      "locator": "Capítulo I, primer párrafo del relato tras los epígrafes",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-11-27",
+      "support_excerpt": "вечером пунш и карты"
+    },
+    {
+      "id": "evidencia-goncharov-oblomov-kvas-1",
+      "recommendation_id": "goncharov-oblomov-kvas",
+      "source_id": "fuente-goncharov-oblomov",
+      "claim": "Zajar trae kvas y Oblómov le devuelve el vaso después de beber.",
+      "locator": "Primera parte, capítulo VIII, conversación de Iliá Ilich y Zajar",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-dostoyevsky-doble-ponche-ron-1",
+      "recommendation_id": "dostoyevsky-doble-ponche-ron",
+      "source_id": "fuente-dostoyevsky-doble-rvb",
+      "claim": "Petrushka trae ron, se prepara ponche y beben el huésped y el anfitrión.",
+      "locator": "Capítulo VII, conversación de Goliadkin con su doble",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-11-27",
+      "support_excerpt": "Принесен был Петрушкою ром, и составился пунш."
+    },
+    {
+      "id": "evidencia-dostoyevsky-doble-ponche-ron-2",
+      "recommendation_id": "dostoyevsky-doble-ponche-ron",
+      "source_id": "fuente-kappeler-modern-american-drinks",
+      "claim": "El manual documenta la fórmula de referencia con ron de Jamaica, limón, azúcar, agua caliente y nuez moscada.",
+      "locator": "p. 71, Hot Jamaica Rum Punch",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-dostoyevsky-karamazov-champana-1",
+      "recommendation_id": "dostoyevsky-karamazov-champana",
+      "source_id": "fuente-dostoyevsky-karamazov-champana",
+      "claim": "Dmitri pide que le preparen unas tres docenas de botellas de champaña como en el viaje anterior a Mókroie.",
+      "locator": "Parte III, libro VIII, capítulo V, encargo a la tienda de los Plotnikov",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-baudelaire-vino-ensayo",
+      "recommendation_id": "baudelaire-vino-ensayo",
+      "source_id": "fuente-baudelaire-du-vin-et-du-haschisch",
+      "claim": "En la sección dedicada al vino, Baudelaire personifica la bebida y le da voz para contar su origen.",
+      "locator": "Primera parte, monólogo del vino a quien lo bebe",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-11-27"
     }
   ],
   "sources": [
@@ -29353,6 +32680,494 @@
       "url": "https://www.gutenberg.org/files/1081/1081-h/1081-h.htm",
       "accessed_at": "2026-10-01",
       "language": "en",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-kappeler-modern-american-drinks",
+      "source_type": "recipe_manual",
+      "title": "Modern American Drinks",
+      "author_or_publisher": "George J. Kappeler / Project Gutenberg",
+      "url": "https://dev.gutenberg.org/files/61065/61065-h/61065-h.htm",
+      "accessed_at": "2026-11-27",
+      "language": "en",
+      "reliability_tier": "primary",
+      "edition": "Edición de 1895, transcripción digital."
+    },
+    {
+      "id": "fuente-dos-passos-manhattan-transfer",
+      "source_type": "literary_work",
+      "title": "Manhattan Transfer",
+      "author_or_publisher": "John Dos Passos / Project Gutenberg",
+      "url": "https://readingroo.ms/7/1/8/5/71853/71853-h/71853-h.htm",
+      "accessed_at": "2026-11-27",
+      "language": "en",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-byron-don-juan",
+      "source_type": "literary_work",
+      "title": "Don Juan, canto II",
+      "author_or_publisher": "Lord Byron / Poem Index, texto de Standard Ebooks",
+      "url": "https://poemindex.org/lord-byron/canto-ii/",
+      "accessed_at": "2026-11-27",
+      "language": "en",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-hawthorne-chiefly-about-war-matters",
+      "source_type": "periodical",
+      "title": "Chiefly About War-Matters",
+      "author_or_publisher": "Nathaniel Hawthorne / The Atlantic",
+      "url": "https://www.theatlantic.com/magazine/archive/1862/07/chiefly-about-war-matters/306159/",
+      "accessed_at": "2026-11-27",
+      "language": "en",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-eliot-the-cocktail-party",
+      "source_type": "literary_work",
+      "title": "The Cocktail Party",
+      "author_or_publisher": "T. S. Eliot / Faber and Faber / Faded Page",
+      "url": "https://www.fadedpage.com/books/20200559/html.php",
+      "accessed_at": "2026-11-27",
+      "language": "en",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-sinclair-lewis-babbitt",
+      "source_type": "literary_work",
+      "title": "Babbitt",
+      "author_or_publisher": "Sinclair Lewis / Faded Page",
+      "url": "https://www.fadedpage.com/books/20250129/html.php",
+      "accessed_at": "2026-11-27",
+      "language": "en",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-john-keats-letter-claret",
+      "source_type": "correspondence",
+      "title": "Carta a George y Georgiana Keats, iniciada el 14 de febrero de 1819",
+      "author_or_publisher": "John Keats / Keats Poems",
+      "url": "https://keats-poems.com/to-george-and-georgiana-keats-sunday-morng-february-14-1819/",
+      "accessed_at": "2026-11-27",
+      "language": "en",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-samuel-johnson-hanway-tea",
+      "source_type": "periodical",
+      "title": "Review of A Journal of Eight Days’ Journey",
+      "author_or_publisher": "Samuel Johnson / edición digital de Jack Lynch",
+      "url": "https://jacklynch.net/Texts/tea.html",
+      "accessed_at": "2026-11-27",
+      "language": "en",
+      "reliability_tier": "primary",
+      "edition": "Reseña de 1757 de la obra de Jonas Hanway."
+    },
+    {
+      "id": "fuente-katherine-mansfield-short-stories",
+      "source_type": "literary_work",
+      "title": "The Fly y A Cup of Tea",
+      "author_or_publisher": "Katherine Mansfield / BCcampus Open Education",
+      "url": "https://opentextbc.ca/provincialenglish/chapter/katherine-mansfield/",
+      "accessed_at": "2026-11-27",
+      "language": "en",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-daniel-defoe-robinson-crusoe",
+      "source_type": "literary_work",
+      "title": "Robinson Crusoe",
+      "author_or_publisher": "Daniel Defoe / Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/521",
+      "accessed_at": "2026-11-27",
+      "language": "en",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-thomas-hardy-three-strangers",
+      "source_type": "literary_work",
+      "title": "The Three Strangers",
+      "author_or_publisher": "Thomas Hardy / Project Gutenberg",
+      "url": "https://readingroo.ms/3/0/5/3056/3056-h/3056-h.htm",
+      "accessed_at": "2026-11-27",
+      "language": "en",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-kenelm-digby-closet-opened",
+      "source_type": "recipe_manual",
+      "title": "The Closet of Sir Kenelm Digby Knight Opened",
+      "author_or_publisher": "Kenelm Digby / Project Gutenberg",
+      "url": "https://www.gutenberg.org/cache/epub/16441/pg16441-images.html",
+      "accessed_at": "2026-11-27",
+      "language": "en",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-emily-dickinson-liquor-never-brewed",
+      "source_type": "literary_work",
+      "title": "I taste a liquor never brewed",
+      "author_or_publisher": "Emily Dickinson / Houghton Library, Harvard University / Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Emily_Dickinson-_I_taste_a_liquor_never_brewed_-_Houghton_Library_(72a),_J214,_Fr207.jpg",
+      "accessed_at": "2026-11-27",
+      "language": "en",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-stevenson-osbourne-the-ebb-tide",
+      "source_type": "literary_work",
+      "title": "The Ebb-Tide: A Trio and Quartette",
+      "author_or_publisher": "Robert Louis Stevenson y Lloyd Osbourne / Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/1604/1604-h/1604-h.htm",
+      "accessed_at": "2026-11-27",
+      "language": "en",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-hoffmann-goldne-topf",
+      "source_type": "literary_work",
+      "title": "Der goldne Topf",
+      "author_or_publisher": "E. T. A. Hoffmann / Wolne Lektury",
+      "url": "https://wolnelektury.pl/katalog/lektura/hoffmann-der-goldne-topf.html",
+      "accessed_at": "2026-11-27",
+      "language": "de",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-jerry-thomas-guide-1862",
+      "source_type": "recipe_book",
+      "title": "How to Mix Drinks, or The Bon-Vivant’s Companion",
+      "author_or_publisher": "Jerry Thomas / Dick & Fitzgerald",
+      "url": "https://euvs-vintage-cocktail-books.cld.bz/Author-Jerry-Thomas/1862-The-bar-tenders-guide-1862-2-50/I",
+      "accessed_at": "2026-11-27",
+      "language": "en",
+      "reliability_tier": "primary",
+      "edition": "1862"
+    },
+    {
+      "id": "fuente-schiller-punschlied",
+      "source_type": "literary_work",
+      "title": "Punschlied (Vier Elemente, innig gesellt)",
+      "author_or_publisher": "Friedrich Schiller / Schubert Song Texts",
+      "url": "https://www.schubertsong.uk/text/punschlied-vier-elemente-innig-gesellt/",
+      "accessed_at": "2026-11-27",
+      "language": "de",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-roth-heiliger-trinker",
+      "source_type": "literary_work",
+      "title": "Die Legende vom heiligen Trinker",
+      "author_or_publisher": "Joseph Roth / Projekt Gutenberg-DE",
+      "url": "https://projekt-gutenberg.org/authors/joseph-roth/books/die-legende-vom-heiligen-trinker-und-andere-erzaehlungen/chapter/7/",
+      "accessed_at": "2026-11-27",
+      "language": "de",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-pernod-aperitif-anise",
+      "source_type": "producer",
+      "title": "Pernod",
+      "author_or_publisher": "Pernod Ricard",
+      "url": "https://www.pernod-ricard.com/fr/nos-marques/pernod",
+      "accessed_at": "2026-11-27",
+      "language": "fr",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-goethe-faust-erster-teil",
+      "source_type": "literary_work",
+      "title": "Faust. Der Tragödie erster Teil",
+      "author_or_publisher": "Johann Wolfgang von Goethe / Wikisource",
+      "url": "https://de.wikisource.org/wiki/Faust_-_Der_Trag%C3%B6die_Erster_Teil",
+      "accessed_at": "2026-11-27",
+      "language": "de",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-goethe-wilhelm-meister-lehrjahre",
+      "source_type": "literary_work",
+      "title": "Wilhelm Meisters Lehrjahre",
+      "author_or_publisher": "Johann Wolfgang von Goethe / Projekt Gutenberg-DE",
+      "url": "https://projekt-gutenberg.org/authors/johann-wolfgang-von-goethe/books/johann-wolfgang-von-goethe-wilhelm-meisters-lehrjahre/chapter/29/",
+      "accessed_at": "2026-11-27",
+      "language": "de",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-heine-deutschland-wintermarchen",
+      "source_type": "literary_work",
+      "title": "Deutschland. Ein Wintermärchen",
+      "author_or_publisher": "Heinrich Heine / Project Gutenberg",
+      "url": "https://dev.gutenberg.org/cache/epub/6079/pg6079-images.html",
+      "accessed_at": "2026-11-27",
+      "language": "de",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-andersen-almanakker",
+      "source_type": "diary",
+      "title": "H. C. Andersens almanakker 1833–1873",
+      "author_or_publisher": "Hans Christian Andersen / Det Danske Sprog- og Litteraturselskab",
+      "url": "https://tekstnet.dk/facs/andersen-hc_almanakker/andersen-hc_almanakker.pdf",
+      "accessed_at": "2026-11-27",
+      "language": "da",
+      "reliability_tier": "primary",
+      "edition": "Edición de Helga Vang Lauridsen y Kirsten Weber, 1990, digitalizada en Tekstnet"
+    },
+    {
+      "id": "fuente-andersen-de-to-baronesser",
+      "source_type": "literary_work",
+      "title": "De to Baronesser",
+      "author_or_publisher": "Hans Christian Andersen / Tekstnet",
+      "url": "https://tekstnet.dk/books/andersen-hc_de-to-baronesser/014/",
+      "accessed_at": "2026-11-27",
+      "language": "da",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-pessoa-poemas-ricardo-reis",
+      "source_type": "literary_work",
+      "title": "Poemas de Ricardo Reis",
+      "author_or_publisher": "Fernando Pessoa (Ricardo Reis) / Imprensa Nacional",
+      "url": "https://imprensanacional.pt/wp-content/uploads/2022/03/Poemas_Ricardo-Reis.pdf",
+      "accessed_at": "2026-11-27",
+      "language": "pt",
+      "reliability_tier": "primary",
+      "edition": "Edición crítica de Luiz Fagundes Duarte"
+    },
+    {
+      "id": "fuente-svevo-la-coscienza-di-zeno",
+      "source_type": "literary_work",
+      "title": "La coscienza di Zeno",
+      "author_or_publisher": "Italo Svevo / Letteratura Opera Omnia",
+      "url": "https://svevo.letteraturaoperaomnia.org/svevo_la_coscienza_di_zeno.html",
+      "accessed_at": "2026-11-27",
+      "language": "it",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-svevo-vino-generoso",
+      "source_type": "literary_work",
+      "title": "Vino generoso",
+      "author_or_publisher": "Italo Svevo / Pagina Tre",
+      "url": "https://paginatre.it/vino-generoso-di-italo-svevo/",
+      "accessed_at": "2026-11-27",
+      "language": "it",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-ens-svevo-vino-generoso",
+      "source_type": "literary_work",
+      "title": "Vino generoso, extracto",
+      "author_or_publisher": "Italo Svevo / École normale supérieure de Lyon",
+      "url": "https://www.ens-lyon.fr/sites/default/files/2024-07/sujets_session_2008_epr_com_1222437271078.pdf",
+      "accessed_at": "2026-11-27",
+      "language": "it",
+      "reliability_tier": "primary",
+      "edition": "Extracto en las pruebas comunes de 2008, p. 8"
+    },
+    {
+      "id": "fuente-zweig-die-welt-von-gestern",
+      "source_type": "literary_work",
+      "title": "Die Welt von Gestern",
+      "author_or_publisher": "Stefan Zweig / Projekt Gutenberg-DE",
+      "url": "https://projekt-gutenberg.org/authors/stefan-zweig/books/die-welt-von-gestern/chapter/4/",
+      "accessed_at": "2026-11-27",
+      "language": "de",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-dumas-diccionario-punch",
+      "source_type": "recipe_book",
+      "title": "Grand dictionnaire de cuisine — Punch",
+      "author_or_publisher": "Alexandre Dumas y Denis-Joseph Vuillemot / Société des Amis d’Alexandre Dumas",
+      "url": "https://www.dumaspere.com/pages/bibliotheque/chapitrecuisine.php?cid=624&lid=c1",
+      "accessed_at": "2026-11-27",
+      "language": "fr",
+      "reliability_tier": "primary",
+      "edition": "Primera edición de 1873. Transcripción de la entrada «Punch»."
+    },
+    {
+      "id": "fuente-dumas-diccionario-bnf",
+      "source_type": "recipe_book",
+      "title": "Grand dictionnaire de cuisine (edición de 1873)",
+      "author_or_publisher": "Alexandre Dumas y Denis-Joseph Vuillemot / Bibliothèque nationale de France",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k125701k.pdf",
+      "accessed_at": "2026-11-27",
+      "language": "fr",
+      "reliability_tier": "primary",
+      "edition": "Edición digitalizada por Gallica."
+    },
+    {
+      "id": "fuente-nerval-nuits-octobre",
+      "source_type": "literary_work",
+      "title": "Les Nuits d’octobre",
+      "author_or_publisher": "Gérard de Nerval / Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Les_Nuits_d%E2%80%99octobre",
+      "accessed_at": "2026-11-27",
+      "language": "fr",
+      "reliability_tier": "primary",
+      "edition": "Transcripción de las Œuvres complètes, tomo V."
+    },
+    {
+      "id": "fuente-bois-vins-raisins-1936",
+      "source_type": "recipe_periodical",
+      "title": "Le raisin : emplois culinaires et de confiserie",
+      "author_or_publisher": "Archives de l’Université Bourgogne Europe / publicación de diciembre de 1936",
+      "url": "https://pandor.ube.fr/archives-en-ligne/functions/ead/detached/BOIV/BOIV_1936_12_n103.pdf",
+      "accessed_at": "2026-11-27",
+      "language": "fr",
+      "reliability_tier": "primary",
+      "edition": "Número 103, diciembre de 1936, p. 252, apartado «Confiserie»."
+    },
+    {
+      "id": "fuente-maupassant-bel-ami",
+      "source_type": "literary_work",
+      "title": "Bel-Ami",
+      "author_or_publisher": "Guy de Maupassant / Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Bel-Ami/%C3%89dition_Ollendorff,_1901/Texte_entier",
+      "accessed_at": "2026-11-27",
+      "language": "fr",
+      "reliability_tier": "primary",
+      "edition": "Texto íntegro de la edición Ollendorff, 1901."
+    },
+    {
+      "id": "fuente-huysmans-a-rebours-iv",
+      "source_type": "literary_work",
+      "title": "À rebours — Chapitre IV",
+      "author_or_publisher": "Joris-Karl Huysmans / Textes libres",
+      "url": "https://www.texteslibres.fr/a-rebours-joris-karl-huysmans/chapitre-iv-17875.html",
+      "accessed_at": "2026-11-27",
+      "language": "fr",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-huysmans-a-rebours-xiii",
+      "source_type": "literary_work",
+      "title": "À rebours — Chapitre XIII",
+      "author_or_publisher": "Joris-Karl Huysmans / Huysmans.org",
+      "url": "https://www.huysmans.org/arebours/arxiii.htm",
+      "accessed_at": "2026-11-27",
+      "language": "fr",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-dumas-diccionario-vespetro",
+      "source_type": "recipe_book",
+      "title": "Grand dictionnaire de cuisine — Vespétro",
+      "author_or_publisher": "Alexandre Dumas y Denis-Joseph Vuillemot / Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Page:Dumas.-_Grand_dictionnaire_de_cuisine,_1873.djvu/1120",
+      "accessed_at": "2026-11-27",
+      "language": "fr",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-baudelaire-vin-chiffonniers",
+      "source_type": "literary_work",
+      "title": "Les Fleurs du mal — Le Vin des chiffonniers",
+      "author_or_publisher": "Charles Baudelaire / Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(%C3%A9d._1857)/Le_Vin_des_chiffonniers",
+      "accessed_at": "2026-11-27",
+      "language": "fr",
+      "reliability_tier": "primary",
+      "edition": "Transcripción de la edición de 1857."
+    },
+    {
+      "id": "fuente-stendhal-rouge-noir-punch",
+      "source_type": "literary_work",
+      "title": "Le Rouge et le Noir — Tome II",
+      "author_or_publisher": "Stendhal / Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Page:Stendhal_-_Le_Rouge_et_le_Noir,_II,_1927,_%C3%A9d._Martineau.djvu/125",
+      "accessed_at": "2026-11-27",
+      "language": "fr",
+      "reliability_tier": "primary",
+      "edition": "Edición de Henri Martineau, 1927, tomo II, página digitalizada 125."
+    },
+    {
+      "id": "fuente-rimbaud-comedie-soif",
+      "source_type": "literary_work",
+      "title": "Comédie de la soif",
+      "author_or_publisher": "Arthur Rimbaud / Mag4, transcripción del manuscrito de la Bibliothèque nationale de France",
+      "url": "https://www.mag4.net/Rimbaud/poesies/Comedie.html",
+      "accessed_at": "2026-11-27",
+      "language": "fr",
+      "reliability_tier": "primary",
+      "edition": "Versión del autógrafo de mayo de 1872 conservado por la BnF, antigua colección Louis Barthou."
+    },
+    {
+      "id": "fuente-montesquieu-cartas-persas",
+      "source_type": "literary_work",
+      "title": "Lettres persanes",
+      "author_or_publisher": "Montesquieu / ATHENA, Université de Genève",
+      "url": "https://athena.unige.ch/athena/montesquieu/montesquieu-lettres-persanes.pdf",
+      "accessed_at": "2026-11-27",
+      "language": "fr",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-pushkin-oneguin-rvb",
+      "source_type": "literary_work",
+      "title": "Евгений Онегин (Eugenio Oneguin)",
+      "author_or_publisher": "Aleksandr Pushkin / Biblioteca Virtual Rusa",
+      "url": "https://rvb.ru/pushkin/01text/04onegin/01onegin/0836-04.htm",
+      "accessed_at": "2026-11-27",
+      "language": "ru",
+      "reliability_tier": "primary",
+      "edition": "Capítulo IV"
+    },
+    {
+      "id": "fuente-pushkin-disparo-rvb",
+      "source_type": "literary_work",
+      "title": "Выстрел (El disparo)",
+      "author_or_publisher": "Aleksandr Pushkin / Biblioteca Virtual Rusa",
+      "url": "https://rvb.ru/pushkin/01text/06prose/01prose/0858.htm",
+      "accessed_at": "2026-11-27",
+      "language": "ru",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-goncharov-oblomov",
+      "source_type": "literary_work",
+      "title": "Обломов (Oblómov)",
+      "author_or_publisher": "Iván Goncharov / Wikisource en ruso",
+      "url": "https://ru.wikisource.org/wiki/%D0%9E%D0%B1%D0%BB%D0%BE%D0%BC%D0%BE%D0%B2_(%D0%93%D0%BE%D0%BD%D1%87%D0%B0%D1%80%D0%BE%D0%B2)/%D0%A7%D0%B0%D1%81%D1%82%D1%8C_1/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0_8",
+      "accessed_at": "2026-11-27",
+      "language": "ru",
+      "reliability_tier": "primary",
+      "edition": "Primera parte, capítulo VIII"
+    },
+    {
+      "id": "fuente-dostoyevsky-doble-rvb",
+      "source_type": "literary_work",
+      "title": "Двойник (El doble)",
+      "author_or_publisher": "Fiódor Dostoievski / Biblioteca Virtual Rusa",
+      "url": "https://rvb.ru/dostoevski/01text/vol1/02-07.htm",
+      "accessed_at": "2026-11-27",
+      "language": "ru",
+      "reliability_tier": "primary",
+      "edition": "Capítulo VII"
+    },
+    {
+      "id": "fuente-dostoyevsky-karamazov-champana",
+      "source_type": "literary_work",
+      "title": "Братья Карамазовы (Los hermanos Karamázov)",
+      "author_or_publisher": "Fiódor Dostoievski / Biblioteca de Maksim Moshkov",
+      "url": "https://ilibrary.ru/text/1199/p.51/index.html",
+      "accessed_at": "2026-11-27",
+      "language": "ru",
+      "reliability_tier": "primary",
+      "edition": "Parte III, libro VIII, capítulo V"
+    },
+    {
+      "id": "fuente-baudelaire-du-vin-et-du-haschisch",
+      "source_type": "literary_work",
+      "title": "Du vin et du haschisch",
+      "author_or_publisher": "Charles Baudelaire / Wikisource",
+      "url": "https://fr.wikisource.org/wiki/Les_Paradis_artificiels/Du_vin_et_du_haschisch",
+      "accessed_at": "2026-11-27",
+      "language": "fr",
       "reliability_tier": "primary"
     }
   ],

@@ -8,9 +8,10 @@ import { content } from './content/generated'
 import { buildSearchTargets, type SearchTarget } from './lib/public-search'
 
 type Page = 'home' | 'discoveries' | 'method' | 'index' | 'sources'
+type Selection = { target: SearchTarget; recommendationIndex: number }
 
 export function App() {
-  const [selected, setSelected] = useState<SearchTarget | null>(null)
+  const [selected, setSelected] = useState<Selection | null>(null)
   const [page, setPage] = useState<Page>('home')
   const targets = useMemo(() => buildSearchTargets(content.authors, content.discoveries), [])
   const isInitialHome = page === 'home' && selected === null
@@ -21,8 +22,8 @@ export function App() {
     window.scrollTo?.({ top: 0, behavior: 'smooth' })
   }
 
-  const showAuthor = (target: SearchTarget) => {
-    setSelected(target)
+  const showAuthor = (target: SearchTarget, recommendationIndex = 0) => {
+    setSelected({ target, recommendationIndex })
     setPage('home')
     window.setTimeout(() => {
       document.querySelector('#result')?.scrollIntoView?.({ behavior: 'smooth', block: 'start' })
@@ -42,6 +43,7 @@ export function App() {
         <div>
           <button type="button" onClick={() => setPage('method')}>Cómo funciona</button>
           <button type="button" onClick={() => setPage('index')}>Índice</button>
+          <button type="button" onClick={() => setPage('sources')}>Fuentes y créditos</button>
         </div>
       </nav>
 
@@ -73,12 +75,14 @@ function Home({
   onRandom,
   onClear,
 }: {
-  selected: SearchTarget | null
+  selected: Selection | null
   targets: SearchTarget[]
-  onSelect: (target: SearchTarget) => void
+  onSelect: (target: SearchTarget, recommendationIndex?: number) => void
   onRandom: () => void
   onClear: () => void
 }) {
+  const target = selected?.target
+
   return (
     <>
       <section className="hero" aria-labelledby="hero-title">
@@ -90,8 +94,15 @@ function Home({
         <p className="hero-side">Busca. Mezcla. Lee.</p>
       </section>
 
-      {selected?.kind === 'author' && <AuthorSheet key={selected.author.id} author={selected.author} onClose={onClear} />}
-      {selected?.kind === 'provisional' && <ProvisionalAuthorSheet key={selected.author.id} author={selected.author} drinks={content.drinks} onClose={onClear} />}
+      {selected && target?.kind === 'author' && (
+        <AuthorSheet
+          key={`${target.author.id}:${selected.recommendationIndex}`}
+          author={target.author}
+          initialChoice={selected.recommendationIndex}
+          onClose={onClear}
+        />
+      )}
+      {target?.kind === 'provisional' && <ProvisionalAuthorSheet key={target.author.id} author={target.author} drinks={content.drinks} onClose={onClear} />}
 
       {selected && (
         <footer className="site-footer">
@@ -115,7 +126,7 @@ function Method() {
         <dt>Bebida documentada</dt>
         <dd>Una fuente respalda consumo, preparación o preferencia; la redacción no va más lejos que la evidencia.</dd>
         <dt>Aparece en la obra</dt>
-        <dd>La bebida se identifica en una escena y se indica su obra y localizador.</dd>
+        <dd>La bebida se menciona o se sirve en una obra.</dd>
         <dt>Según el mito</dt>
         <dd>Una anécdota popular con una fuente localizable. Es parte del juego cultural, no un hecho confirmado.</dd>
         <dt>Maridaje editorial</dt>
@@ -128,16 +139,17 @@ function Method() {
 }
 
 function Sources() {
+  const sources = [...content.sources].sort((first, second) => first.title.localeCompare(second.title, 'es'))
+
   return (
     <section className="text-page">
-      <p className="eyebrow">Fuentes y créditos</p>
-      <h1>Un catálogo que se puede revisar.</h1>
-      <p>Las fuentes aparecen junto a cada recomendación para que el juego no dependa de anécdotas inventadas.</p>
-      <ul className="source-list">
-        {content.sources.map((source) => (
+      <h1>Fuentes y créditos</h1>
+      <p>Obras, archivos y recetarios que respaldan las recomendaciones del catálogo.</p>
+      <ul className="source-list" aria-label="Fuentes del catálogo">
+        {sources.map((source) => (
           <li key={source.id}>
-            <strong>{source.title}</strong>
-            <span>{source.author_or_publisher} · {source.reliability_tier}</span>
+            <strong>{source.url ? <a href={source.url}>{source.title}</a> : source.title}</strong>
+            <span>{source.author_or_publisher}{source.edition ? ` · ${source.edition}` : ''}</span>
           </li>
         ))}
       </ul>

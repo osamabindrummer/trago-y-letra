@@ -57,7 +57,7 @@ export function buildSearchTargets(authors: PublicAuthor[], discoveries: PublicD
 
   return [
     ...authors.map((author) => ({ kind: 'author' as const, author, discoveries: attachedDiscoveries.get(author.id) ?? [] })),
-    ...provisional.values().map((author) => ({ kind: 'provisional' as const, author })),
+    ...Array.from(provisional.values(), (author) => ({ kind: 'provisional' as const, author })),
   ]
 }
 
@@ -71,6 +71,19 @@ export function targetSuggestionCount(target: SearchTarget): number {
     : target.author.discoveries.length
 }
 
+function recommendationTerms({ drink, work }: PublicAuthor['recommendations'][number]): string[] {
+  return [drink.name_es, ...drink.aliases, ...(work ? [work.original_title, work.display_title_es] : [])]
+}
+
+export function initialRecommendationIndex(target: SearchTarget, query: string): number {
+  if (target.kind !== 'author') return 0
+  const term = normalize(query)
+  const index = target.author.recommendations.findIndex((recommendation) =>
+    recommendationTerms(recommendation).some((candidate) => normalize(candidate) === term),
+  )
+  return Math.max(index, 0)
+}
+
 export function searchTargets(targets: SearchTarget[], query: string): SearchTarget[] {
   const term = normalize(query)
   if (!term) return targets
@@ -82,7 +95,7 @@ export function searchTargets(targets: SearchTarget[], query: string): SearchTar
       ...(target.kind === 'author'
         ? [
             ...target.author.works.flatMap((work) => [work.original_title, work.display_title_es]),
-            ...target.author.recommendations.flatMap((recommendation) => [recommendation.drink.name_es, ...recommendation.drink.aliases]),
+            ...target.author.recommendations.flatMap(recommendationTerms),
           ]
         : []),
       ...discoveries.flatMap((discovery) => [discovery.author_name, discovery.work_title, discovery.drink_name]),
