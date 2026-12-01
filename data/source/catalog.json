@@ -207,7 +207,7 @@
         "la-habana-para-un-infante-difunto"
       ],
       "status": "published",
-      "reviewed_at": "2026-07-21"
+      "reviewed_at": "2026-12-01"
     },
     {
       "id": "hunter-s-thompson",
@@ -284,7 +284,7 @@
         "bestuario"
       ],
       "status": "published",
-      "reviewed_at": "2026-07-21"
+      "reviewed_at": "2026-12-01"
     },
     {
       "id": "miguel-de-cervantes",
@@ -322,7 +322,7 @@
         "confieso-que-he-vivido"
       ],
       "status": "published",
-      "reviewed_at": "2026-07-21"
+      "reviewed_at": "2026-12-01"
     },
     {
       "id": "ramon-del-valle-inclan",
@@ -2743,7 +2743,7 @@
       ],
       "profile_status": "minimal",
       "status": "published",
-      "reviewed_at": "2026-07-28",
+      "reviewed_at": "2026-12-01",
       "country": "Colombia",
       "birth_year": 1927,
       "death_year": 2014
@@ -3891,11 +3891,12 @@
       "aliases": [],
       "featured_works": [
         "isabel-allende-el-cuaderno-de-maya",
-        "isabel-allende-la-casa-de-los-espiritus"
+        "isabel-allende-la-casa-de-los-espiritus",
+        "allende-largo-petalo-de-mar"
       ],
       "profile_status": "minimal",
       "status": "published",
-      "reviewed_at": "2026-07-29",
+      "reviewed_at": "2026-12-01",
       "country": "Chile / Estados Unidos",
       "birth_year": 1942
     },
@@ -4045,7 +4046,9 @@
       "slug": "edith-wharton",
       "canonical_name": "Edith Wharton",
       "aliases": [],
-      "featured_works": ["edith-wharton-the-age-of-innocence"],
+      "featured_works": [
+        "edith-wharton-the-age-of-innocence"
+      ],
       "profile_status": "minimal",
       "status": "published",
       "reviewed_at": "2026-09-19",
@@ -4058,7 +4061,9 @@
       "slug": "willa-cather",
       "canonical_name": "Willa Cather",
       "aliases": [],
-      "featured_works": ["willa-cather-my-antonia"],
+      "featured_works": [
+        "willa-cather-my-antonia"
+      ],
       "profile_status": "minimal",
       "status": "published",
       "reviewed_at": "2026-09-19",
@@ -4071,7 +4076,9 @@
       "slug": "kate-chopin",
       "canonical_name": "Kate Chopin",
       "aliases": [],
-      "featured_works": ["kate-chopin-the-awakening"],
+      "featured_works": [
+        "kate-chopin-the-awakening"
+      ],
       "profile_status": "minimal",
       "status": "published",
       "reviewed_at": "2026-09-19",
@@ -4084,7 +4091,9 @@
       "slug": "marcel-proust",
       "canonical_name": "Marcel Proust",
       "aliases": [],
-      "featured_works": ["marcel-proust-du-cote-de-chez-swann"],
+      "featured_works": [
+        "marcel-proust-du-cote-de-chez-swann"
+      ],
       "profile_status": "minimal",
       "status": "published",
       "reviewed_at": "2026-09-19",
@@ -4096,8 +4105,12 @@
       "id": "mikhail-bulgakov",
       "slug": "mikhail-bulgakov",
       "canonical_name": "Mijaíl Bulgákov",
-      "aliases": ["Mikhail Bulgakov"],
-      "featured_works": ["mikhail-bulgakov-master-i-margarita"],
+      "aliases": [
+        "Mikhail Bulgakov"
+      ],
+      "featured_works": [
+        "mikhail-bulgakov-master-i-margarita"
+      ],
       "profile_status": "minimal",
       "status": "published",
       "reviewed_at": "2026-09-19",
@@ -4109,8 +4122,12 @@
       "id": "eca-de-queiros",
       "slug": "eca-de-queiros",
       "canonical_name": "Eça de Queirós",
-      "aliases": ["José Maria de Eça de Queirós"],
-      "featured_works": ["eca-de-queiros-os-maias"],
+      "aliases": [
+        "José Maria de Eça de Queirós"
+      ],
+      "featured_works": [
+        "eca-de-queiros-os-maias"
+      ],
       "profile_status": "minimal",
       "status": "published",
       "reviewed_at": "2026-09-19",
@@ -4122,8 +4139,12 @@
       "id": "machado-de-assis",
       "slug": "machado-de-assis",
       "canonical_name": "Machado de Assis",
-      "aliases": ["Joaquim Maria Machado de Assis"],
-      "featured_works": ["machado-de-assis-ressurreicao"],
+      "aliases": [
+        "Joaquim Maria Machado de Assis"
+      ],
+      "featured_works": [
+        "machado-de-assis-ressurreicao"
+      ],
       "profile_status": "minimal",
       "status": "published",
       "reviewed_at": "2026-09-19",
@@ -4136,7 +4157,9 @@
       "slug": "jorge-amado",
       "canonical_name": "Jorge Amado",
       "aliases": [],
-      "featured_works": ["jorge-amado-gabriela-cravo-e-canela"],
+      "featured_works": [
+        "jorge-amado-gabriela-cravo-e-canela"
+      ],
       "profile_status": "minimal",
       "status": "published",
       "reviewed_at": "2026-09-19",
@@ -4149,10 +4172,13 @@
       "slug": "julio-ramon-ribeyro",
       "canonical_name": "Julio Ramón Ribeyro",
       "aliases": [],
-      "featured_works": ["julio-ramon-ribeyro-los-huaqueros"],
+      "featured_works": [
+        "julio-ramon-ribeyro-los-huaqueros",
+        "ribeyro-la-tentacion-del-fracaso"
+      ],
       "profile_status": "minimal",
       "status": "published",
-      "reviewed_at": "2026-09-19",
+      "reviewed_at": "2026-12-01",
       "country": "Perú",
       "birth_year": 1929,
       "death_year": 1994
@@ -4762,6 +4788,356 @@
       "profile_status": "full",
       "status": "published",
       "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "jose-donoso",
+      "slug": "jose-donoso",
+      "canonical_name": "José Donoso",
+      "aliases": [],
+      "country": "Chile",
+      "birth_year": 1924,
+      "bio_es": "Novelista chileno del Boom latinoamericano. En El lugar sin límites y El obsceno pájaro de la noche, las casas y los pueblos guardan secretos que acaban por salir a la luz.",
+      "featured_works": [
+        "donoso-el-lugar-sin-limites",
+        "donoso-el-jardin-de-al-lado"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01",
+      "death_year": 1996
+    },
+    {
+      "id": "laura-esquivel",
+      "slug": "laura-esquivel",
+      "canonical_name": "Laura Esquivel",
+      "aliases": [],
+      "country": "México",
+      "birth_year": 1950,
+      "bio_es": "Escritora mexicana. En Como agua para chocolate, las recetas de la cocina familiar transmiten emociones y cuentan la historia de Tita.",
+      "featured_works": [
+        "esquivel-como-agua-para-chocolate",
+        "esquivel-la-ley-del-amor"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "mario-vargas-llosa",
+      "slug": "mario-vargas-llosa",
+      "canonical_name": "Mario Vargas Llosa",
+      "aliases": [],
+      "country": "Perú",
+      "birth_year": 1936,
+      "bio_es": "Novelista y ensayista peruano, Premio Nobel de Literatura en 2010. En Conversación en La Catedral, las voces de una ciudad componen el retrato de una dictadura.",
+      "featured_works": [
+        "vargas-llosa-conversacion-en-la-catedral",
+        "vargas-llosa-el-heroe-discreto"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01",
+      "death_year": 2025
+    },
+    {
+      "id": "cesar-vallejo",
+      "slug": "cesar-vallejo",
+      "canonical_name": "César Vallejo",
+      "aliases": [],
+      "country": "Perú",
+      "birth_year": 1892,
+      "bio_es": "Poeta y narrador peruano. Desde Trilce hasta Poemas humanos, sus versos llevan la lengua cotidiana a territorios inesperados.",
+      "featured_works": [
+        "vallejo-poemas-humanos",
+        "vallejo-hacia-el-reino-de-los-sciris"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01",
+      "death_year": 1938
+    },
+    {
+      "id": "gabriela-mistral",
+      "slug": "gabriela-mistral",
+      "canonical_name": "Gabriela Mistral",
+      "aliases": [
+        "Lucila Godoy Alcayaga"
+      ],
+      "country": "Chile",
+      "birth_year": 1889,
+      "bio_es": "Poeta y educadora chilena, Premio Nobel de Literatura en 1945. En Tala canta los paisajes, las lenguas y los pueblos de América.",
+      "featured_works": [
+        "mistral-tala",
+        "mistral-desolacion"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01",
+      "death_year": 1957
+    },
+    {
+      "id": "juan-rulfo",
+      "slug": "juan-rulfo",
+      "canonical_name": "Juan Rulfo",
+      "aliases": [],
+      "country": "México",
+      "birth_year": 1917,
+      "bio_es": "Escritor y fotógrafo mexicano. En Pedro Páramo y El llano en llamas, los pueblos hablan con las voces de quienes se quedaron y quienes se fueron.",
+      "featured_works": [
+        "rulfo-el-llano-en-llamas",
+        "rulfo-pedro-paramo"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01",
+      "death_year": 1986
+    },
+    {
+      "id": "roberto-bolano",
+      "slug": "roberto-bolano",
+      "canonical_name": "Roberto Bolaño",
+      "aliases": [],
+      "country": "Chile",
+      "birth_year": 1953,
+      "bio_es": "Novelista y poeta chileno. En Los detectives salvajes, decenas de voces siguen la pista de unos poetas por México y más allá.",
+      "featured_works": [
+        "bolano-los-detectives-salvajes",
+        "bolano-2666"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01",
+      "death_year": 2003
+    },
+    {
+      "id": "nicanor-parra",
+      "slug": "nicanor-parra",
+      "canonical_name": "Nicanor Parra",
+      "aliases": [],
+      "country": "Chile",
+      "birth_year": 1914,
+      "bio_es": "Poeta chileno y Premio Cervantes. Su antipoesía hace sitio al habla de la calle, la ironía y las vueltas de la conversación.",
+      "featured_works": [
+        "parra-la-cueca-larga",
+        "parra-poemas-y-antipoemas"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01",
+      "death_year": 2018
+    },
+    {
+      "id": "nicolas-guillen",
+      "slug": "nicolas-guillen",
+      "canonical_name": "Nicolás Guillén",
+      "aliases": [
+        "Nicolás Cristóbal Guillén Batista"
+      ],
+      "country": "Cuba",
+      "birth_year": 1902,
+      "bio_es": "Poeta cubano. Incorporó la cadencia del son y la percusión verbal a libros como Motivos de son y Sóngoro cosongo.",
+      "featured_works": [
+        "guillen-songoro-cosongo",
+        "guillen-motivos-de-son"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01",
+      "death_year": 1989
+    },
+    {
+      "id": "ruben-dario",
+      "slug": "ruben-dario",
+      "canonical_name": "Rubén Darío",
+      "aliases": [
+        "Félix Rubén García Sarmiento"
+      ],
+      "country": "Nicaragua",
+      "birth_year": 1867,
+      "bio_es": "Poeta y cronista nicaragüense, figura central del modernismo en español. En su autobiografía reconstruye sus viajes y encuentros literarios.",
+      "featured_works": [
+        "dario-la-vida",
+        "dario-azul"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01",
+      "death_year": 1916
+    },
+    {
+      "id": "federico-garcia-lorca",
+      "slug": "federico-garcia-lorca",
+      "canonical_name": "Federico García Lorca",
+      "aliases": [
+        "García Lorca"
+      ],
+      "country": "España",
+      "birth_year": 1898,
+      "bio_es": "Poeta y dramaturgo español de la Generación del 27. La canción popular, el teatro y la imagen poética se encuentran en su obra.",
+      "featured_works": [
+        "lorca-libro-de-poemas",
+        "lorca-romancero-gitano"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01",
+      "death_year": 1936
+    },
+    {
+      "id": "luis-bunuel",
+      "slug": "luis-bunuel",
+      "canonical_name": "Luis Buñuel",
+      "aliases": [
+        "Luis Bunuel"
+      ],
+      "country": "España / México",
+      "birth_year": 1900,
+      "bio_es": "Cineasta, guionista y memorialista nacido en España y nacionalizado mexicano. En Mi último suspiro cuenta sus años de cine y sus horas de conversación en los bares.",
+      "featured_works": [
+        "bunuel-mi-ultimo-suspiro",
+        "bunuel-un-perro-andaluz"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01",
+      "death_year": 1983
+    },
+    {
+      "id": "octavio-paz",
+      "slug": "octavio-paz",
+      "canonical_name": "Octavio Paz",
+      "aliases": [],
+      "country": "México",
+      "birth_year": 1914,
+      "bio_es": "Poeta y ensayista mexicano, Premio Nobel de Literatura en 1990. En El laberinto de la soledad examina la historia y las formas de convivencia de México.",
+      "featured_works": [
+        "paz-vuelta-al-laberinto",
+        "paz-el-laberinto-de-la-soledad"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01",
+      "death_year": 1998
+    },
+    {
+      "id": "elena-poniatowska",
+      "slug": "elena-poniatowska",
+      "canonical_name": "Elena Poniatowska",
+      "aliases": [],
+      "country": "México",
+      "birth_year": 1932,
+      "bio_es": "Escritora y periodista mexicana, Premio Cervantes. En Hasta no verte, Jesús mío y La noche de Tlatelolco, el trabajo con las voces ajenas organiza la narración.",
+      "featured_works": [
+        "poniatowska-hasta-no-verte",
+        "poniatowska-la-noche-de-tlatelolco"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "jose-lezama-lima",
+      "slug": "jose-lezama-lima",
+      "canonical_name": "José Lezama Lima",
+      "aliases": [],
+      "country": "Cuba",
+      "birth_year": 1910,
+      "bio_es": "Poeta y novelista cubano. En Paradiso y en sus poemas, los objetos cotidianos abren paso a imágenes, recuerdos y lecturas distantes.",
+      "featured_works": [
+        "lezama-fragmentos-a-su-iman",
+        "lezama-paradiso"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01",
+      "death_year": 1976
+    },
+    {
+      "id": "emilia-pardo-bazan",
+      "slug": "emilia-pardo-bazan",
+      "canonical_name": "Emilia Pardo Bazán",
+      "aliases": [
+        "Condesa de Pardo Bazán"
+      ],
+      "country": "España",
+      "birth_year": 1851,
+      "bio_es": "Novelista, cuentista y cronista española. Autora de Los pazos de Ulloa, escribió sobre literatura y vida cotidiana con la misma atención al detalle.",
+      "featured_works": [
+        "pardo-bazan-la-vida-contemporanea",
+        "pardo-bazan-los-pazos-de-ulloa"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01",
+      "death_year": 1921
+    },
+    {
+      "id": "maria-luisa-bombal",
+      "slug": "maria-luisa-bombal",
+      "canonical_name": "María Luisa Bombal",
+      "aliases": [],
+      "country": "Chile",
+      "birth_year": 1910,
+      "bio_es": "Narradora chilena. En La última niebla y La amortajada, los recuerdos y los deseos alteran la percepción del tiempo y del paisaje.",
+      "featured_works": [
+        "bombal-la-ultima-niebla",
+        "bombal-la-amortajada"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01",
+      "death_year": 1980
+    },
+    {
+      "id": "miguel-angel-asturias",
+      "slug": "miguel-angel-asturias",
+      "canonical_name": "Miguel Ángel Asturias",
+      "aliases": [],
+      "country": "Guatemala",
+      "birth_year": 1899,
+      "bio_es": "Novelista, poeta y diplomático guatemalteco, Premio Nobel de Literatura en 1967. En El señor presidente, la vida cotidiana acusa la presión de la dictadura.",
+      "featured_works": [
+        "asturias-el-senor-presidente",
+        "asturias-hombres-de-maiz"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01",
+      "death_year": 1974
+    },
+    {
+      "id": "silvina-ocampo",
+      "slug": "silvina-ocampo",
+      "canonical_name": "Silvina Ocampo",
+      "aliases": [],
+      "country": "Argentina",
+      "birth_year": 1903,
+      "bio_es": "Escritora argentina. Sus cuentos dan a las fiestas y los rituales de familia la extrañeza de lo fantástico.",
+      "featured_works": [
+        "ocampo-la-furia-y-otros-cuentos",
+        "ocampo-viaje-olvidado"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01",
+      "death_year": 1993
+    },
+    {
+      "id": "carlos-fuentes",
+      "slug": "carlos-fuentes",
+      "canonical_name": "Carlos Fuentes",
+      "aliases": [],
+      "country": "México",
+      "birth_year": 1928,
+      "death_year": 2012,
+      "bio_es": "Novelista y ensayista mexicano, Premio Cervantes. En La región más transparente, las voces de distintas clases y generaciones se cruzan en la Ciudad de México.",
+      "featured_works": [
+        "fuentes-la-region-mas-transparente",
+        "fuentes-la-muerte-de-artemio-cruz"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01"
     }
   ],
   "works": [
@@ -10813,6 +11189,426 @@
       "language": "fr",
       "identifiers": {},
       "notes": "Ensayo publicado en Le Messager de l’Assemblée en 1851."
+    },
+    {
+      "id": "donoso-el-lugar-sin-limites",
+      "author_id": "jose-donoso",
+      "original_title": "El lugar sin límites",
+      "display_title_es": "El lugar sin límites",
+      "publication_year": 1966,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Novela ambientada en la ficticia estación El Olivo."
+    },
+    {
+      "id": "esquivel-como-agua-para-chocolate",
+      "author_id": "laura-esquivel",
+      "original_title": "Como agua para chocolate",
+      "display_title_es": "Como agua para chocolate",
+      "publication_year": 1989,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Novela organizada en doce capítulos mensuales con recetas."
+    },
+    {
+      "id": "vargas-llosa-conversacion-en-la-catedral",
+      "author_id": "mario-vargas-llosa",
+      "original_title": "Conversación en La Catedral",
+      "display_title_es": "Conversación en La Catedral",
+      "publication_year": 1969,
+      "language": "es",
+      "identifiers": {},
+      "notes": "La conversación entre Santiago Zavala y Ambrosio entrelaza épocas y voces del Perú del siglo XX."
+    },
+    {
+      "id": "vallejo-poemas-humanos",
+      "author_id": "cesar-vallejo",
+      "original_title": "Poemas humanos",
+      "display_title_es": "Poemas humanos",
+      "publication_year": 1939,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Conjunto poético publicado póstumamente."
+    },
+    {
+      "id": "mistral-tala",
+      "author_id": "gabriela-mistral",
+      "original_title": "Tala",
+      "display_title_es": "Tala",
+      "publication_year": 1938,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Poemario con la sección «América», que incluye «Dos himnos»."
+    },
+    {
+      "id": "rulfo-el-llano-en-llamas",
+      "author_id": "juan-rulfo",
+      "original_title": "El llano en llamas",
+      "display_title_es": "El llano en llamas",
+      "publication_year": 1953,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Colección de cuentos que incluye «Luvina»."
+    },
+    {
+      "id": "bolano-los-detectives-salvajes",
+      "author_id": "roberto-bolano",
+      "original_title": "Los detectives salvajes",
+      "display_title_es": "Los detectives salvajes",
+      "publication_year": 1998,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Novela de tres partes que sigue a los poetas del real visceralismo."
+    },
+    {
+      "id": "parra-la-cueca-larga",
+      "author_id": "nicanor-parra",
+      "original_title": "La cueca larga",
+      "display_title_es": "La cueca larga",
+      "publication_year": 1958,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Poemario ilustrado por Nemesio Antúnez que incluye «Coplas del vino»."
+    },
+    {
+      "id": "guillen-songoro-cosongo",
+      "author_id": "nicolas-guillen",
+      "original_title": "Sóngoro cosongo",
+      "display_title_es": "Sóngoro cosongo",
+      "publication_year": 1931,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Poemario que incorpora la cadencia del son cubano."
+    },
+    {
+      "id": "dario-la-vida",
+      "author_id": "ruben-dario",
+      "original_title": "La vida de Rubén Darío",
+      "display_title_es": "La vida de Rubén Darío",
+      "publication_year": 1915,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Autobiografía publicada en libro en 1915."
+    },
+    {
+      "id": "donoso-el-jardin-de-al-lado",
+      "author_id": "jose-donoso",
+      "original_title": "El jardín de al lado",
+      "display_title_es": "El jardín de al lado",
+      "publication_year": 1981,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Novela sobre el exilio, narrada en gran parte por el escritor Julio Méndez."
+    },
+    {
+      "id": "ribeyro-la-tentacion-del-fracaso",
+      "author_id": "julio-ramon-ribeyro",
+      "original_title": "La tentación del fracaso",
+      "display_title_es": "La tentación del fracaso",
+      "publication_year": 1992,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Diario personal publicado en varios volúmenes desde 1992."
+    },
+    {
+      "id": "allende-largo-petalo-de-mar",
+      "author_id": "isabel-allende",
+      "original_title": "Largo pétalo de mar",
+      "display_title_es": "Largo pétalo de mar",
+      "publication_year": 2019,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Novela que sigue a Víctor Dalmau y Roser desde la guerra civil española hasta Chile."
+    },
+    {
+      "id": "lorca-libro-de-poemas",
+      "author_id": "federico-garcia-lorca",
+      "original_title": "Libro de poemas",
+      "display_title_es": "Libro de poemas",
+      "publication_year": 1921,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Primer poemario de Lorca, con poemas de juventud como «Elegía»."
+    },
+    {
+      "id": "bunuel-mi-ultimo-suspiro",
+      "author_id": "luis-bunuel",
+      "original_title": "Mon dernier soupir",
+      "display_title_es": "Mi último suspiro",
+      "publication_year": 1982,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "Memorias de Luis Buñuel escritas con Jean-Claude Carrière. El texto consultado es la traducción castellana."
+    },
+    {
+      "id": "paz-vuelta-al-laberinto",
+      "author_id": "octavio-paz",
+      "original_title": "Vuelta a El laberinto de la soledad",
+      "display_title_es": "Vuelta a El laberinto de la soledad",
+      "publication_year": 1975,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Entrevista con Claude Fell publicada en Caravelle, n.º 25."
+    },
+    {
+      "id": "poniatowska-hasta-no-verte",
+      "author_id": "elena-poniatowska",
+      "original_title": "Hasta no verte, Jesús mío",
+      "display_title_es": "Hasta no verte, Jesús mío",
+      "publication_year": 1969,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Novela testimonial narrada por Jesusa Palancares."
+    },
+    {
+      "id": "lezama-fragmentos-a-su-iman",
+      "author_id": "jose-lezama-lima",
+      "original_title": "Fragmentos a su imán",
+      "display_title_es": "Fragmentos a su imán",
+      "publication_year": 1977,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Poemario póstumo publicado en La Habana en 1977."
+    },
+    {
+      "id": "pardo-bazan-la-vida-contemporanea",
+      "author_id": "emilia-pardo-bazan",
+      "original_title": "La vida contemporánea",
+      "display_title_es": "La vida contemporánea",
+      "publication_year": 1907,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Crónica del 15 de julio de 1907 en la serie homónima de La Ilustración Artística."
+    },
+    {
+      "id": "bombal-la-ultima-niebla",
+      "author_id": "maria-luisa-bombal",
+      "original_title": "La última niebla",
+      "display_title_es": "La última niebla",
+      "publication_year": 1934,
+      "language": "es",
+      "identifiers": {},
+      "notes": "La ficha de la obra en Memoria Chilena fecha la primera edición de Colombo en 1934. La cita procede de la edición Nascimento de 1941."
+    },
+    {
+      "id": "asturias-el-senor-presidente",
+      "author_id": "miguel-angel-asturias",
+      "original_title": "El señor presidente",
+      "display_title_es": "El señor presidente",
+      "publication_year": 1946,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Novela publicada por primera vez en México en 1946."
+    },
+    {
+      "id": "vargas-llosa-el-heroe-discreto",
+      "author_id": "mario-vargas-llosa",
+      "original_title": "El héroe discreto",
+      "display_title_es": "El héroe discreto",
+      "publication_year": 2013,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Novela que entrelaza las historias de Felícito Yanaqué e Ismael Carrera."
+    },
+    {
+      "id": "vallejo-hacia-el-reino-de-los-sciris",
+      "author_id": "cesar-vallejo",
+      "original_title": "Hacia el reino de los Sciris",
+      "display_title_es": "Hacia el reino de los Sciris",
+      "publication_year": 1944,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Narración de publicación póstuma."
+    },
+    {
+      "id": "ocampo-la-furia-y-otros-cuentos",
+      "author_id": "silvina-ocampo",
+      "original_title": "La furia y otros cuentos",
+      "display_title_es": "La furia y otros cuentos",
+      "publication_year": 1959,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Colección de cuentos que incluye «Las fotografías»."
+    },
+    {
+      "id": "esquivel-la-ley-del-amor",
+      "author_id": "laura-esquivel",
+      "original_title": "La ley del amor",
+      "display_title_es": "La ley del amor",
+      "publication_year": 1995,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Segunda novela de Esquivel."
+    },
+    {
+      "id": "mistral-desolacion",
+      "author_id": "gabriela-mistral",
+      "original_title": "Desolación",
+      "display_title_es": "Desolación",
+      "publication_year": 1922,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Primer libro de poesía de Mistral."
+    },
+    {
+      "id": "rulfo-pedro-paramo",
+      "author_id": "juan-rulfo",
+      "original_title": "Pedro Páramo",
+      "display_title_es": "Pedro Páramo",
+      "publication_year": 1955,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Novela breve ambientada en Comala."
+    },
+    {
+      "id": "bolano-2666",
+      "author_id": "roberto-bolano",
+      "original_title": "2666",
+      "display_title_es": "2666",
+      "publication_year": 2004,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Novela póstuma de Bolaño."
+    },
+    {
+      "id": "parra-poemas-y-antipoemas",
+      "author_id": "nicanor-parra",
+      "original_title": "Poemas y antipoemas",
+      "display_title_es": "Poemas y antipoemas",
+      "publication_year": 1954,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Poemario central en el desarrollo de su antipoesía."
+    },
+    {
+      "id": "guillen-motivos-de-son",
+      "author_id": "nicolas-guillen",
+      "original_title": "Motivos de son",
+      "display_title_es": "Motivos de son",
+      "publication_year": 1930,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Serie de poemas inspirada en la estructura musical del son."
+    },
+    {
+      "id": "dario-azul",
+      "author_id": "ruben-dario",
+      "original_title": "Azul…",
+      "display_title_es": "Azul…",
+      "publication_year": 1888,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Reúne cuentos y poemas."
+    },
+    {
+      "id": "lorca-romancero-gitano",
+      "author_id": "federico-garcia-lorca",
+      "original_title": "Romancero gitano",
+      "display_title_es": "Romancero gitano",
+      "publication_year": 1928,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Poemario compuesto en la tradición del romance."
+    },
+    {
+      "id": "bunuel-un-perro-andaluz",
+      "author_id": "luis-bunuel",
+      "original_title": "Un chien andalou",
+      "display_title_es": "Un perro andaluz",
+      "publication_year": 1929,
+      "language": "fr",
+      "identifiers": {},
+      "notes": "Cortometraje con guion de Luis Buñuel y Salvador Dalí."
+    },
+    {
+      "id": "paz-el-laberinto-de-la-soledad",
+      "author_id": "octavio-paz",
+      "original_title": "El laberinto de la soledad",
+      "display_title_es": "El laberinto de la soledad",
+      "publication_year": 1950,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Colección de ensayos revisitada por el autor en su entrevista con Claude Fell."
+    },
+    {
+      "id": "poniatowska-la-noche-de-tlatelolco",
+      "author_id": "elena-poniatowska",
+      "original_title": "La noche de Tlatelolco",
+      "display_title_es": "La noche de Tlatelolco",
+      "publication_year": 1971,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Crónica testimonial del movimiento estudiantil mexicano de 1968."
+    },
+    {
+      "id": "lezama-paradiso",
+      "author_id": "jose-lezama-lima",
+      "original_title": "Paradiso",
+      "display_title_es": "Paradiso",
+      "publication_year": 1966,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Novela de Lezama Lima."
+    },
+    {
+      "id": "pardo-bazan-los-pazos-de-ulloa",
+      "author_id": "emilia-pardo-bazan",
+      "original_title": "Los pazos de Ulloa",
+      "display_title_es": "Los pazos de Ulloa",
+      "publication_year": 1886,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Novela ambientada en la Galicia rural."
+    },
+    {
+      "id": "bombal-la-amortajada",
+      "author_id": "maria-luisa-bombal",
+      "original_title": "La amortajada",
+      "display_title_es": "La amortajada",
+      "publication_year": 1938,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Novela en que la protagonista rememora su vida durante su velorio."
+    },
+    {
+      "id": "asturias-hombres-de-maiz",
+      "author_id": "miguel-angel-asturias",
+      "original_title": "Hombres de maíz",
+      "display_title_es": "Hombres de maíz",
+      "publication_year": 1949,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Novela en la que el maíz ocupa un lugar central."
+    },
+    {
+      "id": "ocampo-viaje-olvidado",
+      "author_id": "silvina-ocampo",
+      "original_title": "Viaje olvidado",
+      "display_title_es": "Viaje olvidado",
+      "publication_year": 1937,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Primer libro de cuentos de Ocampo."
+    },
+    {
+      "id": "fuentes-la-region-mas-transparente",
+      "author_id": "carlos-fuentes",
+      "original_title": "La región más transparente",
+      "display_title_es": "La región más transparente",
+      "publication_year": 1958,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Primera novela de Carlos Fuentes, ambientada en la Ciudad de México."
+    },
+    {
+      "id": "fuentes-la-muerte-de-artemio-cruz",
+      "author_id": "carlos-fuentes",
+      "original_title": "La muerte de Artemio Cruz",
+      "display_title_es": "La muerte de Artemio Cruz",
+      "publication_year": 1962,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Novela que reconstruye la vida de Artemio Cruz desde el recuerdo."
     }
   ],
   "drinks": [
@@ -12001,31 +12797,40 @@
     {
       "id": "el-coquetelon",
       "name_es": "El Coquetelón",
-      "aliases": [],
+      "aliases": [
+        "Coquetelón"
+      ],
       "category": "Cóctel",
       "alcoholic": true,
       "ingredients": [
         {
-          "name": "pisco",
-          "amount": 45,
+          "name": "coñac",
+          "amount": 20,
+          "unit": "ml"
+        },
+        {
+          "name": "Cointreau",
+          "amount": 20,
           "unit": "ml"
         },
         {
           "name": "jugo de naranja",
-          "amount": 30,
+          "amount": 40,
           "unit": "ml"
         },
         {
-          "name": "vino espumante",
-          "amount": 60,
+          "name": "champaña",
+          "amount": 15,
           "unit": "ml"
         }
       ],
       "steps": [
-        "Mezcla el pisco y el jugo con hielo; completa con espumante."
+        "Mezcla el coñac, el Cointreau y el jugo de naranja con hielo.",
+        "Corona con champaña y sirve."
       ],
       "glassware": "Copa de vino",
-      "recipe_note": "Receta contemporánea normalizada y redactada para Trago y Letra."
+      "recipe_note": "Adaptación individual del copón descrito por Jorge Edwards en Cócteles criollos. Se conserva la proporción 1:1:2 y se mide el toque final de champaña.",
+      "recipe_status": "source_adapted"
     },
     {
       "id": "vodka-martini",
@@ -16266,7 +17071,7 @@
         "Red Sangria"
       ],
       "category": "Bebida de la casa",
-      "alcoholic": false,
+      "alcoholic": true,
       "ingredients": [
         {
           "name": "vino tinto",
@@ -16671,12 +17476,10 @@
       "alcoholic": true,
       "ingredients": [],
       "steps": [
-        "Sirve 150 ml en una copa limpia.",
-        "Usa 8–10 °C para blanco, rosado, dulce o espumoso; 16–18 °C para tinto.",
-        "Bebe sin hielo."
+        "Sirve fresca en copa la hidromiel de tu elección."
       ],
       "glassware": "Copa de vino",
-      "recipe_note": "Servicio contemporáneo; el maridaje editorial no atribuye esta pauta al autor.",
+      "recipe_note": "Servicio contemporáneo de hidromiel ya elaborada.",
       "recipe_status": "serving_only"
     },
     {
@@ -19306,7 +20109,9 @@
     {
       "id": "te",
       "name_es": "Té",
-      "aliases": ["Tea"],
+      "aliases": [
+        "Tea"
+      ],
       "category": "Infusión",
       "alcoholic": false,
       "ingredients": [],
@@ -19321,7 +20126,9 @@
     {
       "id": "vino",
       "name_es": "Vino",
-      "aliases": ["Wine"],
+      "aliases": [
+        "Wine"
+      ],
       "category": "Vino",
       "alcoholic": true,
       "ingredients": [],
@@ -19954,6 +20761,451 @@
       "glassware": "Taza resistente al calor",
       "garnish": "Rodaja de limón y nuez moscada",
       "recipe_note": "Adaptación para una taza de Hot Jamaica Rum Punch, George J. Kappeler, Modern American Drinks, 1895, p. 71. En El doble se identifica el ron.",
+      "recipe_status": "source_adapted"
+    },
+    {
+      "id": "chacoli-chileno",
+      "name_es": "Chacolí chileno",
+      "aliases": [
+        "Chacolí de Chile",
+        "Chacolí"
+      ],
+      "category": "Vino o sidra",
+      "alcoholic": true,
+      "ingredients": [],
+      "steps": [
+        "Sirve chacolí chileno fresco en una copa de vino."
+      ],
+      "glassware": "Copa de vino",
+      "recipe_note": "Servicio contemporáneo del vino de tradición campesina chilena.",
+      "recipe_status": "serving_only"
+    },
+    {
+      "id": "licor-de-noyo",
+      "name_es": "Licor de noyó",
+      "aliases": [
+        "Noyó",
+        "Noyau"
+      ],
+      "category": "Licor",
+      "alcoholic": true,
+      "ingredients": [],
+      "steps": [
+        "Sirve una pequeña copa de licor de noyó comercial."
+      ],
+      "glassware": "Copa de licor",
+      "recipe_note": "Servicio de un licor de estilo noyó ya elaborado.",
+      "recipe_status": "serving_only"
+    },
+    {
+      "id": "chilcano-de-pisco",
+      "name_es": "Chilcano de pisco",
+      "aliases": [
+        "Chilcano"
+      ],
+      "category": "Cóctel",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "pisco puro",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "name": "jugo de lima",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "amargo de Angostura",
+          "amount": 3,
+          "unit": "gotas"
+        },
+        {
+          "name": "ginger ale",
+          "amount": 120,
+          "unit": "ml"
+        },
+        {
+          "name": "hielo",
+          "amount": 4,
+          "unit": "cubos"
+        }
+      ],
+      "steps": [
+        "Pon el hielo en un vaso alto. Añade el pisco, el jugo de lima y el ginger ale.",
+        "Remueve suavemente con una cuchara de bar. Termina con la Angostura y un gajo de limón."
+      ],
+      "glassware": "Vaso alto",
+      "recipe_note": "Versión con Angostura adaptada de la ficha Chilcano de PromPerú en alemán. Las medidas son del recetario.",
+      "recipe_status": "source_adapted",
+      "garnish": "Gajo de limón"
+    },
+    {
+      "id": "mezcal",
+      "name_es": "Mezcal",
+      "aliases": [],
+      "category": "Destilado",
+      "alcoholic": true,
+      "ingredients": [],
+      "steps": [
+        "Sirve una pequeña porción de mezcal en una copita."
+      ],
+      "glassware": "Copita",
+      "recipe_note": "Servicio contemporáneo de mezcal solo.",
+      "recipe_status": "serving_only"
+    },
+    {
+      "id": "cuba-libre",
+      "name_es": "Cuba libre",
+      "aliases": [
+        "Ron con cola y lima"
+      ],
+      "category": "Cóctel",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "ron blanco",
+          "amount": 50,
+          "unit": "ml"
+        },
+        {
+          "name": "bebida de cola",
+          "amount": 120,
+          "unit": "ml"
+        },
+        {
+          "name": "jugo de lima",
+          "amount": 10,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Llena un vaso alto con hielo. Añade el ron, la cola y el jugo de lima.",
+        "Termina con un gajo de lima."
+      ],
+      "glassware": "Vaso alto",
+      "recipe_note": "Preparación de la International Bartenders Association (IBA).",
+      "recipe_status": "source_adapted",
+      "garnish": "Gajo de lima"
+    },
+    {
+      "id": "vino-rosado",
+      "name_es": "Vino rosado",
+      "aliases": [
+        "Vino rosé",
+        "Rosado"
+      ],
+      "category": "Vino o sidra",
+      "alcoholic": true,
+      "ingredients": [],
+      "steps": [
+        "Sirve el vino rosado fresco en una copa."
+      ],
+      "glassware": "Copa de vino",
+      "recipe_note": "Servicio contemporáneo de un vino rosado de tu elección.",
+      "recipe_status": "serving_only"
+    },
+    {
+      "id": "vino-de-malaga",
+      "name_es": "Vino de Málaga",
+      "aliases": [],
+      "category": "Vino o sidra",
+      "alcoholic": true,
+      "ingredients": [],
+      "steps": [
+        "Sirve una copa de vino de Málaga."
+      ],
+      "glassware": "Copa de vino",
+      "recipe_note": "Servicio contemporáneo. El poema conserva abierta la variedad del vino.",
+      "recipe_status": "serving_only"
+    },
+    {
+      "id": "cafe-iluminado",
+      "name_es": "Café iluminado",
+      "aliases": [
+        "Café con aguardiente"
+      ],
+      "category": "Cóctel",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "café recién preparado",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "name": "aguardiente de cerezas",
+          "amount": 15,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Vierte el café caliente en una taza pequeña. Añade el aguardiente de cerezas y remueve."
+      ],
+      "glassware": "Taza pequeña",
+      "recipe_note": "Medidas de Trago y Letra para la adaptación con aguardiente de cerezas del CPIFP Hurtado de Mendoza. En Recuerdos míos, Isabel García Lorca solo identifica café y aguardiente.",
+      "recipe_status": "source_adapted"
+    },
+    {
+      "id": "bunueloni",
+      "name_es": "Buñueloni",
+      "aliases": [
+        "Bunueloni"
+      ],
+      "category": "Cóctel",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "ginebra",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "name": "Carpano Punt e Mes",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "vermú dulce Cinzano",
+          "amount": 15,
+          "unit": "ml"
+        }
+      ],
+      "steps": [
+        "Remueve la ginebra y los vermús en un vaso mezclador con hielo.",
+        "Cuela sobre hielo en un vaso corto y termina con naranja y una cereza."
+      ],
+      "glassware": "Vaso corto",
+      "recipe_note": "Adaptación individual de la proporción 3:2:1 publicada por Sergi Siendones en Life & Style. Buñuel identifica sus tres ingredientes y el predominio de la ginebra.",
+      "recipe_status": "source_adapted",
+      "garnish": "Rodaja de naranja y cereza"
+    },
+    {
+      "id": "pulque-curado-de-tuna",
+      "name_es": "Pulque curado de tuna",
+      "aliases": [
+        "Curado de tuna"
+      ],
+      "category": "Cóctel",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "pulque natural",
+          "amount": 250,
+          "unit": "ml"
+        },
+        {
+          "name": "tuna pelada",
+          "amount": 1,
+          "unit": "unidad"
+        }
+      ],
+      "steps": [
+        "Tritura la tuna con un poco del pulque y cuela para retirar las semillas.",
+        "Añade el resto del pulque, endulza al gusto y sirve frío."
+      ],
+      "glassware": "Vaso",
+      "recipe_note": "Adaptación para un vaso de la receta para seis tazas de Helena Hernández de Valle-Arizpe en Memorias en mole de olla (2010).",
+      "recipe_status": "source_adapted"
+    },
+    {
+      "id": "pulque",
+      "name_es": "Pulque",
+      "aliases": [],
+      "category": "Fermentado",
+      "alcoholic": true,
+      "ingredients": [],
+      "steps": [
+        "Sirve pulque natural fresco en un vaso."
+      ],
+      "glassware": "Vaso",
+      "recipe_note": "Servicio de pulque natural ya fermentado.",
+      "recipe_status": "serving_only"
+    },
+    {
+      "id": "sangria-de-toledo",
+      "name_es": "Sangría de Toledo",
+      "aliases": [
+        "Sangría toledana"
+      ],
+      "category": "Cóctel",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "vino tinto",
+          "amount": 250,
+          "unit": "ml"
+        },
+        {
+          "name": "agua fría",
+          "amount": 500,
+          "unit": "ml"
+        },
+        {
+          "name": "limón",
+          "amount": 1,
+          "unit": "unidad"
+        }
+      ],
+      "steps": [
+        "Mezcla el agua fría y el vino tinto en una jarra. Exprime el limón y añade el jugo.",
+        "Endulza al gusto, remueve y añade hielo antes de servir."
+      ],
+      "glassware": "Jarra y vasos",
+      "recipe_note": "Adaptación para una jarra de la crónica de Emilia Pardo Bazán del 15 de julio de 1907. El vino constituye un tercio de la mezcla de agua y vino.",
+      "recipe_status": "source_adapted"
+    },
+    {
+      "id": "coctel-de-algarrobina",
+      "name_es": "Cóctel de algarrobina",
+      "aliases": [
+        "Algarrobina",
+        "Algarrobina con pisco"
+      ],
+      "category": "Cóctel",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "pisco quebranta",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "name": "algarrobina",
+          "amount": 22.5,
+          "unit": "ml"
+        },
+        {
+          "name": "jarabe de goma",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "leche evaporada",
+          "amount": 60,
+          "unit": "ml"
+        },
+        {
+          "name": "huevo entero líquido pasteurizado",
+          "amount": 25,
+          "unit": "ml"
+        },
+        {
+          "name": "hielo",
+          "amount": 4,
+          "unit": "cubos"
+        }
+      ],
+      "steps": [
+        "Licúa el pisco, la algarrobina, el jarabe, la leche, el huevo y el hielo durante unos diez segundos.",
+        "Cuela en una copa fría y espolvorea un poco de canela."
+      ],
+      "glassware": "Copa de cóctel",
+      "recipe_note": "Adaptación individual de la receta para cuatro copas de Marca Perú. Se usa huevo líquido pasteurizado y se redondea una onza a 30 ml.",
+      "recipe_status": "source_adapted",
+      "garnish": "Canela molida"
+    },
+    {
+      "id": "chicha-de-jora",
+      "name_es": "Chicha de jora",
+      "aliases": [],
+      "category": "Fermentado",
+      "alcoholic": true,
+      "ingredients": [],
+      "steps": [
+        "Sirve chicha de jora ya elaborada en un vaso o un cuenco."
+      ],
+      "glassware": "Vaso o cuenco",
+      "recipe_note": "Servicio de la chicha peruana de maíz germinado.",
+      "recipe_status": "serving_only"
+    },
+    {
+      "id": "vodka",
+      "name_es": "Vodka",
+      "aliases": [],
+      "category": "Destilado",
+      "alcoholic": true,
+      "ingredients": [],
+      "steps": [
+        "Sirve un poco de vodka en una copita, fresco o a temperatura ambiente."
+      ],
+      "glassware": "Copita",
+      "recipe_note": "Servicio directo de vodka de tu elección.",
+      "recipe_status": "serving_only"
+    },
+    {
+      "id": "tepache",
+      "name_es": "Tepache",
+      "aliases": [],
+      "category": "Fermentado",
+      "alcoholic": true,
+      "ingredients": [],
+      "steps": [
+        "Sirve fresco un tepache tradicional ya preparado."
+      ],
+      "glassware": "Vaso",
+      "recipe_note": "Servicio de tepache fermentado. Su graduación y base varían con la preparación.",
+      "recipe_status": "serving_only"
+    },
+    {
+      "id": "tequila",
+      "name_es": "Tequila",
+      "aliases": [],
+      "category": "Destilado",
+      "alcoholic": true,
+      "ingredients": [],
+      "steps": [
+        "Sirve una pequeña porción de tequila en un caballito."
+      ],
+      "glassware": "Caballito",
+      "recipe_note": "Servicio directo de un tequila de tu elección.",
+      "recipe_status": "serving_only"
+    },
+    {
+      "id": "tokaji",
+      "name_es": "Vino de Tokaj",
+      "aliases": [
+        "Tokay",
+        "Tokaji",
+        "Vino tokay"
+      ],
+      "category": "Vino o sidra",
+      "alcoholic": true,
+      "ingredients": [],
+      "steps": [
+        "Sirve fresco, en copa, un vino de Tokaj de tu elección."
+      ],
+      "glassware": "Copa de vino",
+      "recipe_note": "Servicio de un vino de Tokaj de estilo abierto.",
+      "recipe_status": "serving_only"
+    },
+    {
+      "id": "espumante-con-cerezas",
+      "name_es": "Espumante con cerezas",
+      "aliases": [
+        "Vino espumante con cerezas"
+      ],
+      "category": "Cóctel",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "vino espumante blanco",
+          "amount": 100,
+          "unit": "ml"
+        },
+        {
+          "name": "cerezas frescas deshuesadas",
+          "amount": 3,
+          "unit": "unidades"
+        }
+      ],
+      "steps": [
+        "Pon las cerezas en una copa fría.",
+        "Vierte el espumante despacio y sirve."
+      ],
+      "glassware": "Copa de vino",
+      "recipe_note": "Adaptación para una copa del espumante con cerezas que Rita Guibert vio preparar en Isla Negra. Las cantidades y el servicio son de Trago y Letra.",
       "recipe_status": "source_adapted"
     }
   ],
@@ -20597,16 +21849,18 @@
       "id": "neruda-coquetelon",
       "author_id": "pablo-neruda",
       "drink_id": "el-coquetelon",
-      "relationship_type": "circulating_anecdote",
+      "relationship_type": "author_documented",
       "headline_es": "El Coquetelón de Neruda",
-      "explanation_es": "El Coquetelón fue una creación asociada a Pablo Neruda: una medida de coñac, una de Cointreau, dos de jugo de naranja, hielo y un remate de champaña. El nombre mezcla “cóctel grande” y coquetería, pero la receta no coquetea: es cítrica, cara y engañosamente festiva, con suficiente alcohol para justificar el aumentativo.",
-      "confidence": "medium",
+      "explanation_es": "Neruda aprendió este trago de un barman del Ritz de Londres y le puso el nombre Coquetelón. Junta coñac, naranja y Cointreau, y deja que la champaña haga la última entrada.",
+      "confidence": "high",
       "evidence_ids": [
-        "evidencia-neruda-coquetelon-daily-meal"
+        "evidencia-neruda-coquetelon-daily-meal",
+        "evidencia-neruda-coquetelon-edwards",
+        "evidencia-neruda-coquetelon-fundacion"
       ],
       "editorial_status": "published",
-      "reviewed_by": "revisión editorial manual",
-      "reviewed_at": "2026-07-29"
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
     },
     {
       "id": "plath-vodka-martini",
@@ -25541,18 +26795,18 @@
     {
       "id": "deep-research-isabel-allende-wine-dealers-choice",
       "author_id": "isabel-allende",
-      "drink_id": "wine-dealers-choice",
-      "work_id": "isabel-allende-el-cuaderno-de-maya",
+      "drink_id": "vino-rosado",
+      "work_id": "allende-largo-petalo-de-mar",
       "relationship_type": "appears_in_work",
-      "headline_es": "Vino a elección (especificar estilo) en El cuaderno de Maya",
-      "explanation_es": "El vino cruza el contexto literario de *Largo pétalo de mar*. Una copa de estilo abierto acompaña una historia de memoria, desplazamiento y vínculos con Chile.",
-      "confidence": "medium",
+      "headline_es": "Vino rosado para Ingrid y Víctor",
+      "explanation_es": "Víctor le ofrece a Ingrid arroz con calamares y una copa de rosado. A ella le gusta el vino de cualquier color. Sirve el tuyo para empezar la conversación.",
+      "confidence": "high",
       "evidence_ids": [
         "evidencia-deep-research-isabel-allende-wine-dealers-choice-r1"
       ],
       "editorial_status": "published",
-      "reviewed_by": "revisión editorial manual",
-      "reviewed_at": "2026-07-29"
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
     },
     {
       "id": "deep-research-isabel-allende-pisco-sour",
@@ -25560,15 +26814,15 @@
       "drink_id": "pisco-sour",
       "work_id": "isabel-allende-el-cuaderno-de-maya",
       "relationship_type": "appears_in_work",
-      "headline_es": "Pisco sour en El cuaderno de Maya",
-      "explanation_es": "El pisco sour aparece en *El cuaderno de Maya* como una referencia chilena puntual. Su acidez abre una ruta más nítida y luminosa dentro de la novela.",
-      "confidence": "medium",
+      "headline_es": "Otra ronda junto al curanto",
+      "explanation_es": "En El cuaderno de Maya, destapan el curanto entre aromas y aplausos. Mientras el vapor se levanta, las mujeres sirven otra ronda de pisco sour.",
+      "confidence": "high",
       "evidence_ids": [
         "evidencia-deep-research-isabel-allende-pisco-sour-r2"
       ],
       "editorial_status": "published",
-      "reviewed_by": "revisión editorial manual",
-      "reviewed_at": "2026-07-29"
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
     },
     {
       "id": "deep-research-karl-marx-cerveza",
@@ -25819,52 +27073,196 @@
       "reviewed_at": "2026-07-29"
     },
     {
-      "id": "investigacion-2026-wharton-champagne", "author_id": "edith-wharton", "work_id": "edith-wharton-the-age-of-innocence", "drink_id": "champagne", "relationship_type": "appears_in_work",
-      "headline_es": "Champaña en La edad de la inocencia", "explanation_es": "La champaña deja que las cenas de Nueva York chisporroteen bajo una etiqueta impecable. Abre *La edad de la inocencia* y brinda por todo lo que Archer no se atreve a decir.", "confidence": "high", "evidence_ids": ["evidencia-investigacion-2026-wharton-champagne"], "editorial_status": "published", "reviewed_by": "investigación editorial web", "reviewed_at": "2026-09-19"
+      "id": "investigacion-2026-wharton-champagne",
+      "author_id": "edith-wharton",
+      "work_id": "edith-wharton-the-age-of-innocence",
+      "drink_id": "champagne",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Champaña en La edad de la inocencia",
+      "explanation_es": "La champaña deja que las cenas de Nueva York chisporroteen bajo una etiqueta impecable. Abre *La edad de la inocencia* y brinda por todo lo que Archer no se atreve a decir.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-investigacion-2026-wharton-champagne"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-09-19"
     },
     {
-      "id": "investigacion-2026-cather-cerveza", "author_id": "willa-cather", "work_id": "willa-cather-my-antonia", "drink_id": "cerveza", "relationship_type": "appears_in_work",
-      "headline_es": "Cerveza en Mi Ántonia", "explanation_es": "En *Mi Ántonia*, la cerveza acompaña casas, salones y conversaciones de la pradera. Sírvete una fría y deja que Black Hawk aparezca con pan de centeno, queso y rumores.", "confidence": "high", "evidence_ids": ["evidencia-investigacion-2026-cather-cerveza"], "editorial_status": "published", "reviewed_by": "investigación editorial web", "reviewed_at": "2026-09-19"
+      "id": "investigacion-2026-cather-cerveza",
+      "author_id": "willa-cather",
+      "work_id": "willa-cather-my-antonia",
+      "drink_id": "cerveza",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Cerveza en Mi Ántonia",
+      "explanation_es": "En *Mi Ántonia*, la cerveza acompaña casas, salones y conversaciones de la pradera. Sírvete una fría y deja que Black Hawk aparezca con pan de centeno, queso y rumores.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-investigacion-2026-cather-cerveza"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-09-19"
     },
     {
-      "id": "investigacion-2026-chopin-champagne", "author_id": "kate-chopin", "work_id": "kate-chopin-the-awakening", "drink_id": "champagne", "relationship_type": "appears_in_work",
-      "headline_es": "Champaña en El despertar", "explanation_es": "La champaña enfría la mesa de *El despertar* justo cuando el aire de Nueva Orleans se vuelve más eléctrico. Una copa para leer a Edna con la noche todavía abierta.", "confidence": "high", "evidence_ids": ["evidencia-investigacion-2026-chopin-champagne"], "editorial_status": "published", "reviewed_by": "investigación editorial web", "reviewed_at": "2026-09-19"
+      "id": "investigacion-2026-chopin-champagne",
+      "author_id": "kate-chopin",
+      "work_id": "kate-chopin-the-awakening",
+      "drink_id": "champagne",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Champaña en El despertar",
+      "explanation_es": "La champaña enfría la mesa de *El despertar* justo cuando el aire de Nueva Orleans se vuelve más eléctrico. Una copa para leer a Edna con la noche todavía abierta.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-investigacion-2026-chopin-champagne"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-09-19"
     },
     {
-      "id": "investigacion-2026-proust-te", "author_id": "marcel-proust", "work_id": "marcel-proust-du-cote-de-chez-swann", "drink_id": "te", "relationship_type": "appears_in_work",
-      "headline_es": "Té en Por el camino de Swann", "explanation_es": "Una taza de té basta para que Combray vuelva a desplegarse. Lee *Por el camino de Swann* despacio, como si el vapor pudiera abrir una puerta secreta de la memoria.", "confidence": "high", "evidence_ids": ["evidencia-investigacion-2026-proust-te"], "editorial_status": "published", "reviewed_by": "investigación editorial web", "reviewed_at": "2026-09-19"
+      "id": "investigacion-2026-proust-te",
+      "author_id": "marcel-proust",
+      "work_id": "marcel-proust-du-cote-de-chez-swann",
+      "drink_id": "te",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Té en Por el camino de Swann",
+      "explanation_es": "Una taza de té basta para que Combray vuelva a desplegarse. Lee *Por el camino de Swann* despacio, como si el vapor pudiera abrir una puerta secreta de la memoria.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-investigacion-2026-proust-te"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-09-19"
     },
     {
-      "id": "investigacion-2026-bulgakov-vodka-ruso", "author_id": "mikhail-bulgakov", "work_id": "mikhail-bulgakov-master-i-margarita", "drink_id": "russian-vodka", "relationship_type": "appears_in_work",
-      "headline_es": "Vodka ruso en El maestro y Margarita", "explanation_es": "El vodka ruso entra en *El maestro y Margarita* con una pregunta que invita a desconfiar de la velada. Sírvelo solo y deja un asiento libre para el gato que habla demasiado.", "confidence": "medium", "evidence_ids": ["evidencia-investigacion-2026-bulgakov-vodka-ruso"], "editorial_status": "published", "reviewed_by": "investigación editorial web", "reviewed_at": "2026-09-19"
+      "id": "investigacion-2026-bulgakov-vodka-ruso",
+      "author_id": "mikhail-bulgakov",
+      "work_id": "mikhail-bulgakov-master-i-margarita",
+      "drink_id": "russian-vodka",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Vodka ruso en El maestro y Margarita",
+      "explanation_es": "El vodka ruso entra en *El maestro y Margarita* con una pregunta que invita a desconfiar de la velada. Sírvelo solo y deja un asiento libre para el gato que habla demasiado.",
+      "confidence": "medium",
+      "evidence_ids": [
+        "evidencia-investigacion-2026-bulgakov-vodka-ruso"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-09-19"
     },
     {
-      "id": "investigacion-2026-eca-champagne", "author_id": "eca-de-queiros", "work_id": "eca-de-queiros-os-maias", "drink_id": "champagne", "relationship_type": "appears_in_work",
-      "headline_es": "Champaña en Los Maia", "explanation_es": "En *Los Maia*, una botella de champaña puede comprar una historia y encender un salón lisboeta. Léela en copa alta, con ganas de escuchar el chisme completo.", "confidence": "high", "evidence_ids": ["evidencia-investigacion-2026-eca-champagne"], "editorial_status": "published", "reviewed_by": "investigación editorial web", "reviewed_at": "2026-09-19"
+      "id": "investigacion-2026-eca-champagne",
+      "author_id": "eca-de-queiros",
+      "work_id": "eca-de-queiros-os-maias",
+      "drink_id": "champagne",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Champaña en Los Maia",
+      "explanation_es": "En *Los Maia*, una botella de champaña puede comprar una historia y encender un salón lisboeta. Léela en copa alta, con ganas de escuchar el chisme completo.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-investigacion-2026-eca-champagne"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-09-19"
     },
     {
-      "id": "investigacion-2026-machado-champagne", "author_id": "machado-de-assis", "work_id": "machado-de-assis-ressurreicao", "drink_id": "champagne", "relationship_type": "appears_in_work",
-      "headline_es": "Champaña en Resurrección", "explanation_es": "La champaña aparece en *Resurrección* con el brillo excesivo de una anécdota de salón. Una copa fría para entrar al ingenio de Machado de Assis con una sonrisa ladeada.", "confidence": "high", "evidence_ids": ["evidencia-investigacion-2026-machado-champagne"], "editorial_status": "published", "reviewed_by": "investigación editorial web", "reviewed_at": "2026-09-19"
+      "id": "investigacion-2026-machado-champagne",
+      "author_id": "machado-de-assis",
+      "work_id": "machado-de-assis-ressurreicao",
+      "drink_id": "champagne",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Champaña en Resurrección",
+      "explanation_es": "La champaña aparece en *Resurrección* con el brillo excesivo de una anécdota de salón. Una copa fría para entrar al ingenio de Machado de Assis con una sonrisa ladeada.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-investigacion-2026-machado-champagne"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-09-19"
     },
     {
-      "id": "investigacion-2026-amado-cachaca", "author_id": "jorge-amado", "work_id": "jorge-amado-gabriela-cravo-e-canela", "drink_id": "cachaca", "relationship_type": "appears_in_work",
-      "headline_es": "Cachaça en Gabriela, clavo y canela", "explanation_es": "La cachaça de Ilhéus pasa de mano en mano en *Gabriela, clavo y canela*. Una medida corta para abrir el libro con calor bahiano, música y una siesta en suspenso.", "confidence": "medium", "evidence_ids": ["evidencia-investigacion-2026-amado-cachaca"], "editorial_status": "published", "reviewed_by": "investigación editorial web", "reviewed_at": "2026-09-19"
+      "id": "investigacion-2026-amado-cachaca",
+      "author_id": "jorge-amado",
+      "work_id": "jorge-amado-gabriela-cravo-e-canela",
+      "drink_id": "cachaca",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Cachaça en Gabriela, clavo y canela",
+      "explanation_es": "La cachaça de Ilhéus pasa de mano en mano en *Gabriela, clavo y canela*. Una medida corta para abrir el libro con calor bahiano, música y una siesta en suspenso.",
+      "confidence": "medium",
+      "evidence_ids": [
+        "evidencia-investigacion-2026-amado-cachaca"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-09-19"
     },
     {
-      "id": "investigacion-2026-ribeyro-pisco", "author_id": "julio-ramon-ribeyro", "work_id": "julio-ramon-ribeyro-los-huaqueros", "drink_id": "pisco", "relationship_type": "appears_in_work",
-      "headline_es": "Pisco en Los huaqueros", "explanation_es": "En *Los huaqueros*, una botella de pisco espera el momento de festejar un hallazgo. Sirve poco, mira bien el suelo y deja que Ribeyro haga el resto.", "confidence": "medium", "evidence_ids": ["evidencia-investigacion-2026-ribeyro-pisco"], "editorial_status": "published", "reviewed_by": "investigación editorial web", "reviewed_at": "2026-09-19"
+      "id": "investigacion-2026-ribeyro-pisco",
+      "author_id": "julio-ramon-ribeyro",
+      "work_id": "julio-ramon-ribeyro-los-huaqueros",
+      "drink_id": "pisco",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Pisco en Los huaqueros",
+      "explanation_es": "En *Los huaqueros*, una botella de pisco espera el momento de festejar un hallazgo. Sirve poco, mira bien el suelo y deja que Ribeyro haga el resto.",
+      "confidence": "medium",
+      "evidence_ids": [
+        "evidencia-investigacion-2026-ribeyro-pisco"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-09-19"
     },
     {
-      "id": "investigacion-2026-orwell-cerveza", "author_id": "george-orwell", "work_id": "george-orwell-the-moon-under-water", "drink_id": "cerveza", "relationship_type": "appears_in_work",
-      "headline_es": "Cerveza en La luna bajo el agua", "explanation_es": "En la taberna imaginada por Orwell, la cerveza merece conversación y una jarra adecuada. Abre *La luna bajo el agua* y busca una mesa tranquila, lejos de la radio.", "confidence": "high", "evidence_ids": ["evidencia-investigacion-2026-orwell-cerveza"], "editorial_status": "published", "reviewed_by": "investigación editorial web", "reviewed_at": "2026-09-19"
+      "id": "investigacion-2026-orwell-cerveza",
+      "author_id": "george-orwell",
+      "work_id": "george-orwell-the-moon-under-water",
+      "drink_id": "cerveza",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Cerveza en La luna bajo el agua",
+      "explanation_es": "En la taberna imaginada por Orwell, la cerveza merece conversación y una jarra adecuada. Abre *La luna bajo el agua* y busca una mesa tranquila, lejos de la radio.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-investigacion-2026-orwell-cerveza"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-09-19"
     },
     {
-      "id": "investigacion-2026-tolstoy-champagne", "author_id": "leo-tolstoy", "work_id": "anna-karenina", "drink_id": "champagne", "relationship_type": "appears_in_work",
-      "headline_es": "Champaña en Ana Karenina", "explanation_es": "La champaña atraviesa los encuentros de *Ana Karenina* con facilidad de club y noche larga. Una copa para seguir a Oblonsky antes de que cambie de conversación.", "confidence": "high", "evidence_ids": ["evidencia-investigacion-2026-tolstoy-champagne"], "editorial_status": "published", "reviewed_by": "investigación editorial web", "reviewed_at": "2026-09-19"
+      "id": "investigacion-2026-tolstoy-champagne",
+      "author_id": "leo-tolstoy",
+      "work_id": "anna-karenina",
+      "drink_id": "champagne",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Champaña en Ana Karenina",
+      "explanation_es": "La champaña atraviesa los encuentros de *Ana Karenina* con facilidad de club y noche larga. Una copa para seguir a Oblonsky antes de que cambie de conversación.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-investigacion-2026-tolstoy-champagne"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-09-19"
     },
     {
-      "id": "investigacion-2026-woolf-vino", "author_id": "virginia-woolf", "work_id": "virginia-woolf-a-room-of-ones-own", "drink_id": "vino", "relationship_type": "appears_in_work",
-      "headline_es": "Vino en Una habitación propia", "explanation_es": "Una botella de vino acompaña la imaginación de una mesa propia en el ensayo de Woolf. Lee *Una habitación propia* con una copa y espacio suficiente para pensar en voz alta.", "confidence": "high", "evidence_ids": ["evidencia-investigacion-2026-woolf-vino"], "editorial_status": "published", "reviewed_by": "investigación editorial web", "reviewed_at": "2026-09-19"
+      "id": "investigacion-2026-woolf-vino",
+      "author_id": "virginia-woolf",
+      "work_id": "virginia-woolf-a-room-of-ones-own",
+      "drink_id": "vino",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Vino en Una habitación propia",
+      "explanation_es": "Una botella de vino acompaña la imaginación de una mesa propia en el ensayo de Woolf. Lee *Una habitación propia* con una copa y espacio suficiente para pensar en voz alta.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-investigacion-2026-woolf-vino"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "investigación editorial web",
+      "reviewed_at": "2026-09-19"
     },
     {
       "id": "nikolai-gogol-gogol-mogol",
@@ -26707,6 +28105,599 @@
       "editorial_status": "published",
       "reviewed_by": "revisión editorial de Trago y Letra",
       "reviewed_at": "2026-11-27"
+    },
+    {
+      "id": "donoso-chacoli",
+      "author_id": "jose-donoso",
+      "work_id": "donoso-el-lugar-sin-limites",
+      "drink_id": "chacoli-chileno",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Chacolí para el baile de la Manuela",
+      "explanation_es": "Cuando el chacolí de la temporada anima el salón y la concurrencia es de confianza, la Manuela saca su vestido colorado de lunares blancos. Sirve una copa y abre la puerta de la estación El Olivo.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-donoso-chacoli"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "esquivel-licor-de-noyo",
+      "author_id": "laura-esquivel",
+      "work_id": "esquivel-como-agua-para-chocolate",
+      "drink_id": "licor-de-noyo",
+      "relationship_type": "appears_in_work",
+      "headline_es": "El licor que le presta palabras a Tita",
+      "explanation_es": "A Tita se le sube el color a la cara cuando Pedro se acerca. Con una copa de noyó en la mano, encuentra la salida más propia de su cocina: recitarle a Paquita la receta.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-esquivel-licor-de-noyo"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "vargas-llosa-chilcano",
+      "author_id": "mario-vargas-llosa",
+      "work_id": "vargas-llosa-conversacion-en-la-catedral",
+      "drink_id": "chilcano-de-pisco",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Un chilcano en el Bar Zela",
+      "explanation_es": "Norwin tiene un chilcano entre las manos y un lustrabotas a sus pies. Hace sitio a Zavalita. Pide un vaso alto y deja que la conversación de Lima empiece por los zapatos.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-vargas-llosa-chilcano",
+        "evidencia-vargas-llosa-chilcano-receta"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "vallejo-vino-alfonso",
+      "author_id": "cesar-vallejo",
+      "work_id": "vallejo-poemas-humanos",
+      "drink_id": "vino",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Una copa por Alfonso",
+      "explanation_es": "En «Alfonso: estás mirándome, lo veo…», unas monedas alcanzan para el vino y la leche. Alza la copa con el poema y hazle sitio en la mesa al amigo que vuelve en el recuerdo.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-vallejo-vino-alfonso"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "mistral-hidromiel",
+      "author_id": "gabriela-mistral",
+      "work_id": "mistral-tala",
+      "drink_id": "mead",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Hidromiel del otro lado del viaje",
+      "explanation_es": "En «Sol del trópico», la voz de Mistral recuerda la hidromiel de tierras lejanas mientras invoca al sol de América. Sirve una copa y recorre en voz alta el camino de vuelta.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-mistral-hidromiel"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "rulfo-mezcal-luvina",
+      "author_id": "juan-rulfo",
+      "work_id": "rulfo-el-llano-en-llamas",
+      "drink_id": "mezcal",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Unos mezcales antes de Luvina",
+      "explanation_es": "En «Luvina», el hombre que lleva la voz pide unos mezcales a Camilo antes de terminar su relato. Sirve una copita y deja que el viento haga el resto.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-rulfo-mezcal-luvina"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "bolano-mezcal",
+      "author_id": "roberto-bolano",
+      "work_id": "bolano-los-detectives-salvajes",
+      "drink_id": "mezcal",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Mezcal en casa de Amadeo",
+      "explanation_es": "Amadeo Salvatierra ofrece a Lima y Belano una copita del mezcal que llama «Los Suicidas». Sirve la tuya y escucha cómo una visita se convierte en pesquisa literaria.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-bolano-mezcal"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "parra-vino-coplas",
+      "author_id": "nicanor-parra",
+      "work_id": "parra-la-cueca-larga",
+      "drink_id": "vino",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Vino bien conversado",
+      "explanation_es": "En «Coplas del vino», la copa pasa de mano en mano por obra de la rima. Sirve vino y deja que la sobremesa encuentre su propia métrica.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-parra-vino-coplas"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "guillen-ron",
+      "author_id": "nicolas-guillen",
+      "work_id": "guillen-songoro-cosongo",
+      "drink_id": "ron",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Una copa al compás del son",
+      "explanation_es": "En «Secuestro de la mujer de Antonio», la imagen de una copa de ron abre el baile de los versos. Sirve un poco y escucha cómo entra el bongó.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-guillen-ron"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "dario-champana-budapest",
+      "author_id": "ruben-dario",
+      "work_id": "dario-la-vida",
+      "drink_id": "champagne",
+      "relationship_type": "author_documented",
+      "headline_es": "Una bienvenida en Budapest",
+      "explanation_es": "Darío y Felipe López entran en un bar de Budapest a escribir unas cartas. Un desconocido se acerca con champaña de bienvenida y el viaje gana un guía inesperado.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-dario-champana-budapest"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "cabrera-infante-daiquiri-helado",
+      "author_id": "guillermo-cabrera-infante",
+      "work_id": "tres-tristes-tigres",
+      "drink_id": "frozen-daiquiri",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Daiquiri helado en el Tropicana",
+      "explanation_es": "El Tropicana tiene frío de Polo Norte y un aguacero capaz de tapar la orquesta. Pide el daiquiri helado de los Campbell y quédate a oír cuál de los dos hace más ruido.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-cabrera-infante-daiquiri-helado"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "garcia-marquez-whisky-cartagena",
+      "author_id": "gabriel-garcia-marquez",
+      "drink_id": "scotch",
+      "relationship_type": "author_documented",
+      "headline_es": "Whisky de malta en Cartagena",
+      "explanation_es": "En Cartagena, el cumpleaños de Gabo termina con un vaso de whisky a medio tomar y un ejemplar de Las mil y una noches sobre la mesa. Sirve un escocés de malta añejado y abre el libro por donde caiga.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-garcia-marquez-whisky-cartagena",
+        "evidencia-garcia-marquez-whisky-cartagena-traduccion"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "donoso-pisco-sour",
+      "author_id": "jose-donoso",
+      "work_id": "donoso-el-jardin-de-al-lado",
+      "drink_id": "pisco-sour",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Un pisco sour lejos de casa",
+      "explanation_es": "Julio vuelve sobre una conversación del exilio y ve a Gloria con un pisco sour en la mano. Sirve una copa y escucha cómo la memoria va cambiando la conversación.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-donoso-pisco-sour"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "cortazar-cuba-libre",
+      "author_id": "julio-cortazar",
+      "drink_id": "cuba-libre",
+      "relationship_type": "editorial_pairing",
+      "headline_es": "Una escala con Cuba libre",
+      "explanation_es": "En el bar del aeropuerto de Lima se pide un Cuba libre y Cortázar habla de laberintos. El vuelo a Buenos Aires todavía puede esperar un párrafo más.",
+      "confidence": "medium",
+      "evidence_ids": [
+        "evidencia-cortazar-cuba-libre",
+        "evidencia-cortazar-cuba-libre-receta"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "ribeyro-vino-rosado-diario",
+      "author_id": "julio-ramon-ribeyro",
+      "work_id": "ribeyro-la-tentacion-del-fracaso",
+      "drink_id": "vino-rosado",
+      "relationship_type": "author_documented",
+      "headline_es": "Vino rosado y un cuento recién terminado",
+      "explanation_es": "Son las siete y Ribeyro acaba «En la comisaría» con vino rosado. Sirve una copa y guarda la última página para leerla otra vez mañana.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-ribeyro-vino-rosado-diario"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "lorca-vino-de-malaga",
+      "author_id": "federico-garcia-lorca",
+      "work_id": "lorca-libro-de-poemas",
+      "drink_id": "vino-de-malaga",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Vino de Málaga y una guitarra",
+      "explanation_es": "En «Elegía», una Venus con mantón de Manila sabe de vino de Málaga y de guitarra. Pon una cuerda a sonar y deja la copa al alcance del poema.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-lorca-vino-de-malaga"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "lorca-cafe-iluminado",
+      "author_id": "federico-garcia-lorca",
+      "drink_id": "cafe-iluminado",
+      "relationship_type": "author_documented",
+      "headline_es": "Una partida de café iluminado",
+      "explanation_es": "En la cocina de los García Lorca, Dolores y los hermanos alargan la noche con las cartas. Federico llama «café iluminado» al que lleva aguardiente. Sirve una taza y reparte.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-lorca-cafe-iluminado"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "bunuel-bunueloni",
+      "author_id": "luis-bunuel",
+      "work_id": "bunuel-mi-ultimo-suspiro",
+      "drink_id": "bunueloni",
+      "relationship_type": "author_documented",
+      "headline_es": "Una vuelta al Negroni",
+      "explanation_es": "En Mi último suspiro, Buñuel cuenta cómo da una vuelta al Negroni con dos vermús y más ginebra que de lo demás. Remueve el hielo y hazle sitio a la conversación de barra.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-bunuel-bunueloni",
+        "evidencia-bunuel-bunueloni-receta"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "paz-pulque-curado-de-tuna",
+      "author_id": "octavio-paz",
+      "work_id": "paz-vuelta-al-laberinto",
+      "drink_id": "pulque-curado-de-tuna",
+      "relationship_type": "editorial_pairing",
+      "headline_es": "Curado de tuna para un día de santo",
+      "explanation_es": "Paz recuerda los días del santo de su padre y el pato enlodado que llegaba a la mesa rociado con curado de tuna. Pásalo del plato a un vaso fresco para acompañar la lectura.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-paz-pulque-curado-de-tuna",
+        "evidencia-paz-pulque-curado-de-tuna-receta"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "poniatowska-pulque",
+      "author_id": "elena-poniatowska",
+      "work_id": "poniatowska-hasta-no-verte",
+      "drink_id": "pulque",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Un vaso a la voz de Jesusa",
+      "explanation_es": "Jesusa recuerda una ronda tras otra de pulque. El título de su historia guarda un brindis que se decía al inclinar el vaso hasta ver el fondo. Sirve el tuyo y escucha su voz.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-poniatowska-pulque",
+        "evidencia-poniatowska-pulque-titulo"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "lezama-daiquiri",
+      "author_id": "jose-lezama-lima",
+      "work_id": "lezama-fragmentos-a-su-iman",
+      "drink_id": "daiquiri",
+      "relationship_type": "appears_in_work",
+      "headline_es": "El insistente daiquiri",
+      "explanation_es": "En «El pabellón del vacío», vuelve el daiquiri y la uña dibuja un hueco en la mesa. Desde ese rincón del café, el poema llega hasta Alejandría.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-lezama-daiquiri",
+        "evidencia-lezama-daiquiri-traduccion"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "pardo-bazan-sangria-toledo",
+      "author_id": "emilia-pardo-bazan",
+      "work_id": "pardo-bazan-la-vida-contemporanea",
+      "drink_id": "sangria-de-toledo",
+      "relationship_type": "author_documented",
+      "headline_es": "Un refresco color granate",
+      "explanation_es": "En Toledo le ofrecen a Pardo Bazán una sangría del color del granate pálido. Llévala a la mesa con hielo y deja que el limón le haga frente al calor.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-pardo-bazan-sangria-toledo"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "bombal-vino-dorado",
+      "author_id": "maria-luisa-bombal",
+      "work_id": "bombal-la-ultima-niebla",
+      "drink_id": "vino",
+      "relationship_type": "appears_in_work",
+      "headline_es": "El vino dorado de la niebla",
+      "explanation_es": "En La última niebla, la madre de Daniel manda encender los candelabros y el vino dorado entibia a quienes llegan de la niebla. Busca una copa de cristal grueso y acerca el libro a la luz.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-bombal-vino-dorado"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "asturias-aguardiente",
+      "author_id": "miguel-angel-asturias",
+      "work_id": "asturias-el-senor-presidente",
+      "drink_id": "aguardiente",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Aguardiente en El Tus-Tep",
+      "explanation_es": "En la fonda El Tus-Tep, los hombres de Vásquez pasan de una copa de aguardiente a otra. A la luz de la vela, las botellas parecen pequeñas llamas de colores.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-asturias-aguardiente"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "vargas-llosa-algarrobina",
+      "author_id": "mario-vargas-llosa",
+      "work_id": "vargas-llosa-el-heroe-discreto",
+      "drink_id": "coctel-de-algarrobina",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Algarrobina y un vals en Piura",
+      "explanation_es": "Felícito brinda con algarrobina cuando se oye en la radio «Alma, corazón y vida». Sirve la copa con su toque de canela y escucha el vals en la voz de Cecilia Barraza.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-vargas-llosa-algarrobina",
+        "evidencia-vargas-llosa-algarrobina-receta"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "vallejo-chicha-de-jora",
+      "author_id": "cesar-vallejo",
+      "work_id": "vallejo-hacia-el-reino-de-los-sciris",
+      "drink_id": "chicha-de-jora",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Botijas para el festín del Cuzco",
+      "explanation_es": "En «El adivino», las botijas de chicha de jora llegan al festín del Cuzco entre ollas de patasca. Sirve un vaso y deja que el patio se llene.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-vallejo-chicha-de-jora"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "esquivel-champana",
+      "author_id": "laura-esquivel",
+      "work_id": "esquivel-como-agua-para-chocolate",
+      "drink_id": "champagne",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Burbujas para un brindis tenso",
+      "explanation_es": "Rosaura reparte champaña para celebrar el compromiso de Tita. Pedro golpea su copa contra las demás y la rompe. Sirve el espumoso y vuelve a leer lo que se dice alrededor de esa mesa.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-esquivel-champana"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "neruda-whisky-escoces",
+      "author_id": "pablo-neruda",
+      "drink_id": "scotch",
+      "relationship_type": "author_documented",
+      "headline_es": "Un whisky de vuelta de la India",
+      "explanation_es": "Neruda recuerda que se acostumbró al whisky en sus años de cónsul en la India. Sirve un escocés y deja el vaso junto a sus páginas de viaje.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-neruda-whisky-escoces",
+        "evidencia-neruda-whisky-escoces-edwards"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "ocampo-sidra-las-fotografias",
+      "author_id": "silvina-ocampo",
+      "work_id": "ocampo-la-furia-y-otros-cuentos",
+      "drink_id": "sidra-de-manzana",
+      "relationship_type": "editorial_pairing",
+      "headline_es": "La sidra espera al fotógrafo",
+      "explanation_es": "Bajo el toldo amarillo, seis botellas de sidra brillan junto a las tortas. En la fiesta de Adriana, hasta el primer brindis espera a que llegue el fotógrafo.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-ocampo-sidra-las-fotografias"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "donoso-sidecar",
+      "author_id": "jose-donoso",
+      "drink_id": "sidecar",
+      "relationship_type": "editorial_pairing",
+      "headline_es": "Un Sidecar del viejo Santiago",
+      "explanation_es": "Donoso evocaba el Santiago de los Sidecars. Sirve uno bien frío y deja que el coñac y el limón abran una conversación de sobremesa.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-donoso-sidecar"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "donoso-martini-seco",
+      "author_id": "jose-donoso",
+      "drink_id": "martini-seco",
+      "relationship_type": "editorial_pairing",
+      "headline_es": "Martini seco para volver a los cincuenta",
+      "explanation_es": "Entre los cócteles que Donoso evocaba con nostalgia estaba el Martini seco. Enfría una copa y vuelve un rato al Santiago de sus recuerdos.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-donoso-martini-seco"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "donoso-tom-collins",
+      "author_id": "jose-donoso",
+      "drink_id": "tom-collins",
+      "relationship_type": "editorial_pairing",
+      "headline_es": "El regreso del Tom Collins",
+      "explanation_es": "Donoso imaginaba la vuelta de los viejos cócteles santiaguinos y entre sus recuerdos estaba el Tom Collins. Sirve uno alto y deja que la soda haga el ruido de la vuelta.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-donoso-tom-collins"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "cortazar-vodka-rayuela",
+      "author_id": "julio-cortazar",
+      "work_id": "rayuela",
+      "drink_id": "vodka",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Vodka mientras canta Bessie",
+      "explanation_es": "En Rayuela, el canto de Bessie Smith y el saxo de Coleman Hawkins se mezclan con el vodka que Oliveira siente bullir. Pon un disco y lee el capítulo al ritmo del tocadiscos.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-cortazar-vodka-rayuela"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "rulfo-tepache-acuerdate",
+      "author_id": "juan-rulfo",
+      "work_id": "rulfo-el-llano-en-llamas",
+      "drink_id": "tepache",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Tepache fiado en el camino real",
+      "explanation_es": "Natalia tiene un puesto de tepache en la garita del camino real. Urbano y sus amigos llegan a beber y la cuenta siempre queda pendiente. Sirve un vaso fresco y abre «Acuérdate».",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-rulfo-tepache-acuerdate"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "fuentes-tequila-region-transparente",
+      "author_id": "carlos-fuentes",
+      "work_id": "fuentes-la-region-mas-transparente",
+      "drink_id": "tequila",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Un tequila en la imaginación de Milós",
+      "explanation_es": "En La región más transparente, Favio Milós imagina una caja de tequila y el vuelo de un cóndor capaz de sacudir las nubes. Sirve una copita para seguirle el vuelo al poeta.",
+      "confidence": "medium",
+      "evidence_ids": [
+        "evidencia-fuentes-tequila-region-transparente"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "neruda-espumante-con-cerezas",
+      "author_id": "pablo-neruda",
+      "drink_id": "espumante-con-cerezas",
+      "relationship_type": "author_documented",
+      "headline_es": "Burbujas y cerezas en Isla Negra",
+      "explanation_es": "Después de leer un poema a sus visitas, Neruda reúne espumante blanco y cerezas. La ronda acaba en un bote sobre el césped de Isla Negra, con el mar enfrente.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-neruda-espumante-con-cerezas"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "dario-tokaji-danubio",
+      "author_id": "ruben-dario",
+      "work_id": "dario-la-vida",
+      "drink_id": "tokaji",
+      "relationship_type": "author_documented",
+      "headline_es": "Un tokay dorado junto al Danubio",
+      "explanation_es": "Cerca del Danubio, se abre una botella de tokay y el vino pinta de dorado los vasos. En el recuerdo de Darío, la baraja puede esperar un sorbo más.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-dario-tokaji-danubio"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
     }
   ],
   "evidence": [
@@ -31274,22 +33265,22 @@
     {
       "id": "evidencia-deep-research-isabel-allende-wine-dealers-choice-r1",
       "recommendation_id": "deep-research-isabel-allende-wine-dealers-choice",
-      "source_id": "fuente-deep-research-reporte-1",
-      "claim": "El informe asocia a Isabel Allende con Vino mediante el contexto literario de Largo pétalo de mar.",
-      "locator": "Fichas iniciales — Isabel Allende",
-      "evidence_kind": "bibliographic_reference",
+      "source_id": "fuente-allende-largo-petalo",
+      "claim": "Víctor Dalmau le ofrece a Ingrid Schnake un vino rosado con arroz con calamares.",
+      "locator": "Capítulo 12, 1994, primer encuentro de Víctor Dalmau e Ingrid Schnake",
+      "evidence_kind": "paraphrase",
       "supports_claim": true,
-      "checked_at": "2026-07-29"
+      "checked_at": "2026-12-01"
     },
     {
       "id": "evidencia-deep-research-isabel-allende-pisco-sour-r2",
       "recommendation_id": "deep-research-isabel-allende-pisco-sour",
-      "source_id": "fuente-deep-research-reporte-2",
-      "claim": "El informe asocia a Isabel Allende con Pisco sour mediante la mención en El cuaderno de Maya.",
-      "locator": "Ficha — Isabel Allende",
-      "evidence_kind": "bibliographic_reference",
+      "source_id": "fuente-allende-cuaderno-de-maya",
+      "claim": "En torno al curanto, las mujeres sirven una nueva ronda de pisco sour.",
+      "locator": "Escena del primer curanto, p. 44 del PDF",
+      "evidence_kind": "paraphrase",
       "supports_claim": true,
-      "checked_at": "2026-07-29"
+      "checked_at": "2026-12-01"
     },
     {
       "id": "evidencia-deep-research-karl-marx-cerveza-r1",
@@ -31482,40 +33473,136 @@
       "checked_at": "2026-07-29"
     },
     {
-      "id": "evidencia-investigacion-2026-wharton-champagne", "recommendation_id": "investigacion-2026-wharton-champagne", "source_id": "fuente-investigacion-2026-wharton", "claim": "La cena de La edad de la inocencia incluye champaña.", "support_excerpt": "There was smoking and champagne.", "locator": "Capítulo XXXIV", "evidence_kind": "direct_quote", "supports_claim": true, "checked_at": "2026-09-19"
+      "id": "evidencia-investigacion-2026-wharton-champagne",
+      "recommendation_id": "investigacion-2026-wharton-champagne",
+      "source_id": "fuente-investigacion-2026-wharton",
+      "claim": "La cena de La edad de la inocencia incluye champaña.",
+      "support_excerpt": "There was smoking and champagne.",
+      "locator": "Capítulo XXXIV",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-09-19"
     },
     {
-      "id": "evidencia-investigacion-2026-cather-cerveza", "recommendation_id": "investigacion-2026-cather-cerveza", "source_id": "fuente-investigacion-2026-cather", "claim": "My Ántonia menciona una colación con cerveza.", "support_excerpt": "a lunch of smoked salmon or anchovies and beer", "locator": "Libro III, capítulo I", "evidence_kind": "direct_quote", "supports_claim": true, "checked_at": "2026-09-19"
+      "id": "evidencia-investigacion-2026-cather-cerveza",
+      "recommendation_id": "investigacion-2026-cather-cerveza",
+      "source_id": "fuente-investigacion-2026-cather",
+      "claim": "My Ántonia menciona una colación con cerveza.",
+      "support_excerpt": "a lunch of smoked salmon or anchovies and beer",
+      "locator": "Libro III, capítulo I",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-09-19"
     },
     {
-      "id": "evidencia-investigacion-2026-chopin-champagne", "recommendation_id": "investigacion-2026-chopin-champagne", "source_id": "fuente-investigacion-2026-chopin", "claim": "El despertar contrapone claret tibio y champaña fría en una cena.", "support_excerpt": "The claret was warm and the champagne was cold.", "locator": "Capítulo XXIII", "evidence_kind": "direct_quote", "supports_claim": true, "checked_at": "2026-09-19"
+      "id": "evidencia-investigacion-2026-chopin-champagne",
+      "recommendation_id": "investigacion-2026-chopin-champagne",
+      "source_id": "fuente-investigacion-2026-chopin",
+      "claim": "El despertar contrapone claret tibio y champaña fría en una cena.",
+      "support_excerpt": "The claret was warm and the champagne was cold.",
+      "locator": "Capítulo XXIII",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-09-19"
     },
     {
-      "id": "evidencia-investigacion-2026-proust-te", "recommendation_id": "investigacion-2026-proust-te", "source_id": "fuente-investigacion-2026-proust", "claim": "La memoria narrada en Swann's Way se activa con el sabor del té.", "support_excerpt": "the taste ... of a cup of tea", "locator": "Overture", "evidence_kind": "direct_quote", "supports_claim": true, "checked_at": "2026-09-19"
+      "id": "evidencia-investigacion-2026-proust-te",
+      "recommendation_id": "investigacion-2026-proust-te",
+      "source_id": "fuente-investigacion-2026-proust",
+      "claim": "La memoria narrada en Swann's Way se activa con el sabor del té.",
+      "support_excerpt": "the taste ... of a cup of tea",
+      "locator": "Overture",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-09-19"
     },
     {
-      "id": "evidencia-investigacion-2026-bulgakov-vodka-ruso", "recommendation_id": "investigacion-2026-bulgakov-vodka-ruso", "source_id": "fuente-investigacion-2026-bulgakov", "claim": "Un personaje pregunta si la bebida servida es vodka en El maestro y Margarita.", "support_excerpt": "Is that vodka?", "locator": "Parte II, capítulo 24, The Master Is Released", "evidence_kind": "direct_quote", "supports_claim": true, "checked_at": "2026-09-19"
+      "id": "evidencia-investigacion-2026-bulgakov-vodka-ruso",
+      "recommendation_id": "investigacion-2026-bulgakov-vodka-ruso",
+      "source_id": "fuente-investigacion-2026-bulgakov",
+      "claim": "Un personaje pregunta si la bebida servida es vodka en El maestro y Margarita.",
+      "support_excerpt": "Is that vodka?",
+      "locator": "Parte II, capítulo 24, The Master Is Released",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-09-19"
     },
     {
-      "id": "evidencia-investigacion-2026-eca-champagne", "recommendation_id": "investigacion-2026-eca-champagne", "source_id": "fuente-investigacion-2026-eca", "claim": "Os Maias menciona una botella de champaña.", "support_excerpt": "uma garrafa de Champagne", "locator": "Libro I, capítulo I", "evidence_kind": "direct_quote", "supports_claim": true, "checked_at": "2026-09-19"
+      "id": "evidencia-investigacion-2026-eca-champagne",
+      "recommendation_id": "investigacion-2026-eca-champagne",
+      "source_id": "fuente-investigacion-2026-eca",
+      "claim": "Os Maias menciona una botella de champaña.",
+      "support_excerpt": "uma garrafa de Champagne",
+      "locator": "Libro I, capítulo I",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-09-19"
     },
     {
-      "id": "evidencia-investigacion-2026-machado-champagne", "recommendation_id": "investigacion-2026-machado-champagne", "source_id": "fuente-investigacion-2026-machado", "claim": "Ressurreição menciona beber champaña por una botina.", "support_excerpt": "chegara a beber champagne por uma botina", "locator": "Capítulo XIII, Crise", "evidence_kind": "direct_quote", "supports_claim": true, "checked_at": "2026-09-19"
+      "id": "evidencia-investigacion-2026-machado-champagne",
+      "recommendation_id": "investigacion-2026-machado-champagne",
+      "source_id": "fuente-investigacion-2026-machado",
+      "claim": "Ressurreição menciona beber champaña por una botina.",
+      "support_excerpt": "chegara a beber champagne por uma botina",
+      "locator": "Capítulo XIII, Crise",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-09-19"
     },
     {
-      "id": "evidencia-investigacion-2026-amado-cachaca", "recommendation_id": "investigacion-2026-amado-cachaca", "source_id": "fuente-investigacion-2026-amado", "claim": "Gabriela, Cravo e Canela alude al gusto por la cachaça de Ilhéus.", "support_excerpt": "Como gostavam da cachaça ilheense!", "locator": "Extracto Do navio sueco com sereia de amor; edición Record, 1977, p. 357", "evidence_kind": "direct_quote", "supports_claim": true, "checked_at": "2026-09-19"
+      "id": "evidencia-investigacion-2026-amado-cachaca",
+      "recommendation_id": "investigacion-2026-amado-cachaca",
+      "source_id": "fuente-investigacion-2026-amado",
+      "claim": "Gabriela, Cravo e Canela alude al gusto por la cachaça de Ilhéus.",
+      "support_excerpt": "Como gostavam da cachaça ilheense!",
+      "locator": "Extracto Do navio sueco com sereia de amor; edición Record, 1977, p. 357",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-09-19"
     },
     {
-      "id": "evidencia-investigacion-2026-ribeyro-pisco", "recommendation_id": "investigacion-2026-ribeyro-pisco", "source_id": "fuente-investigacion-2026-ribeyro", "claim": "Los huaqueros reserva una botella de pisco para festejar tesoros enterrados.", "support_excerpt": "la botella de pisco para festejar por los tesoros enterrados", "locator": "Pasaje de Los huaqueros", "evidence_kind": "direct_quote", "supports_claim": true, "checked_at": "2026-09-19"
+      "id": "evidencia-investigacion-2026-ribeyro-pisco",
+      "recommendation_id": "investigacion-2026-ribeyro-pisco",
+      "source_id": "fuente-investigacion-2026-ribeyro",
+      "claim": "Los huaqueros reserva una botella de pisco para festejar tesoros enterrados.",
+      "support_excerpt": "la botella de pisco para festejar por los tesoros enterrados",
+      "locator": "Pasaje de Los huaqueros",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-09-19"
     },
     {
-      "id": "evidencia-investigacion-2026-orwell-cerveza", "recommendation_id": "investigacion-2026-orwell-cerveza", "source_id": "fuente-investigacion-2026-orwell", "claim": "La taberna imaginada por Orwell valora la conversación tanto como la cerveza.", "support_excerpt": "conversation as much as for the beer", "locator": "The Moon Under Water", "evidence_kind": "direct_quote", "supports_claim": true, "checked_at": "2026-09-19"
+      "id": "evidencia-investigacion-2026-orwell-cerveza",
+      "recommendation_id": "investigacion-2026-orwell-cerveza",
+      "source_id": "fuente-investigacion-2026-orwell",
+      "claim": "La taberna imaginada por Orwell valora la conversación tanto como la cerveza.",
+      "support_excerpt": "conversation as much as for the beer",
+      "locator": "The Moon Under Water",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-09-19"
     },
     {
-      "id": "evidencia-investigacion-2026-tolstoy-champagne", "recommendation_id": "investigacion-2026-tolstoy-champagne", "source_id": "fuente-investigacion-2026-tolstoy", "claim": "Anna Karenina describe a un personaje como amigo familiar de quienes tomaban champaña con él.", "support_excerpt": "He was the familiar friend of everyone with whom he took a glass of champagne.", "locator": "Parte I, capítulo 7", "evidence_kind": "direct_quote", "supports_claim": true, "checked_at": "2026-09-19"
+      "id": "evidencia-investigacion-2026-tolstoy-champagne",
+      "recommendation_id": "investigacion-2026-tolstoy-champagne",
+      "source_id": "fuente-investigacion-2026-tolstoy",
+      "claim": "Anna Karenina describe a un personaje como amigo familiar de quienes tomaban champaña con él.",
+      "support_excerpt": "He was the familiar friend of everyone with whom he took a glass of champagne.",
+      "locator": "Parte I, capítulo 7",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-09-19"
     },
     {
-      "id": "evidencia-investigacion-2026-woolf-vino", "recommendation_id": "investigacion-2026-woolf-vino", "source_id": "fuente-investigacion-2026-woolf", "claim": "A Room of One's Own relaciona la conversación y la imaginación con una botella de vino.", "support_excerpt": "off a bird and a bottle of wine", "locator": "Capítulo 1", "evidence_kind": "direct_quote", "supports_claim": true, "checked_at": "2026-09-19"
+      "id": "evidencia-investigacion-2026-woolf-vino",
+      "recommendation_id": "investigacion-2026-woolf-vino",
+      "source_id": "fuente-investigacion-2026-woolf",
+      "claim": "A Room of One's Own relaciona la conversación y la imaginación con una botella de vino.",
+      "support_excerpt": "off a bird and a bottle of wine",
+      "locator": "Capítulo 1",
+      "evidence_kind": "direct_quote",
+      "supports_claim": true,
+      "checked_at": "2026-09-19"
     },
     {
       "id": "evidencia-gogol-mogol-zolotariov",
@@ -32193,6 +34280,486 @@
       "evidence_kind": "paraphrase",
       "supports_claim": true,
       "checked_at": "2026-11-27"
+    },
+    {
+      "id": "evidencia-donoso-chacoli",
+      "recommendation_id": "donoso-chacoli",
+      "source_id": "fuente-donoso-lugar",
+      "claim": "La Manuela recuerda que, cuando el chacolí de la temporada animaba la fiesta y los parroquianos eran de confianza, se ponía su vestido colorado y bailaba español.",
+      "locator": "Capítulo I, recuerdo de la Manuela inmediatamente después de levantarse de la cama",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-esquivel-licor-de-noyo",
+      "recommendation_id": "esquivel-licor-de-noyo",
+      "source_id": "fuente-esquivel-como-agua-para-chocolate",
+      "claim": "Tita toma una copa de licor de noyó, se sienta junto a Paquita Lobo y enseguida le habla de cómo se prepara.",
+      "locator": "Capítulo I, «Enero (Tortas de Navidad)», conversación de Tita y Paquita Lobo después del encuentro con Pedro",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-vargas-llosa-chilcano",
+      "recommendation_id": "vargas-llosa-chilcano",
+      "source_id": "fuente-vargas-llosa-conversacion",
+      "claim": "En el Bar Zela, Norwin tiene un chilcano mientras le lustran los zapatos e invita a Santiago a sentarse y beber.",
+      "locator": "Primera parte, capítulo I, encuentro de Norwin y Santiago Zavala en el Bar Zela",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-vargas-llosa-chilcano-receta",
+      "recommendation_id": "vargas-llosa-chilcano",
+      "source_id": "fuente-promperu-chilcano",
+      "claim": "PromPerú documenta una preparación del chilcano con pisco puro, lima, Angostura y ginger ale.",
+      "locator": "Página 2, apartados Zutaten (ingredientes) y Zubereitung (preparación)",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-vallejo-vino-alfonso",
+      "recommendation_id": "vallejo-vino-alfonso",
+      "source_id": "fuente-vallejo-obra-poetica",
+      "claim": "El hablante evoca al músico Alfonso de Silva, cuenta las monedas del vino y la leche y rememora los brindis de ambos.",
+      "locator": "Poemas humanos, «Alfonso: estás mirándome, lo veo…», pp. 177–179 de la edición consultada",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-mistral-hidromiel",
+      "recommendation_id": "mistral-hidromiel",
+      "source_id": "fuente-mistral-sol-del-tropico",
+      "claim": "La voz poética recuerda las hidromieles que bebió en tierras extranjeras al dirigirse al sol americano.",
+      "locator": "Sección «América», «Dos himnos», I. «Sol del trópico», estrofa que comienza «Pisé los cuarzos extranjeros»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-rulfo-mezcal-luvina",
+      "recommendation_id": "rulfo-mezcal-luvina",
+      "source_id": "fuente-rulfo-luvina-voz-viva",
+      "claim": "En el diálogo final, el narrador de la experiencia en Luvina pide a Camilo que les mande unos mezcales.",
+      "locator": "«Luvina», p. impresa 8 del folleto Voz Viva, diálogo de cierre",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-bolano-mezcal",
+      "recommendation_id": "bolano-mezcal",
+      "source_id": "fuente-bolano-detectives-salvajes",
+      "claim": "En su primer testimonio, Amadeo Salvatierra ofrece a los dos visitantes un mezcal denominado Los Suicidas.",
+      "locator": "Segunda parte, primer testimonio de Amadeo Salvatierra, Ciudad de México, enero de 1976, p. 147 del PDF",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-parra-vino-coplas",
+      "recommendation_id": "parra-vino-coplas",
+      "source_id": "fuente-parra-coplas-del-vino",
+      "claim": "La tercera estrofa imagina un vino compartido y conversado entre almas gemelas.",
+      "locator": "«Coplas del vino», tercera estrofa, p. impresa 9 de La cueca larga, p. 42 del facsímil",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-guillen-ron",
+      "recommendation_id": "guillen-ron",
+      "source_id": "fuente-guillen-secuestro",
+      "claim": "El comienzo del poema utiliza la copa de ron como símil y desarrolla la imagen musical con una copa de son.",
+      "locator": "Primera estrofa, p. 6 del facsímil de Nuestra Raza",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-dario-champana-budapest",
+      "recommendation_id": "dario-champana-budapest",
+      "source_id": "fuente-dario-la-vida",
+      "claim": "En su autobiografía, Darío cuenta que él y Felipe López aceptaron una champaña de bienvenida de un desconocido en un American Bar de Budapest.",
+      "locator": "Capítulo LX, episodio del American Bar en Budapest",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-cabrera-infante-daiquiri-helado",
+      "recommendation_id": "cabrera-infante-daiquiri-helado",
+      "source_id": "fuente-cabrera-infante-tres-tristes-tigres",
+      "claim": "En una de las versiones del relato de los Campbell, el narrador describe el daiquirí del cabaret Tropicana como un batido helado de ron.",
+      "locator": "Episodio de los Campbell, cena en el Tropicana, página impresa 173 de la copia digital",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-garcia-marquez-whisky-cartagena",
+      "recommendation_id": "garcia-marquez-whisky-cartagena",
+      "source_id": "fuente-garcia-marquez-whisky-ciai",
+      "claim": "El cronista describe a García Márquez con un vaso de whisky al final de su cena de cumpleaños e identifica su predilección por el whisky de malta añejado.",
+      "locator": "Crónica «Con Marquez (da Repubblica 8 marzo 2006)», comienzo y cierre de la cena en Cartagena",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-garcia-marquez-whisky-cartagena-traduccion",
+      "recommendation_id": "garcia-marquez-whisky-cartagena",
+      "source_id": "fuente-garcia-marquez-whisky-traduccion",
+      "claim": "La versión en castellano reproduce la escena del whisky de malta añejado y el regalo de Las mil y una noches al final de la cena.",
+      "locator": "Primer párrafo y cierre de la crónica",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-neruda-coquetelon-edwards",
+      "recommendation_id": "neruda-coquetelon",
+      "source_id": "fuente-edwards-cocteles-criollos",
+      "claim": "Edwards atribuye al barman del Ritz de Londres la preparación que aprendió Neruda, al poeta el nombre y al copón la proporción de una parte de coñac, una de Cointreau y dos de naranja, con hielo y champaña.",
+      "locator": "Párrafos «Un preparador imaginativo de cócteles» y «He aquí la receta»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-donoso-pisco-sour",
+      "recommendation_id": "donoso-pisco-sour",
+      "source_id": "fuente-donoso-jardin",
+      "claim": "Julio Méndez reconstruye una discusión y evoca a Gloria con un pisco sour en la mano. Su recuerdo del diálogo es incierto.",
+      "locator": "Capítulo I, evocación de la discusión con Gloria, p. 20 del PDF",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-neruda-coquetelon-fundacion",
+      "recommendation_id": "neruda-coquetelon",
+      "source_id": "fuente-fundacion-neruda-sebastiana",
+      "claim": "La Fundación Pablo Neruda describe en La Sebastiana la variante 1:1:2 de coñac, Cointreau y jugo de naranja, con hielo picado y champaña seco.",
+      "locator": "Descripción del bar de la Casa-Museo La Sebastiana",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-cortazar-cuba-libre",
+      "recommendation_id": "cortazar-cuba-libre",
+      "source_id": "fuente-arribas-cortazar-1973",
+      "claim": "La entrevista de Laura Arribas transcribe un pedido de Cuba libre al comienzo de la conversación con Cortázar en el bar. La acotación carece de un hablante identificado.",
+      "locator": "Amigos, año I, n.º 4, agosto de 1973, p. 6, justo antes del subtítulo «Espontaneidad en la literatura»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-cortazar-cuba-libre-receta",
+      "recommendation_id": "cortazar-cuba-libre",
+      "source_id": "fuente-iba-cuba-libre",
+      "claim": "La IBA documenta la preparación contemporánea del Cuba libre con ron blanco, cola y jugo de lima.",
+      "locator": "Apartados Ingredients, Method y Garnish",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-ribeyro-vino-rosado-diario",
+      "recommendation_id": "ribeyro-vino-rosado-diario",
+      "source_id": "fuente-ribeyro-tentacion-del-fracaso",
+      "claim": "En su diario, Ribeyro apunta que terminó «En la comisaría» mientras bebía vino rosado y que quiere leer el cuento al día siguiente.",
+      "locator": "Entrada del 4 de diciembre de 1954, 19 h, p. 45 de la edición Seix Barral",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-lorca-vino-de-malaga",
+      "recommendation_id": "lorca-vino-de-malaga",
+      "source_id": "fuente-lorca-libro-de-poemas",
+      "claim": "«Elegía» junta el vino de Málaga, la guitarra y el mantón de Manila en el retrato de una Venus.",
+      "locator": "«Elegía», Granada, diciembre de 1918, estrofa que comienza «Venus del mantón de manila»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-lorca-cafe-iluminado",
+      "recommendation_id": "lorca-cafe-iluminado",
+      "source_id": "fuente-lorca-cafe-iluminado",
+      "claim": "Isabel García Lorca recuerda que en las partidas nocturnas bebían café con aguardiente y que Federico lo llamaba café iluminado.",
+      "locator": "Recuerdos míos, Tusquets, 2002, p. 38, fragmento reproducido en el apartado «Café iluminado»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-bunuel-bunueloni",
+      "recommendation_id": "bunuel-bunueloni",
+      "source_id": "fuente-bunuel-ultimo-suspiro",
+      "claim": "Buñuel describe su Buñueloni con ginebra, Cinzano dulce y Carpano. Indica que abunda más la ginebra.",
+      "locator": "«Los placeres de aquí abajo», p. 38 del PDF, después de la preparación de su Dry Martini",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-bunuel-bunueloni-receta",
+      "recommendation_id": "bunuel-bunueloni",
+      "source_id": "fuente-siendones-bunueloni",
+      "claim": "Siendones propone tres partes de ginebra, dos de Carpano Punt e Mes y una de Cinzano.",
+      "locator": "Párrafo de ingredientes y modo de preparación",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-paz-pulque-curado-de-tuna",
+      "recommendation_id": "paz-pulque-curado-de-tuna",
+      "source_id": "fuente-paz-entrevista-fell",
+      "claim": "Octavio Paz recuerda un pato enlodado rociado con pulque curado de tuna para la fiesta de su padre. El curado se menciona como ingrediente del plato.",
+      "locator": "Caravelle, n.º 25, sección V «El zapatismo», p. 179",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-paz-pulque-curado-de-tuna-receta",
+      "recommendation_id": "paz-pulque-curado-de-tuna",
+      "source_id": "fuente-memorias-mole-olla",
+      "claim": "El recetario documenta el curado de tuna con pulque natural, tunas peladas y azúcar al gusto.",
+      "locator": "Primera edición, 2010, p. 145, «Pulque curado de tuna»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-poniatowska-pulque",
+      "recommendation_id": "poniatowska-pulque",
+      "source_id": "fuente-poniatowska-hasta-no-verte",
+      "claim": "En el pasaje reproducido, la voz de Jesusa recuerda que bebían pulque, tequila y hojas durante días de fiesta.",
+      "locator": "Páginas 147–148 de la novela, según el pasaje citado en la página 12 del PDF de CELEHIS",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-poniatowska-pulque-titulo",
+      "recommendation_id": "poniatowska-pulque",
+      "source_id": "fuente-poniatowska-instituto-cervantes",
+      "claim": "Poniatowska cuenta que el título recoge un brindis pronunciado al apurar vasos cuyo fondo mostraba un Cristo.",
+      "locator": "Pasaje que explica el título Hasta no verte, Jesús mío",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-lezama-daiquiri",
+      "recommendation_id": "lezama-daiquiri",
+      "source_id": "fuente-lezama-pabellon",
+      "claim": "En la segunda estrofa del poema, la voz describe un café, el gesto de la uña sobre la mesa y el insistente daiquirí.",
+      "locator": "«El pabellón del vacío», segunda estrofa",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-lezama-daiquiri-traduccion",
+      "recommendation_id": "lezama-daiquiri",
+      "source_id": "fuente-lezama-pavilion",
+      "claim": "La traducción inglesa conserva el daiquirí en la escena del café.",
+      "locator": "The Pavilion of the Void, segunda estrofa",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-pardo-bazan-sangria-toledo",
+      "recommendation_id": "pardo-bazan-sangria-toledo",
+      "source_id": "fuente-pardo-bazan-sangria-1907",
+      "claim": "Pardo Bazán cuenta que le ofrecieron la bebida en Toledo y explica cómo hacerla con agua, un tercio de vino tinto, limón y azúcar. Recomienda enfriarla con hielo.",
+      "locator": "La Ilustración Artística, n.º 1333, p. 458, columna «La vida contemporánea»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-bombal-vino-dorado",
+      "recommendation_id": "bombal-vino-dorado",
+      "source_id": "fuente-bombal-ultima-niebla",
+      "claim": "La narradora describe el color dorado del vino, servido en copas de cristal grueso, y el calor que da a los comensales.",
+      "locator": "Edición Nascimento de 1941, pp. 45–46, escena de los candelabros y la cena",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-asturias-aguardiente",
+      "recommendation_id": "asturias-aguardiente",
+      "source_id": "fuente-asturias-el-senor-presidente",
+      "claim": "Los hombres reunidos con Vásquez beben aguardiente en la fonda El Tus-Tep, mientras esperan que el reloj marque la hora.",
+      "locator": "Escena de la fonda El Tus-Tep, p. 45 del PDF",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-vargas-llosa-algarrobina",
+      "recommendation_id": "vargas-llosa-algarrobina",
+      "source_id": "fuente-vargas-llosa-heroe-discreto",
+      "claim": "Felícito recuerda que brindaban con algarrobina en el restaurante La Reina de Piura cuando oyó cantar por primera vez a Cecilia Barraza.",
+      "locator": "Página 250 del PDF, recuerdo de Felícito en el restaurante La Reina",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-vargas-llosa-algarrobina-receta",
+      "recommendation_id": "vargas-llosa-algarrobina",
+      "source_id": "fuente-marca-peru-algarrobina",
+      "claim": "Marca Perú documenta una receta de algarrobina con pisco quebranta, jarabe de algarrobo, jarabe de goma, leche evaporada, huevo, hielo y canela.",
+      "locator": "Apartado «Algarrobina», ingredientes y preparación",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-vallejo-chicha-de-jora",
+      "recommendation_id": "vallejo-chicha-de-jora",
+      "source_id": "fuente-vallejo-hacia-el-reino-de-los-sciris",
+      "claim": "El narrador describe a las mujeres que llevan botijas de chicha de jora y ollas de patasca a las puertas del festín.",
+      "locator": "Capítulo II, «El adivino», p. 196 del PDF de Cuentos y novelas",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-esquivel-champana",
+      "recommendation_id": "esquivel-champana",
+      "source_id": "fuente-esquivel-champandongo",
+      "claim": "Rosaura reparte champaña para brindar por el compromiso de Tita con John y Pedro rompe su copa.",
+      "locator": "Capítulo VIII, «Agosto (Champandongo)», p. 75 del PDF",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-neruda-whisky-escoces",
+      "recommendation_id": "neruda-whisky-escoces",
+      "source_id": "fuente-guibert-neruda",
+      "claim": "Neruda cuenta a Rita Guibert que se acostumbró al whisky cuando era cónsul en la India.",
+      "locator": "Página 2, conversación sobre las bebidas que se servían en Isla Negra",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-neruda-whisky-escoces-edwards",
+      "recommendation_id": "neruda-whisky-escoces",
+      "source_id": "fuente-edwards-cocteles-criollos",
+      "claim": "Edwards identifica el whisky que prefería Neruda como escocés.",
+      "locator": "Párrafo «Un preparador imaginativo de cócteles»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-ocampo-sidra-las-fotografias",
+      "recommendation_id": "ocampo-sidra-las-fotografias",
+      "source_id": "fuente-ocampo-las-fotografias",
+      "claim": "En la fiesta, seis botellas de sidra esperan a que llegue el fotógrafo. El texto no indica la fruta; se propone la sidra de manzana disponible en el catálogo.",
+      "locator": "«Las fotografías», primer párrafo, p. 131 del PDF",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-donoso-sidecar",
+      "recommendation_id": "donoso-sidecar",
+      "source_id": "fuente-edwards-cocteles-criollos",
+      "claim": "Edwards recuerda que Donoso hablaba con nostalgia de los Sidecars de una época anterior en Santiago. La crónica no describe que lo pidiera ni que fuera su predilecto.",
+      "locator": "Segundo párrafo, recuerdos de José Donoso sobre los cócteles del Santiago de 1950",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-donoso-martini-seco",
+      "recommendation_id": "donoso-martini-seco",
+      "source_id": "fuente-edwards-cocteles-criollos",
+      "claim": "Edwards incluye los Dry Martinis entre los cócteles de los que Donoso hablaba con nostalgia.",
+      "locator": "Segundo párrafo, lista de los cócteles que evocaba Donoso",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-donoso-tom-collins",
+      "recommendation_id": "donoso-tom-collins",
+      "source_id": "fuente-edwards-cocteles-criollos",
+      "claim": "Edwards incluye el Tom Collins en la lista de los cócteles que Donoso recordaba al hablar de una posible vuelta a esa época.",
+      "locator": "Segundo párrafo, lista de los cócteles que evocaba Donoso",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-cortazar-vodka-rayuela",
+      "recommendation_id": "cortazar-vodka-rayuela",
+      "source_id": "fuente-cortazar-rayuela-cap-12",
+      "claim": "El narrador nombra el vodka que Oliveira ha bebido al describir sus impresiones tras escuchar a Bessie Smith y Coleman Hawkins.",
+      "locator": "Capítulo 12, p. impresa 31, escena de Babs y Oliveira",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-rulfo-tepache-acuerdate",
+      "recommendation_id": "rulfo-tepache-acuerdate",
+      "source_id": "fuente-rulfo-acuerdate",
+      "claim": "Natalia abre un puesto de tepache. El narrador recuerda que iba con Urbano a beberlo y que quedaban debiéndolo. El cuento deja abierta la base del fermentado.",
+      "locator": "«Acuérdate», p. 55 del PDF, recuerdo del puesto de Natalia",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-fuentes-tequila-region-transparente",
+      "recommendation_id": "fuentes-tequila-region-transparente",
+      "source_id": "fuente-fuentes-opacidad-y-transparencia",
+      "claim": "En el pasaje de la novela reproducido por Martínez Torres, el poeta Favio Milós imagina una caja de tequila durante la recepción que le ofrecen jóvenes escritores.",
+      "locator": "P. 74 impresa del estudio, cita de la p. 155 de la novela en la edición consultada por Martínez Torres",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-neruda-espumante-con-cerezas",
+      "recommendation_id": "neruda-espumante-con-cerezas",
+      "source_id": "fuente-guibert-neruda",
+      "claim": "Rita Guibert cuenta que Neruda preparó la bebida con espumante blanco y cerezas, y que la bebieron sentados en el bote Marval de Isla Negra.",
+      "locator": "Página 2, después de la lectura de «Meditación sobre la Sierra Maestra»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-dario-tokaji-danubio",
+      "recommendation_id": "dario-tokaji-danubio",
+      "source_id": "fuente-dario-la-vida",
+      "claim": "Darío recuerda haber bebido un tokay de color dorado junto al Danubio. Lo distingue del tokay de postre que conocía, sin identificar estilo ni productor.",
+      "locator": "Capítulo LX, después de la comida bajo la parra, en la cancha de bochas junto al Danubio",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
     }
   ],
   "sources": [
@@ -32626,40 +35193,124 @@
       "reliability_tier": "reputable_secondary"
     },
     {
-      "id": "fuente-investigacion-2026-wharton", "source_type": "literary_work", "title": "The Age of Innocence", "author_or_publisher": "Edith Wharton / Project Gutenberg", "url": "https://www.gutenberg.org/files/541/541-h/541-h.htm", "accessed_at": "2026-09-19", "language": "en", "reliability_tier": "primary"
+      "id": "fuente-investigacion-2026-wharton",
+      "source_type": "literary_work",
+      "title": "The Age of Innocence",
+      "author_or_publisher": "Edith Wharton / Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/541/541-h/541-h.htm",
+      "accessed_at": "2026-09-19",
+      "language": "en",
+      "reliability_tier": "primary"
     },
     {
-      "id": "fuente-investigacion-2026-cather", "source_type": "literary_work", "title": "My Ántonia", "author_or_publisher": "Willa Cather / Project Gutenberg", "url": "https://www.gutenberg.org/files/242/242-h/242-h.htm", "accessed_at": "2026-09-19", "language": "en", "reliability_tier": "primary"
+      "id": "fuente-investigacion-2026-cather",
+      "source_type": "literary_work",
+      "title": "My Ántonia",
+      "author_or_publisher": "Willa Cather / Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/242/242-h/242-h.htm",
+      "accessed_at": "2026-09-19",
+      "language": "en",
+      "reliability_tier": "primary"
     },
     {
-      "id": "fuente-investigacion-2026-chopin", "source_type": "literary_work", "title": "The Awakening", "author_or_publisher": "Kate Chopin / Project Gutenberg", "url": "https://www.gutenberg.org/files/160/160-h/160-h.htm", "accessed_at": "2026-09-19", "language": "en", "reliability_tier": "primary"
+      "id": "fuente-investigacion-2026-chopin",
+      "source_type": "literary_work",
+      "title": "The Awakening",
+      "author_or_publisher": "Kate Chopin / Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/160/160-h/160-h.htm",
+      "accessed_at": "2026-09-19",
+      "language": "en",
+      "reliability_tier": "primary"
     },
     {
-      "id": "fuente-investigacion-2026-proust", "source_type": "literary_work", "title": "Swann's Way", "author_or_publisher": "Marcel Proust / Project Gutenberg", "url": "https://www.gutenberg.org/files/7178/7178-h/7178-h.htm", "accessed_at": "2026-09-19", "language": "en", "reliability_tier": "primary"
+      "id": "fuente-investigacion-2026-proust",
+      "source_type": "literary_work",
+      "title": "Swann's Way",
+      "author_or_publisher": "Marcel Proust / Project Gutenberg",
+      "url": "https://www.gutenberg.org/files/7178/7178-h/7178-h.htm",
+      "accessed_at": "2026-09-19",
+      "language": "en",
+      "reliability_tier": "primary"
     },
     {
-      "id": "fuente-investigacion-2026-bulgakov", "source_type": "literary_excerpt", "title": "The Master Is Released", "author_or_publisher": "Mijaíl Bulgákov / Davar", "url": "https://www.davar.net/EXTRACTS/FICTION/EXTRMSTR.HTM", "accessed_at": "2026-09-19", "language": "en", "reliability_tier": "reputable_secondary"
+      "id": "fuente-investigacion-2026-bulgakov",
+      "source_type": "literary_excerpt",
+      "title": "The Master Is Released",
+      "author_or_publisher": "Mijaíl Bulgákov / Davar",
+      "url": "https://www.davar.net/EXTRACTS/FICTION/EXTRMSTR.HTM",
+      "accessed_at": "2026-09-19",
+      "language": "en",
+      "reliability_tier": "reputable_secondary"
     },
     {
-      "id": "fuente-investigacion-2026-eca", "source_type": "literary_work", "title": "Os Maias", "author_or_publisher": "Eça de Queirós / Wikisource", "url": "https://pt.wikisource.org/wiki/Os_Maias/Livro_I/I", "accessed_at": "2026-09-19", "language": "pt", "reliability_tier": "primary"
+      "id": "fuente-investigacion-2026-eca",
+      "source_type": "literary_work",
+      "title": "Os Maias",
+      "author_or_publisher": "Eça de Queirós / Wikisource",
+      "url": "https://pt.wikisource.org/wiki/Os_Maias/Livro_I/I",
+      "accessed_at": "2026-09-19",
+      "language": "pt",
+      "reliability_tier": "primary"
     },
     {
-      "id": "fuente-investigacion-2026-machado", "source_type": "literary_work", "title": "Ressurreição", "author_or_publisher": "Machado de Assis / Wikisource", "url": "https://pt.wikisource.org/wiki/Anexo:Imprimir/Ressurrei%C3%A7%C3%A3o_(Machado_de_Assis)", "accessed_at": "2026-09-19", "language": "pt", "reliability_tier": "primary"
+      "id": "fuente-investigacion-2026-machado",
+      "source_type": "literary_work",
+      "title": "Ressurreição",
+      "author_or_publisher": "Machado de Assis / Wikisource",
+      "url": "https://pt.wikisource.org/wiki/Anexo:Imprimir/Ressurrei%C3%A7%C3%A3o_(Machado_de_Assis)",
+      "accessed_at": "2026-09-19",
+      "language": "pt",
+      "reliability_tier": "primary"
     },
     {
-      "id": "fuente-investigacion-2026-amado", "source_type": "educational_excerpt", "title": "Gabriela, Cravo e Canela", "author_or_publisher": "Secretaria da Educação do Espírito Santo", "url": "https://curriculo.sedu.es.gov.br/curriculo/wp-content/uploads/2025/05/3a-Serie_LP_RPE_QUINZENA-10_LIVRETO.pdf", "accessed_at": "2026-09-19", "language": "pt", "reliability_tier": "reputable_secondary"
+      "id": "fuente-investigacion-2026-amado",
+      "source_type": "educational_excerpt",
+      "title": "Gabriela, Cravo e Canela",
+      "author_or_publisher": "Secretaria da Educação do Espírito Santo",
+      "url": "https://curriculo.sedu.es.gov.br/curriculo/wp-content/uploads/2025/05/3a-Serie_LP_RPE_QUINZENA-10_LIVRETO.pdf",
+      "accessed_at": "2026-09-19",
+      "language": "pt",
+      "reliability_tier": "reputable_secondary"
     },
     {
-      "id": "fuente-investigacion-2026-ribeyro", "source_type": "literary_work", "title": "Los huaqueros", "author_or_publisher": "Julio Ramón Ribeyro / Universidad del Pacífico", "url": "https://blogs.up.edu.pe/nubes/wp-content/uploads/2012/02/Ribeyro-Los-huaqueros.pdf", "accessed_at": "2026-09-19", "language": "es", "reliability_tier": "reputable_secondary"
+      "id": "fuente-investigacion-2026-ribeyro",
+      "source_type": "literary_work",
+      "title": "Los huaqueros",
+      "author_or_publisher": "Julio Ramón Ribeyro / Universidad del Pacífico",
+      "url": "https://blogs.up.edu.pe/nubes/wp-content/uploads/2012/02/Ribeyro-Los-huaqueros.pdf",
+      "accessed_at": "2026-09-19",
+      "language": "es",
+      "reliability_tier": "reputable_secondary"
     },
     {
-      "id": "fuente-investigacion-2026-orwell", "source_type": "literary_work", "title": "The Moon Under Water", "author_or_publisher": "George Orwell / The Orwell Foundation", "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/the-moon-under-water/", "accessed_at": "2026-09-19", "language": "en", "reliability_tier": "primary"
+      "id": "fuente-investigacion-2026-orwell",
+      "source_type": "literary_work",
+      "title": "The Moon Under Water",
+      "author_or_publisher": "George Orwell / The Orwell Foundation",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/the-moon-under-water/",
+      "accessed_at": "2026-09-19",
+      "language": "en",
+      "reliability_tier": "primary"
     },
     {
-      "id": "fuente-investigacion-2026-tolstoy", "source_type": "literary_work", "title": "Anna Karenina", "author_or_publisher": "Leo Tolstoy / Project Gutenberg", "url": "https://www.gutenberg.org/ebooks/1399", "accessed_at": "2026-09-19", "language": "en", "reliability_tier": "primary"
+      "id": "fuente-investigacion-2026-tolstoy",
+      "source_type": "literary_work",
+      "title": "Anna Karenina",
+      "author_or_publisher": "Leo Tolstoy / Project Gutenberg",
+      "url": "https://www.gutenberg.org/ebooks/1399",
+      "accessed_at": "2026-09-19",
+      "language": "en",
+      "reliability_tier": "primary"
     },
     {
-      "id": "fuente-investigacion-2026-woolf", "source_type": "literary_work", "title": "A Room of One's Own", "author_or_publisher": "Virginia Woolf / Project Gutenberg Canada", "url": "https://www.gutenberg.ca/ebooks/woolfv-aroomofonesown/woolfv-aroomofonesown-00-h.html", "accessed_at": "2026-09-19", "language": "en", "reliability_tier": "primary"
+      "id": "fuente-investigacion-2026-woolf",
+      "source_type": "literary_work",
+      "title": "A Room of One's Own",
+      "author_or_publisher": "Virginia Woolf / Project Gutenberg Canada",
+      "url": "https://www.gutenberg.ca/ebooks/woolfv-aroomofonesown/woolfv-aroomofonesown-00-h.html",
+      "accessed_at": "2026-09-19",
+      "language": "en",
+      "reliability_tier": "primary"
     },
     {
       "id": "fuente-gogol-veresaev-tomo-1",
@@ -33169,6 +35820,452 @@
       "accessed_at": "2026-11-27",
       "language": "fr",
       "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-donoso-lugar",
+      "source_type": "literary_work",
+      "title": "El lugar sin límites",
+      "author_or_publisher": "José Donoso / Literatura.us",
+      "url": "https://www.literatura.us/donoso/lugar.html",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-esquivel-como-agua-para-chocolate",
+      "source_type": "literary_work",
+      "title": "Como agua para chocolate",
+      "author_or_publisher": "Laura Esquivel / Penguin Aula",
+      "url": "https://penguinaula.com/es/ver_fragmento.php?cod_fragmento=0133612",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-vargas-llosa-conversacion",
+      "source_type": "literary_work",
+      "title": "Conversación en La Catedral",
+      "author_or_publisher": "Mario Vargas Llosa / Alfaguara",
+      "url": "https://www.penguinlibros.com/pe/literatura-contemporanea/336590-libro-conversacion-en-la-catedral-edicion-especial-50-aniversario-9786125020710/fragmento",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-promperu-chilcano",
+      "source_type": "cocktail_reference",
+      "title": "Chilcano",
+      "author_or_publisher": "PromPerú / Oficina Comercial del Perú en Alemania",
+      "url": "https://promperu.de/wp-content/uploads/2022/01/OCEX_Rezeptkarten_Chilcano_RZ_fa1mm-korrigiert.pdf#page=2",
+      "accessed_at": "2026-12-01",
+      "language": "de",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-vallejo-obra-poetica",
+      "source_type": "literary_work",
+      "title": "Obra poética completa",
+      "author_or_publisher": "César Vallejo / Universidad de Cagliari",
+      "url": "https://web.unica.it/static/resources/cms/documents/CsarVallejoOC.pdf#page=259",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-mistral-sol-del-tropico",
+      "source_type": "literary_work",
+      "title": "Tala · I. Sol del trópico",
+      "author_or_publisher": "Gabriela Mistral / Universidad de Chile",
+      "url": "https://www.gabrielamistral.uchile.cl/poesia/tala/america/Doshimnos-I-Sol.html",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-rulfo-luvina-voz-viva",
+      "source_type": "literary_work",
+      "title": "Luvina · En voz de Juan Rulfo",
+      "author_or_publisher": "Juan Rulfo / UNAM, Voz Viva",
+      "url": "https://vozviva.unam.mx/retrieve/4df4c834-2972-4851-a81c-c53a144aa6e3/VVM016_JR_librillo_LP_5ta_VozViva.pdf#page=10",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-bolano-detectives-salvajes",
+      "source_type": "literary_work",
+      "title": "Los detectives salvajes",
+      "author_or_publisher": "Roberto Bolaño / Biblioteca Digital de la Provincia de Choapa",
+      "url": "https://biblioteca.choapa.cl/Libros/detectives-salvajes.pdf#page=147",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-parra-coplas-del-vino",
+      "source_type": "literary_work",
+      "title": "La cueca larga · Coplas del vino",
+      "author_or_publisher": "Nicanor Parra / Fundación Nemesio Antúnez",
+      "url": "https://fundacionnemesioantunez.org/cms/wp-content/uploads/2020/10/Libro-Ilustrado-por-Antunez_baja.pdf#page=42",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-guillen-secuestro",
+      "source_type": "literary_work",
+      "title": "Secuestro de la mujer de Antonio",
+      "author_or_publisher": "Nicolás Guillén / Nuestra Raza, n.º 47 / Anáforas",
+      "url": "https://anaforas.fic.edu.uy/jspui/bitstream/123456789/98325/3/Nuestra%20raza_47.pdf#page=6",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-dario-la-vida",
+      "source_type": "literary_work",
+      "title": "La vida de Rubén Darío",
+      "author_or_publisher": "Rubén Darío / Biblioteca Virtual Miguel de Cervantes",
+      "url": "https://www.cervantesvirtual.com/obra-visor/la-vida-de-ruben-dario--0/html/ff17bf78-82b1-11df-acc7-002185ce6064_3.html",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-cabrera-infante-tres-tristes-tigres",
+      "source_type": "literary_work",
+      "title": "Tres tristes tigres",
+      "author_or_publisher": "Guillermo Cabrera Infante",
+      "url": "https://libroschorcha.wordpress.com/wp-content/uploads/2017/12/tres-tristes-tigres-cabrera-infante-guillermo.pdf#page=174",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-garcia-marquez-whisky-ciai",
+      "source_type": "eyewitness_account",
+      "title": "Con Marquez",
+      "author_or_publisher": "Omero Ciai / La Repubblica",
+      "url": "https://omerociai.blogspot.com/2011/07/",
+      "accessed_at": "2026-12-01",
+      "language": "it",
+      "reliability_tier": "primary",
+      "publication_date": "2006-03-08"
+    },
+    {
+      "id": "fuente-garcia-marquez-whisky-traduccion",
+      "source_type": "eyewitness_account",
+      "title": "Whisky y sopa de langosta",
+      "author_or_publisher": "Omero Ciai / La Repubblica / El País",
+      "url": "https://elpais.com/diario/2006/03/09/cultura/1141858808_850215.html",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary",
+      "publication_date": "2006-03-09"
+    },
+    {
+      "id": "fuente-edwards-cocteles-criollos",
+      "source_type": "eyewitness_account",
+      "title": "Cócteles criollos",
+      "author_or_publisher": "Jorge Edwards / El País",
+      "url": "https://elpais.com/diario/1982/08/16/opinion/398296810_850215.html",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary",
+      "publication_date": "1982-08-16"
+    },
+    {
+      "id": "fuente-donoso-jardin",
+      "source_type": "literary_work",
+      "title": "El jardín de al lado",
+      "author_or_publisher": "José Donoso / Seix Barral",
+      "url": "https://rl38.cl/inicio/?mdocs-file=3832#page=20",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-fundacion-neruda-sebastiana",
+      "source_type": "institutional_article",
+      "title": "Neruda y Valparaíso (1990 a 2020): Historia de la Casa-Museo La Sebastiana",
+      "author_or_publisher": "Fundación Pablo Neruda",
+      "url": "https://cultura.fundacionneruda.org/2020/10/neruda-y-valparaiso-1990-a-2020-historia-de-la-casa-museo-la-sebastiana/",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "reputable_secondary"
+    },
+    {
+      "id": "fuente-arribas-cortazar-1973",
+      "source_type": "interview",
+      "title": "Julio Cortázar: «Lo básico para hacer literatura es la imaginación»",
+      "author_or_publisher": "Laura Arribas / Revista Amigos / Universidad de Piura",
+      "url": "https://www.udep.edu.pe/hoy/2014/08/cortazar-literatura-imaginacion/",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-iba-cuba-libre",
+      "source_type": "cocktail_reference",
+      "title": "Cuba Libre",
+      "author_or_publisher": "International Bartenders Association",
+      "url": "https://iba-world.com/iba-cocktail/cuba-libre/",
+      "accessed_at": "2026-12-01",
+      "language": "en",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-ribeyro-tentacion-del-fracaso",
+      "source_type": "literary_work",
+      "title": "La tentación del fracaso",
+      "author_or_publisher": "Julio Ramón Ribeyro / Seix Barral",
+      "url": "https://es.slideshare.net/slideshow/julio-ramn-ribeyro-la-tentacin-del-fracaso-diario-personal-19501978pdf/267124446",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-allende-largo-petalo",
+      "source_type": "literary_work",
+      "title": "Largo pétalo de mar",
+      "author_or_publisher": "Isabel Allende",
+      "url": "https://www.academia.edu/41159407/Largo_petalo_de_mar_Allende",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-allende-cuaderno-de-maya",
+      "source_type": "literary_work",
+      "title": "El cuaderno de Maya",
+      "author_or_publisher": "Isabel Allende",
+      "url": "https://www.tomasdeaquino.cl/upfiles/documentos/18072016_1154pm_578dc09a8d6f3.pdf#page=44",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-lorca-libro-de-poemas",
+      "source_type": "literary_work",
+      "title": "Libro de poemas",
+      "author_or_publisher": "Federico García Lorca / Ministerio de Educación, Cultura, Ciencia y Tecnología del Chaco",
+      "url": "https://ele.chaco.gob.ar/pluginfile.php/338866/mod_folder/content/0/Poes%C3%ADa/Garc%C3%ADa%20Lorca%20F_%20Libro%20de%20poemas.pdf?forcedownload=1#page=28",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-lorca-cafe-iluminado",
+      "source_type": "memoir",
+      "title": "Recuerdos míos, citado en Desgranando a Lorca",
+      "author_or_publisher": "Isabel García Lorca / CPIFP Hurtado de Mendoza",
+      "url": "https://www.hurtadodemendoza.es/desgranando-a-lorca-platos-cocteles/",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-bunuel-ultimo-suspiro",
+      "source_type": "memoir",
+      "title": "Mi último suspiro",
+      "author_or_publisher": "Luis Buñuel con Jean-Claude Carrière / Debolsillo",
+      "url": "https://docenti.unimc.it/luciana.gentilli/teaching/2022/25974/files/ii-magistrale-a.a.-20222-23-bibliografia/2.%20%20Bunuel_Luis_Mi_ultimo_suspiro.pdf#page=38",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-siendones-bunueloni",
+      "source_type": "cocktail_reference",
+      "title": "El buñueloni, la bebida que salió de la mente de Buñuel",
+      "author_or_publisher": "Sergi Siendones / Life & Style",
+      "url": "https://lifeandstyle.expansion.mx/taste/2014/09/17/el-bunueloni-la-bebida-que-salio-de-la-mente-de-bunuel",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary",
+      "publication_date": "2014-09-17"
+    },
+    {
+      "id": "fuente-paz-entrevista-fell",
+      "source_type": "interview",
+      "title": "Vuelta a El laberinto de la soledad",
+      "author_or_publisher": "Octavio Paz y Claude Fell / Caravelle / Persée",
+      "url": "https://www.persee.fr/doc/carav_0008-0152_1975_num_25_1_1997?pageId=T1_179",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-memorias-mole-olla",
+      "source_type": "cocktail_reference",
+      "title": "Memorias en mole de olla. Cocina y Revolución en Tlaxcala",
+      "author_or_publisher": "Helena Hernández de Valle-Arizpe / Instituto Tlaxcalteca de la Cultura",
+      "url": "https://studylib.es/doc/8631214/memorias-en-mole-de-olla",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-poniatowska-hasta-no-verte",
+      "source_type": "literary_work",
+      "title": "Hasta no verte, Jesús mío · Pasaje de Jesusa",
+      "author_or_publisher": "Elena Poniatowska / CELEHIS, Universidad Nacional de Mar del Plata",
+      "url": "https://fh.mdp.edu.ar/revistas/index.php/celehis/article/download/590/595#page=12",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-poniatowska-instituto-cervantes",
+      "source_type": "lecture",
+      "title": "Conferencia de Elena Poniatowska",
+      "author_or_publisher": "Elena Poniatowska / Instituto Cervantes",
+      "url": "https://cvc.cervantes.es/literatura/conferencias_spinoza/poniatowska.htm",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-lezama-pabellon",
+      "source_type": "literary_work",
+      "title": "El pabellón del vacío",
+      "author_or_publisher": "José Lezama Lima / Buzos",
+      "url": "https://buzos.com.mx/noticia/jose-lezama-lima",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-lezama-pavilion",
+      "source_type": "literary_work",
+      "title": "The Pavilion of the Void",
+      "author_or_publisher": "José Lezama Lima / University of California Press / Academy of American Poets",
+      "url": "https://poets.org/poem/pavilion-nothingness/embed",
+      "accessed_at": "2026-12-01",
+      "language": "en",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-pardo-bazan-sangria-1907",
+      "source_type": "chronicle",
+      "title": "La vida contemporánea · La Ilustración Artística n.º 1333",
+      "author_or_publisher": "Emilia Pardo Bazán / Memoria de Madrid",
+      "url": "https://www.memoriademadrid.es/file/1299325/content#page=1",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary",
+      "publication_date": "1907-07-15",
+      "edition": "La Ilustración Artística, n.º 1333, 15 de julio de 1907, p. 458. Facsímil de la Hemeroteca Municipal de Madrid."
+    },
+    {
+      "id": "fuente-bombal-ultima-niebla",
+      "source_type": "literary_work",
+      "title": "La última niebla",
+      "author_or_publisher": "María Luisa Bombal / Nascimento / Memoria Chilena",
+      "url": "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0005023.pdf#page=40",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-asturias-el-senor-presidente",
+      "source_type": "literary_work",
+      "title": "El señor presidente",
+      "author_or_publisher": "Miguel Ángel Asturias / Universidad Politécnica de Amozoc",
+      "url": "https://upam.mx/pluginfile.php/489/mod_folder/content/0/El%20se%C3%B1or%20presidente%20MIGUEL%20%C3%81NGEL%20ASTURIAS.pdf?forcedownload=1#page=45",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-vargas-llosa-heroe-discreto",
+      "source_type": "literary_work",
+      "title": "El héroe discreto",
+      "author_or_publisher": "Mario Vargas Llosa / Biblioteca Municipal de Tavapy",
+      "url": "https://tavapy.gov.py/biblioteca/wp-content/uploads/2023/01/Vargas-LlosaM-El-heroe-discreto.pdf#page=250",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-marca-peru-algarrobina",
+      "source_type": "cocktail_reference",
+      "title": "El Pisco y sus cócteles: conoce la historia, preparación y sabor del Perú",
+      "author_or_publisher": "Marca Perú / PromPerú",
+      "url": "https://peru.info/es-pe/marca-peru/blogperu/1/7/el-pisco-y-sus-cocteles-conoce-la-historia-preparacion-y-sabor-del-peru",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-vallejo-hacia-el-reino-de-los-sciris",
+      "source_type": "literary_work",
+      "title": "Hacia el reino de los Sciris",
+      "author_or_publisher": "César Vallejo / Universidad de Ciencias y Humanidades",
+      "url": "https://repositorio.uch.edu.pe/bitstream/handle/20.500.12872/34/vallejo-cesar-cuentos-y-novelas.pdf#page=196",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-esquivel-champandongo",
+      "source_type": "literary_work",
+      "title": "Como agua para chocolate",
+      "author_or_publisher": "Laura Esquivel / Embajada de México en Australia",
+      "url": "https://embamex.sre.gob.mx/australia/images/pdf/2022/CAPC.pdf#page=75",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-guibert-neruda",
+      "source_type": "interview",
+      "title": "Entrevista a Pablo Neruda",
+      "author_or_publisher": "Rita Guibert / Archivo Chile",
+      "url": "https://www.archivochile.com/Homenajes/neruda/de_neruda/homenajepneruda0006.pdf#page=2",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-ocampo-las-fotografias",
+      "source_type": "literary_work",
+      "title": "Las fotografías · Cuentos completos I",
+      "author_or_publisher": "Silvina Ocampo",
+      "url": "https://airenuestro.com/wp-content/uploads/2015/01/cuentos_1.pdf#page=131",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-cortazar-rayuela-cap-12",
+      "source_type": "literary_work",
+      "title": "Rayuela",
+      "author_or_publisher": "Julio Cortázar / Editorial Sudamericana",
+      "url": "https://cortazar.com.ar/wp-content/uploads/2024/08/Julio-Cortazar-Rayuela.pdf#page=33",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-rulfo-acuerdate",
+      "source_type": "literary_work",
+      "title": "El llano en llamas · Acuérdate",
+      "author_or_publisher": "Juan Rulfo / Instituto de Educación Superior 9-004, Mendoza",
+      "url": "https://ens9004-infd.mendoza.edu.ar/sitio/upload/Juan_Rulfo._Llano_en_llamas..pdf#page=55",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-fuentes-opacidad-y-transparencia",
+      "source_type": "literary_criticism",
+      "title": "Opacidad y transparencia. La primera narrativa de Carlos Fuentes ante la crítica",
+      "author_or_publisher": "José Martínez Torres / Universidad Autónoma de Chiapas",
+      "url": "https://espacioimasd.unach.mx/libro/num9/Opacidad-y-Transparencia.pdf#page=76",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "scholarly"
     }
   ],
   "discoveries": []
