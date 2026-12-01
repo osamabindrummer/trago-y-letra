@@ -21207,6 +21207,45 @@
       "glassware": "Copa de vino",
       "recipe_note": "Adaptación para una copa del espumante con cerezas que Rita Guibert vio preparar en Isla Negra. Las cantidades y el servicio son de Trago y Letra.",
       "recipe_status": "source_adapted"
+    },
+    {
+      "id": "chilean-manhattan",
+      "name_es": "Chilean Manhattan",
+      "aliases": [
+        "Manhattan chileno"
+      ],
+      "category": "Cóctel",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "aguardiente chileno",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "vermú dulce",
+          "amount": 30,
+          "unit": "ml"
+        },
+        {
+          "name": "cereza al marrasquino",
+          "amount": 1,
+          "unit": "unidad"
+        },
+        {
+          "name": "hielo",
+          "amount": 4,
+          "unit": "cubos"
+        }
+      ],
+      "steps": [
+        "Vierte el aguardiente y el vermú en un vaso mezclador con cuatro cubos de hielo. Revuelve durante 45 segundos.",
+        "Cuela en una copa de cóctel y añade la cereza."
+      ],
+      "glassware": "Copa de cóctel",
+      "garnish": "Cereza al marrasquino",
+      "recipe_note": "Adaptación para una copa de «Traguitos», El Cronista, 24 de diciembre de 1978, p. 10. Conserva la proporción 1:1 y los 45 segundos de mezcla. Los mililitros, el colado y la copa son decisiones de servicio.",
+      "recipe_status": "source_adapted"
     }
   ],
   "recommendations": [
@@ -28698,6 +28737,22 @@
       "editorial_status": "published",
       "reviewed_by": "revisión editorial de Trago y Letra",
       "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "donoso-chilean-manhattan",
+      "author_id": "jose-donoso",
+      "drink_id": "chilean-manhattan",
+      "relationship_type": "editorial_pairing",
+      "headline_es": "Chilean Manhattan del viejo Santiago",
+      "explanation_es": "Donoso recordaba con nostalgia los Chilean Manhattans del viejo Santiago. Revuelve aguardiente y vermú, deja caer la cereza y vuelve un rato a la hora del aperitivo.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-donoso-chilean-manhattan-edwards",
+        "evidencia-donoso-chilean-manhattan-receta"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
     }
   ],
   "evidence": [
@@ -34760,6 +34815,26 @@
       "evidence_kind": "paraphrase",
       "supports_claim": true,
       "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-donoso-chilean-manhattan-edwards",
+      "recommendation_id": "donoso-chilean-manhattan",
+      "source_id": "fuente-edwards-cocteles-criollos-paula",
+      "claim": "Edwards recuerda que Donoso hablaba con nostalgia del Chilean Manhattan junto con el Dry Martini, el Sidecar y el Tom Collins. No indica la mezcla que conoció Donoso.",
+      "locator": "P. 104, pasaje que comienza «Pepe Donoso»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-donoso-chilean-manhattan-receta",
+      "recommendation_id": "donoso-chilean-manhattan",
+      "source_id": "fuente-el-cronista-chilean-manhattan-1978",
+      "claim": "El periódico publica con ese nombre partes iguales de aguardiente chileno y vermú dulce, una cereza al marrasquino y cuatro cubos de hielo. Indica revolver durante 45 segundos.",
+      "locator": "P. 10, «Femenina», recuadro «Traguitos»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
     }
   ],
   "sources": [
@@ -36266,6 +36341,30 @@
       "accessed_at": "2026-12-01",
       "language": "es",
       "reliability_tier": "scholarly"
+    },
+    {
+      "id": "fuente-edwards-cocteles-criollos-paula",
+      "source_type": "eyewitness_account",
+      "title": "Cócteles criollos · Paula",
+      "author_or_publisher": "Jorge Edwards / Paula / Biblioteca Nacional Digital de Chile",
+      "url": "https://www.bibliotecanacionaldigital.gob.cl/colecciones/BND/00/RC/RC0102962.pdf#page=1",
+      "publication_date": "1982-07-13",
+      "edition": "N.º 379, 13 de julio de 1982, p. 104",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-el-cronista-chilean-manhattan-1978",
+      "source_type": "cocktail_reference",
+      "title": "Chilean Manhattan · Traguitos",
+      "author_or_publisher": "El Cronista / Archivo de la Palabra Impresa, Universidad Diego Portales",
+      "url": "https://arpa.udp.cl/uploads/r/cenfoto-udp/c/6/2/c62766d2ef86f8acb84afee79d66e4fc963e020c847057a0e3b26286d50c3772/EC_1978_12_24_flat.pdf#page=10",
+      "publication_date": "1978-12-24",
+      "edition": "Año IV, n.º 1198, p. 10, sección Femenina",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
     }
   ],
   "discoveries": []
