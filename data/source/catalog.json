@@ -5138,6 +5138,24 @@
       "profile_status": "full",
       "status": "published",
       "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "jorge-edwards",
+      "slug": "jorge-edwards",
+      "canonical_name": "Jorge Edwards",
+      "aliases": [],
+      "country": "Chile",
+      "birth_year": 1931,
+      "death_year": 2023,
+      "bio_es": "Narrador, cronista y diplomático chileno, Premio Cervantes. En El peso de la noche y Persona non grata, la conversación y la memoria registran las fisuras de su época.",
+      "featured_works": [
+        "edwards-el-peso-de-la-noche",
+        "edwards-persona-non-grata",
+        "edwards-cocteles-criollos"
+      ],
+      "profile_status": "full",
+      "status": "published",
+      "reviewed_at": "2026-12-01"
     }
   ],
   "works": [
@@ -11609,6 +11627,36 @@
       "language": "es",
       "identifiers": {},
       "notes": "Novela que reconstruye la vida de Artemio Cruz desde el recuerdo."
+    },
+    {
+      "id": "edwards-el-peso-de-la-noche",
+      "author_id": "jorge-edwards",
+      "original_title": "El peso de la noche",
+      "display_title_es": "El peso de la noche",
+      "publication_year": 1965,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Novela publicada por Seix Barral."
+    },
+    {
+      "id": "edwards-persona-non-grata",
+      "author_id": "jorge-edwards",
+      "original_title": "Persona non grata",
+      "display_title_es": "Persona non grata",
+      "publication_year": 1973,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Relato testimonial de su misión diplomática en La Habana."
+    },
+    {
+      "id": "edwards-cocteles-criollos",
+      "author_id": "jorge-edwards",
+      "original_title": "Cócteles criollos",
+      "display_title_es": "Cócteles criollos",
+      "publication_year": 1982,
+      "language": "es",
+      "identifiers": {},
+      "notes": "Crónica publicada en Paula y El País, con recuerdos de la vida de bar en Santiago y La Habana."
     }
   ],
   "drinks": [
@@ -21246,6 +21294,38 @@
       "garnish": "Cereza al marrasquino",
       "recipe_note": "Adaptación para una copa de «Traguitos», El Cronista, 24 de diciembre de 1978, p. 10. Conserva la proporción 1:1 y los 45 segundos de mezcla. Los mililitros, el colado y la copa son decisiones de servicio.",
       "recipe_status": "source_adapted"
+    },
+    {
+      "id": "pichuncho",
+      "name_es": "Pichuncho",
+      "aliases": [],
+      "category": "Cóctel",
+      "alcoholic": true,
+      "ingredients": [
+        {
+          "name": "pisco chileno",
+          "amount": 45,
+          "unit": "ml"
+        },
+        {
+          "name": "vermú",
+          "amount": 15,
+          "unit": "ml"
+        },
+        {
+          "name": "cereza al marrasquino",
+          "amount": 1,
+          "unit": "unidad"
+        }
+      ],
+      "steps": [
+        "Revuelve el pisco y el vermú en un vaso mezclador con hielo hasta que estén bien fríos.",
+        "Cuela en una copa de cóctel fría y añade la cereza."
+      ],
+      "glassware": "Copa de cóctel",
+      "garnish": "Cereza al marrasquino",
+      "recipe_note": "Versión 3:1 del suplemento Verónica de La Nación, 14 de septiembre de 1985. La fuente nombra Martini sin especificar el estilo de vermú. Los mililitros, el colado y la copa son decisiones de servicio.",
+      "recipe_status": "source_adapted"
     }
   ],
   "recommendations": [
@@ -28753,6 +28833,40 @@
       "editorial_status": "published",
       "reviewed_by": "revisión editorial de Trago y Letra",
       "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "edwards-pichuncho-cocteles-criollos",
+      "author_id": "jorge-edwards",
+      "work_id": "edwards-cocteles-criollos",
+      "drink_id": "pichuncho",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Pichuncho en el sótano del Nuria",
+      "explanation_es": "En «Cócteles criollos», Edwards le habla a Donoso del pichuncho y vuelve a los bares del Santiago de 1950. Revuelve el pisco con el vermú y baja con él al sótano del Nuria.",
+      "confidence": "high",
+      "evidence_ids": [
+        "evidencia-edwards-pichuncho-cocteles-criollos-texto",
+        "evidencia-edwards-pichuncho-cocteles-criollos-receta"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
+    },
+    {
+      "id": "zambra-pichuncho-poeta-chileno",
+      "author_id": "alejandro-zambra",
+      "work_id": "alejandro-zambra-poeta-chileno",
+      "drink_id": "pichuncho",
+      "relationship_type": "appears_in_work",
+      "headline_es": "Pichuncho en la carta de Poeta chileno",
+      "explanation_es": "En Poeta chileno, el pichuncho comparte la carta de un motel con la cerveza y la piscola. Carla y Gonzalo están en otra. La copa queda para quien lee.",
+      "confidence": "medium",
+      "evidence_ids": [
+        "evidencia-zambra-pichuncho-poeta-chileno-texto",
+        "evidencia-zambra-pichuncho-poeta-chileno-receta"
+      ],
+      "editorial_status": "published",
+      "reviewed_by": "revisión editorial de Trago y Letra",
+      "reviewed_at": "2026-12-01"
     }
   ],
   "evidence": [
@@ -34835,6 +34949,46 @@
       "evidence_kind": "paraphrase",
       "supports_claim": true,
       "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-edwards-pichuncho-cocteles-criollos-texto",
+      "recommendation_id": "edwards-pichuncho-cocteles-criollos",
+      "source_id": "fuente-edwards-cocteles-criollos",
+      "claim": "Edwards introduce el pichuncho y el písquín al hablar con Donoso y recuerda que se servían en el Nuria o el Capri hacia 1950. La mezcla de pisco y ginger ale que menciona corresponde al písquín.",
+      "locator": "Párrafos sobre la conversación con Donoso y los bares Nuria y Capri",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-edwards-pichuncho-cocteles-criollos-receta",
+      "recommendation_id": "edwards-pichuncho-cocteles-criollos",
+      "source_id": "fuente-la-nacion-pichuncho-1985",
+      "claim": "La Nación publica bajo el nombre pichuncho una mezcla de tres partes de pisco por una de Martini, revuelta con hielo y decorada con una cereza al marrasquino.",
+      "locator": "Suplemento Verónica, «Pichuncho», p. 66 del PDF",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-zambra-pichuncho-poeta-chileno-texto",
+      "recommendation_id": "zambra-pichuncho-poeta-chileno",
+      "source_id": "fuente-folha-zambra-poeta-chileno",
+      "claim": "La reseña de la traducción brasileña sitúa el pichuncho en la carta del motel al que van Carla y Gonzalo, al comienzo de la novela. La escena menciona la bebida como una opción de la carta.",
+      "locator": "Pasaje de la reseña que comienza «Logo nas primeiras páginas»",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
+    },
+    {
+      "id": "evidencia-zambra-pichuncho-poeta-chileno-receta",
+      "recommendation_id": "zambra-pichuncho-poeta-chileno",
+      "source_id": "fuente-la-nacion-pichuncho-1985",
+      "claim": "La Nación publica bajo el nombre pichuncho una mezcla de tres partes de pisco por una de Martini, revuelta con hielo y decorada con una cereza al marrasquino.",
+      "locator": "Suplemento Verónica, «Pichuncho», p. 66 del PDF",
+      "evidence_kind": "paraphrase",
+      "supports_claim": true,
+      "checked_at": "2026-12-01"
     }
   ],
   "sources": [
@@ -36365,6 +36519,29 @@
       "accessed_at": "2026-12-01",
       "language": "es",
       "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-la-nacion-pichuncho-1985",
+      "source_type": "cocktail_reference",
+      "title": "Pichuncho · Especial de cocina de Verónica",
+      "author_or_publisher": "La Nación / Archivo de la Palabra Impresa, Universidad Diego Portales",
+      "url": "https://arpa.udp.cl/uploads/r/cenfoto-udp/6/6/9/66994e3a9293312e4ec1b22e3a35cee4d040e8a86ea743b4a6b830e058fbf9d4/LN_1985_09_14_flat.pdf#page=66",
+      "publication_date": "1985-09-14",
+      "edition": "N.º 22.369, suplemento Verónica, p. 66 del PDF",
+      "accessed_at": "2026-12-01",
+      "language": "es",
+      "reliability_tier": "primary"
+    },
+    {
+      "id": "fuente-folha-zambra-poeta-chileno",
+      "source_type": "literary_criticism",
+      "title": "Novo romance de Alejandro Zambra desfila várias bebidas chilenas",
+      "author_or_publisher": "Daniel de Mesquita Benevides / Folha de S.Paulo",
+      "url": "https://www1.folha.uol.com.br/colunas/daniel-de-mesquita-benevides/2022/06/novo-romance-de-alejandro-zambra-desfila-varias-bebidas-chilenas.shtml",
+      "publication_date": "2022-06-02",
+      "accessed_at": "2026-12-01",
+      "language": "pt",
+      "reliability_tier": "reputable_secondary"
     }
   ],
   "discoveries": []
